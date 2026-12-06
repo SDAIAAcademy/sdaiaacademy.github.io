@@ -558,7 +558,6 @@ By the end, the participant can:
 
 - Track: Data & AI Fluency
 - Path: [Fluency for Everyone](https://sdaiaacademy.github.io/en/paths/USE-FLU.md)
-- On the learning path: [Start here](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked 30-day follow-up task
 - Total hours: 30 h
@@ -9300,7 +9299,7 @@ By the end, the participant can:
 
 ## Prerequisites
 
-- [USE-FLU-202 · AI Productivity for Knowledge Work](https://sdaiaacademy.github.io/en/courses/USE-FLU-202.md)
+- [Productivity](https://sdaiaacademy.github.io/productivity/)
 - Has written and run a short program in any language, or completed the guided pre-work on values, conditions and loops
 
 ## Next courses
@@ -14796,6 +14795,18 @@ By the end, the participant can:
 - [AE-205 · Deploying AI Services: Containers, Serving and Monitoring](https://sdaiaacademy.github.io/en/courses/AE-205.md)
 - [AE-309 · Computer Vision Engineering](https://sdaiaacademy.github.io/en/courses/AE-309.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 77%
+- Core AI, Deep Learning & Generative AI: 23%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Frame and prepare
@@ -14939,6 +14950,18 @@ By the end, the participant can:
 - [AE-309 · Computer Vision Engineering](https://sdaiaacademy.github.io/en/courses/AE-309.md)
 - [AE-310 · Model Adaptation: Fine-Tuning, Distillation and Small Models](https://sdaiaacademy.github.io/en/courses/AE-310.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 15%
+- Core AI, Deep Learning & Generative AI: 77%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 8%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Tensors and training
@@ -15078,6 +15101,18 @@ By the end, the participant can:
 - [AE-310 · Model Adaptation: Fine-Tuning, Distillation and Small Models](https://sdaiaacademy.github.io/en/courses/AE-310.md)
 - [AE-311 · Shaping the Build: Product Sense and Delivery Practice](https://sdaiaacademy.github.io/en/courses/AE-311.md)
 - [AE-312 · AI Cost Engineering and Model Routing](https://sdaiaacademy.github.io/en/courses/AE-312.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 12%
+- Core AI, Deep Learning & Generative AI: 15%
+- AI Software Engineering & Integration: 54%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 19%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -15220,6 +15255,18 @@ By the end, the participant can:
 ## Next courses
 
 - [AE-311 · Shaping the Build: Product Sense and Delivery Practice](https://sdaiaacademy.github.io/en/courses/AE-311.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 54%
+- MLOps, LLMOps, Deployment & Reliability: 12%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 11%
+- Business, Professional Practice & Collaboration: 23%
 
 ## Format and days
 
@@ -15366,6 +15413,18 @@ By the end, the participant can:
 - [AE-307 · Container Orchestration and Cloud Infrastructure for AI Workloads](https://sdaiaacademy.github.io/en/courses/AE-307.md)
 - [AE-312 · AI Cost Engineering and Model Routing](https://sdaiaacademy.github.io/en/courses/AE-312.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 77%
+- Architecture, Infrastructure, Performance & Scalability: 23%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Package and serve
@@ -15508,6 +15567,18 @@ By the end, the participant can:
 
 - [AE-307 · Container Orchestration and Cloud Infrastructure for AI Workloads](https://sdaiaacademy.github.io/en/courses/AE-307.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 15%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 23%
+- Architecture, Infrastructure, Performance & Scalability: 62%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Measure first
@@ -15647,6 +15718,18 @@ By the end, the participant can:
 
 - [AE-308 · Securing Language Model and Agent Applications](https://sdaiaacademy.github.io/en/courses/AE-308.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 71%
+- Business, Professional Practice & Collaboration: 29%
+
 ## Format and days
 
 ### Day 1: Data duties in a build
@@ -15775,6 +15858,18 @@ By the end, the participant can:
 
 - [AE-408 · Multimodal and Speech Systems Engineering](https://sdaiaacademy.github.io/en/courses/AE-408.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 29%
+- Core AI, Deep Learning & Generative AI: 62%
+- AI Software Engineering & Integration: 9%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Represent
@@ -15874,6 +15969,18 @@ By the end, the participant can:
 - [AE-308 · Securing Language Model and Agent Applications](https://sdaiaacademy.github.io/en/courses/AE-308.md)
 - [AE-390 · AI Engineering Practicum](https://sdaiaacademy.github.io/en/courses/AE-390.md)
 - [AE-404 · Harness Engineering for Long-Running and Multi-Agent Systems](https://sdaiaacademy.github.io/en/courses/AE-404.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 8%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 62%
+- MLOps, LLMOps, Deployment & Reliability: 15%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 15%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -15989,6 +16096,18 @@ By the end, the participant can:
 - [AE-406 · Post-Training Open Models on Domain Data](https://sdaiaacademy.github.io/en/courses/AE-406.md)
 - [AE-407 · AI Assurance, Red Teaming and Governance for Engineering Leads](https://sdaiaacademy.github.io/en/courses/AE-407.md)
 - [AE-408 · Multimodal and Speech Systems Engineering](https://sdaiaacademy.github.io/en/courses/AE-408.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 54%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 31%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 8%
+- Business, Professional Practice & Collaboration: 7%
 
 ## Format and days
 
@@ -16108,6 +16227,18 @@ By the end, the participant can:
 
 - [AE-390 · AI Engineering Practicum](https://sdaiaacademy.github.io/en/courses/AE-390.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 23%
+- Core AI, Deep Learning & Generative AI: 31%
+- AI Software Engineering & Integration: 46%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Measure and search
@@ -16226,6 +16357,18 @@ By the end, the participant can:
 - [AE-403 · Reliability Engineering for AI Services](https://sdaiaacademy.github.io/en/courses/AE-403.md)
 - [AE-405 · Evaluation Programmes and Release Decisions](https://sdaiaacademy.github.io/en/courses/AE-405.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 84%
+- Architecture, Infrastructure, Performance & Scalability: 8%
+- Responsible AI, Security & Governance: 8%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Version and build
@@ -16335,6 +16478,18 @@ By the end, the participant can:
 - Writes SQL joins, grouping and simple window functions
 - Filters and joins tables with a Python dataframe library
 - Commits with Git from a shell
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 54%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 23%
+- Responsible AI, Security & Governance: 23%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -16447,6 +16602,18 @@ By the end, the participant can:
 - [AE-401 · Inference Performance and Cost Engineering](https://sdaiaacademy.github.io/en/courses/AE-401.md)
 - [AE-403 · Reliability Engineering for AI Services](https://sdaiaacademy.github.io/en/courses/AE-403.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 23%
+- Architecture, Infrastructure, Performance & Scalability: 77%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Accelerators on a shared cluster
@@ -16558,6 +16725,18 @@ By the end, the participant can:
 - [AE-402 · AI Solution Architecture and Platform Design](https://sdaiaacademy.github.io/en/courses/AE-402.md)
 - [AE-407 · AI Assurance, Red Teaming and Governance for Engineering Leads](https://sdaiaacademy.github.io/en/courses/AE-407.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 15%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 85%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Model the threats
@@ -16666,6 +16845,18 @@ By the end, the participant can:
 - [AE-202 · Deep Learning and Generative AI Fundamentals](https://sdaiaacademy.github.io/en/courses/AE-202.md)
 - Trains a neural network with a hand-written training loop
 - Computes precision and recall from a confusion matrix
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 31%
+- Core AI, Deep Learning & Generative AI: 61%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 8%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -16778,6 +16969,18 @@ By the end, the participant can:
 
 - [AE-406 · Post-Training Open Models on Domain Data](https://sdaiaacademy.github.io/en/courses/AE-406.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 23%
+- Core AI, Deep Learning & Generative AI: 54%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 15%
+- Responsible AI, Security & Governance: 8%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Decide whether to adapt
@@ -16889,6 +17092,18 @@ By the end, the participant can:
 - [AE-390 · AI Engineering Practicum](https://sdaiaacademy.github.io/en/courses/AE-390.md)
 - [AE-402 · AI Solution Architecture and Platform Design](https://sdaiaacademy.github.io/en/courses/AE-402.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 29%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 71%
+
 ## Format and days
 
 ### Day 1: Discover
@@ -16985,6 +17200,18 @@ By the end, the participant can:
 - [AE-205 · Deploying AI Services: Containers, Serving and Monitoring](https://sdaiaacademy.github.io/en/courses/AE-205.md)
 - Groups and joins usage logs with SQL or dataframes
 - Has run an evaluation set against a language model application
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 43%
+- Architecture, Infrastructure, Performance & Scalability: 38%
+- Responsible AI, Security & Governance: 10%
+- Business, Professional Practice & Collaboration: 9%
 
 ## Format and days
 
@@ -17084,6 +17311,18 @@ By the end, the participant can:
 - Works in a team through branches, pull requests and code review
 - Can give about twelve hours a week for eight weeks
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 17%
+- Core AI, Deep Learning & Generative AI: 17%
+- AI Software Engineering & Integration: 14%
+- MLOps, LLMOps, Deployment & Reliability: 18%
+- Architecture, Infrastructure, Performance & Scalability: 13%
+- Responsible AI, Security & Governance: 14%
+- Business, Professional Practice & Collaboration: 7%
+
 ## Topics
 
 ### Engagement and scoping
@@ -17160,6 +17399,18 @@ By the end, the participant can:
 ## Next courses
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 8%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 15%
+- Architecture, Infrastructure, Performance & Scalability: 77%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -17272,6 +17523,18 @@ By the end, the participant can:
 ## Next courses
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 16%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 15%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 31%
+- Responsible AI, Security & Governance: 15%
+- Business, Professional Practice & Collaboration: 23%
 
 ## Format and days
 
@@ -17386,6 +17649,18 @@ By the end, the participant can:
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 77%
+- Architecture, Infrastructure, Performance & Scalability: 8%
+- Responsible AI, Security & Governance: 15%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Objectives that match what users need
@@ -17496,6 +17771,18 @@ By the end, the participant can:
 ## Next courses
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 15%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 62%
+- MLOps, LLMOps, Deployment & Reliability: 23%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -17608,6 +17895,18 @@ By the end, the participant can:
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 62%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 23%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 15%
+
 ## Format and days
 
 ### Day 1: Evaluation as a system
@@ -17714,6 +18013,18 @@ By the end, the participant can:
 - [AE-303 · Evaluation-Driven Development for Language Model Applications](https://sdaiaacademy.github.io/en/courses/AE-303.md)
 - Writes and debugs a training loop in a deep-learning framework
 - Has tuned a model with adapters and evaluated it against its base
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 23%
+- Core AI, Deep Learning & Generative AI: 77%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
 
@@ -17830,6 +18141,18 @@ By the end, the participant can:
 
 - [AE-490 · AI Systems Capstone: Production Readiness Review](https://sdaiaacademy.github.io/en/courses/AE-490.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 0%
+- Core AI, Deep Learning & Generative AI: 0%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 77%
+- Business, Professional Practice & Collaboration: 23%
+
 ## Format and days
 
 ### Day 1: Plan the exercise
@@ -17938,6 +18261,18 @@ By the end, the participant can:
 - Has built a language model application with structured outputs and tool calls
 - Computes precision, recall and an error rate with an interval
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 8%
+- Core AI, Deep Learning & Generative AI: 69%
+- AI Software Engineering & Integration: 23%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 0%
+
 ## Format and days
 
 ### Day 1: Seeing
@@ -18045,6 +18380,18 @@ By the end, the participant can:
 - [AE-407 · AI Assurance, Red Teaming and Governance for Engineering Leads](https://sdaiaacademy.github.io/en/courses/AE-407.md)
 - Has shipped or operated an AI system in production, or completed AE-390
 - Can bring a sanitised copy of a system with its owner's written approval, or uses the Academy reference system
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven AI Engineering domains.
+
+- Data, ML Foundations & Model Evaluation: 17%
+- Core AI, Deep Learning & Generative AI: 17%
+- AI Software Engineering & Integration: 13%
+- MLOps, LLMOps, Deployment & Reliability: 18%
+- Architecture, Infrastructure, Performance & Scalability: 13%
+- Responsible AI, Security & Governance: 15%
+- Business, Professional Practice & Collaboration: 7%
 
 ## Topics
 
@@ -21698,6 +22045,18 @@ By the end, the participant can:
 - [DS-304 · Forecasting and Time Series](https://sdaiaacademy.github.io/en/courses/DS-304.md)
 - [DS-308 · Data Storytelling and Decision Briefings](https://sdaiaacademy.github.io/en/courses/DS-308.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 69%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 16%
+- Experimentation, Causal Inference & Validation: 15%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
+
 ## Format and days
 
 ### Day 1: Variation
@@ -21810,6 +22169,18 @@ By the end, the participant can:
 - [DS-306 · Text and Unstructured Data for Data Science](https://sdaiaacademy.github.io/en/courses/DS-306.md)
 - [DS-311 · Data Quality, Labelling and Pipelines for Analysis](https://sdaiaacademy.github.io/en/courses/DS-311.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 85%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 15%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
+
 ## Format and days
 
 ### Day 1: Find and document the sources
@@ -21918,6 +22289,18 @@ By the end, the participant can:
 
 - [DS-307 · Metrics, Semantic Models and Dashboards](https://sdaiaacademy.github.io/en/courses/DS-307.md)
 - [DS-308 · Data Storytelling and Decision Briefings](https://sdaiaacademy.github.io/en/courses/DS-308.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 15%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 85%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -22035,6 +22418,18 @@ By the end, the participant can:
 - [DS-309 · Responsible Data Science: Privacy, Fairness and Documentation](https://sdaiaacademy.github.io/en/courses/DS-309.md)
 - [DS-310 · Problem Framing and Analytical Review](https://sdaiaacademy.github.io/en/courses/DS-310.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 77%
+- Experimentation, Causal Inference & Validation: 15%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 8%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
+
 ## Format and days
 
 ### Day 1: Frame and baseline
@@ -22144,6 +22539,18 @@ By the end, the participant can:
 - [DS-303 · Causal Inference from Observational Data](https://sdaiaacademy.github.io/en/courses/DS-303.md)
 - [DS-310 · Problem Framing and Analytical Review](https://sdaiaacademy.github.io/en/courses/DS-310.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 19%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 71%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 10%
+
 ## Format and days
 
 ### Day 1: Design
@@ -22243,6 +22650,18 @@ By the end, the participant can:
 - Writes SQL joins and dataframe group-bys without assistance
 - Has completed one analysis end to end, from raw table to chart
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 19%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 29%
+- Responsible, Ethical & Data Governance: 9%
+- Professional Practice, Collaboration & Domain Knowledge: 43%
+
 ## Format and days
 
 ### Day 1: Delegate with intent
@@ -22340,6 +22759,18 @@ By the end, the participant can:
 ## Next courses
 
 - [DS-309 · Responsible Data Science: Privacy, Fairness and Documentation](https://sdaiaacademy.github.io/en/courses/DS-309.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 57%
+- Professional Practice, Collaboration & Domain Knowledge: 43%
 
 ## Format and days
 
@@ -22439,6 +22870,18 @@ By the end, the participant can:
 - [DS-303 · Causal Inference from Observational Data](https://sdaiaacademy.github.io/en/courses/DS-303.md)
 - [DS-305 · Uncertainty, Interpretability and Model Validation](https://sdaiaacademy.github.io/en/courses/DS-305.md)
 - [DS-401 · Bayesian Modelling and Decisions under Uncertainty](https://sdaiaacademy.github.io/en/courses/DS-401.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 54%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 38%
+- Experimentation, Causal Inference & Validation: 8%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -22552,6 +22995,18 @@ By the end, the participant can:
 - [DS-403 · Statistical Evaluation of AI Systems](https://sdaiaacademy.github.io/en/courses/DS-403.md)
 - [DS-406 · Measuring the Impact of Data and AI Programmes](https://sdaiaacademy.github.io/en/courses/DS-406.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 15%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 69%
+- Insight, Visualization & Communication: 8%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 8%
+
 ## Format and days
 
 ### Day 1: Trustworthy experiments
@@ -22656,6 +23111,18 @@ By the end, the participant can:
 - [DS-402 · Causal Machine Learning and Policy Evaluation](https://sdaiaacademy.github.io/en/courses/DS-402.md)
 - [DS-406 · Measuring the Impact of Data and AI Programmes](https://sdaiaacademy.github.io/en/courses/DS-406.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 23%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 61%
+- Insight, Visualization & Communication: 8%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 8%
+
 ## Format and days
 
 ### Day 1: Questions, estimands and graphs
@@ -22756,6 +23223,18 @@ By the end, the participant can:
 ## Next courses
 
 - [DS-404 · Advanced Modelling for Structured Data](https://sdaiaacademy.github.io/en/courses/DS-404.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 23%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 54%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 23%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -22860,6 +23339,18 @@ By the end, the participant can:
 
 - [DS-403 · Statistical Evaluation of AI Systems](https://sdaiaacademy.github.io/en/courses/DS-403.md)
 - [DS-404 · Advanced Modelling for Structured Data](https://sdaiaacademy.github.io/en/courses/DS-404.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 8%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 46%
+- Experimentation, Causal Inference & Validation: 23%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 23%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -22967,6 +23458,18 @@ By the end, the participant can:
 - [DS-204 · Machine Learning for Tabular Data: Baselines and Validation](https://sdaiaacademy.github.io/en/courses/DS-204.md)
 - Calls a web API from Python and parses JSON
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 54%
+- Machine Learning & Modelling: 31%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 8%
+- Professional Practice, Collaboration & Domain Knowledge: 7%
+
 ## Format and days
 
 ### Day 1: Text into clean data
@@ -23070,6 +23573,18 @@ By the end, the participant can:
 
 - [DS-408 · Analytics Products: Semantic Layers and Conversational Analytics](https://sdaiaacademy.github.io/en/courses/DS-408.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 31%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 61%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 8%
+
 ## Format and days
 
 ### Day 1: Define the numbers
@@ -23172,6 +23687,18 @@ By the end, the participant can:
 - Reads confidence intervals and effect sizes
 - Brings a completed analysis of their own or works from the one provided
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 71%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 29%
+
 ## Format and days
 
 ### Day 1: Find the decision
@@ -23267,6 +23794,18 @@ By the end, the participant can:
 
 - [DS-390 · Data Science Practicum](https://sdaiaacademy.github.io/en/courses/DS-390.md)
 - [DS-405 · Data Preparation at Scale: Contracts, Synthetic Data and Privacy](https://sdaiaacademy.github.io/en/courses/DS-405.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 15%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 85%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -23379,6 +23918,18 @@ By the end, the participant can:
 - [DS-390 · Data Science Practicum](https://sdaiaacademy.github.io/en/courses/DS-390.md)
 - [DS-407 · Leading Analytical Work: Review, Standards and Stakeholders](https://sdaiaacademy.github.io/en/courses/DS-407.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 19%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 81%
+
 ## Format and days
 
 ### Day 1: From request to question
@@ -23468,6 +24019,18 @@ By the end, the participant can:
 - [FN-102 · Command Line, Git and Reproducible Projects](https://sdaiaacademy.github.io/en/courses/FN-102.md)
 - Writes Python functions and SQL queries
 - Uses Git and a lock-file environment
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 85%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 15%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -23563,6 +24126,18 @@ By the end, the participant can:
 - At least four further level 300 core courses, including DS-302 or DS-303
 - About ten hours a week for eight weeks
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 13%
+- Data Acquisition, Preparation & Quality: 18%
+- Machine Learning & Modelling: 15%
+- Experimentation, Causal Inference & Validation: 13%
+- Insight, Visualization & Communication: 17%
+- Responsible, Ethical & Data Governance: 12%
+- Professional Practice, Collaboration & Domain Knowledge: 12%
+
 ## Topics
 
 ### Framing and data
@@ -23626,6 +24201,18 @@ By the end, the participant can:
 ## Next courses
 
 - [DS-490 · Data Science Capstone: Defended Analysis](https://sdaiaacademy.github.io/en/courses/DS-490.md)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 69%
+- Data Acquisition, Preparation & Quality: 8%
+- Machine Learning & Modelling: 8%
+- Experimentation, Causal Inference & Validation: 15%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -23724,6 +24311,18 @@ By the end, the participant can:
 - [DS-303 · Causal Inference from Observational Data](https://sdaiaacademy.github.io/en/courses/DS-303.md)
 - Estimates propensity scores and reads balance diagnostics
 - Trains and cross-validates machine learning models in Python
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 23%
+- Experimentation, Causal Inference & Validation: 54%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 15%
+- Professional Practice, Collaboration & Domain Knowledge: 8%
 
 ## Format and days
 
@@ -23826,6 +24425,18 @@ By the end, the participant can:
 
 - [DS-490 · Data Science Capstone: Defended Analysis](https://sdaiaacademy.github.io/en/courses/DS-490.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 23%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 15%
+- Experimentation, Causal Inference & Validation: 39%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 23%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
+
 ## Format and days
 
 ### Day 1: Scores have standard errors
@@ -23922,6 +24533,18 @@ By the end, the participant can:
 - Tunes boosted-tree models with cross-validation
 - Backtests forecasters with rolling-origin cross-validation
 - Formulates a simple linear programme, or completes the pre-work
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 16%
+- Machine Learning & Modelling: 69%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 15%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -24020,6 +24643,18 @@ By the end, the participant can:
 - [DS-309 · Responsible Data Science: Privacy, Fairness and Documentation](https://sdaiaacademy.github.io/en/courses/DS-309.md)
 - Writes SQL with window functions and cleans data with a data-frame library
 - Has written a data contract and blocking quality rules for one table (DS-311 or equivalent)
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 77%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 0%
+- Responsible, Ethical & Data Governance: 23%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -24124,6 +24759,18 @@ By the end, the participant can:
 - Estimates a difference-in-differences model and reads an event-study plot
 - Runs a power calculation by simulation
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 8%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 23%
+- Insight, Visualization & Communication: 38%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 31%
+
 ## Format and days
 
 ### Day 1: What would show it worked
@@ -24226,6 +24873,18 @@ By the end, the participant can:
 
 - [DS-490 · Data Science Capstone: Defended Analysis](https://sdaiaacademy.github.io/en/courses/DS-490.md)
 
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 29%
+- Responsible, Ethical & Data Governance: 9%
+- Professional Practice, Collaboration & Domain Knowledge: 62%
+
 ## Format and days
 
 ### Day 1: Set the standard
@@ -24317,6 +24976,18 @@ By the end, the participant can:
 - [DS-307 · Metrics, Semantic Models and Dashboards](https://sdaiaacademy.github.io/en/courses/DS-307.md)
 - Writes SQL over a star schema, including window functions
 - Has defined metrics in a semantic layer or a BI calculation language
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 0%
+- Data Acquisition, Preparation & Quality: 23%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 69%
+- Responsible, Ethical & Data Governance: 8%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -24412,6 +25083,18 @@ By the end, the participant can:
 - [DS-403 · Statistical Evaluation of AI Systems](https://sdaiaacademy.github.io/en/courses/DS-403.md)
 - [DS-407 · Leading Analytical Work: Review, Standards and Stakeholders](https://sdaiaacademy.github.io/en/courses/DS-407.md)
 - Has completed two further level 400 courses, or can show an analysis they led from question to recommendation
+
+## Course hours by domain
+
+The share of this course's hours spent on each of the seven Data Science domains.
+
+- Statistics & Mathematical Foundations: 13%
+- Data Acquisition, Preparation & Quality: 18%
+- Machine Learning & Modelling: 15%
+- Experimentation, Causal Inference & Validation: 13%
+- Insight, Visualization & Communication: 17%
+- Responsible, Ethical & Data Governance: 12%
+- Professional Practice, Collaboration & Domain Knowledge: 12%
 
 ## Topics
 

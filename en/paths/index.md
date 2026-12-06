@@ -6,7 +6,7 @@ Start with one course, build the Foundations, then follow AI Engineering or Data
 
 The first course, before the Foundations.
 
-- [USE-FLU-202 · AI Productivity for Knowledge Work](../courses/USE-FLU-202.md): Level 200 · Apply, 30 h, Available
+- [Productivity](https://sdaiaacademy.github.io/productivity/): 4 days and a capstone day, Available
 
 ## Foundations
 
@@ -16,7 +16,7 @@ The base that AI Engineering and Data Science build on: programming, mathematics
 
 ### Level 100 · Explain
 
-- [FN-101 · Python for Data and AI Work](../courses/FN-101.md): Level 100 · Explain, 26 h, Available; Needs: USE-FLU-202
+- [FN-101 · Python for Data and AI Work](../courses/FN-101.md): Level 100 · Explain, 26 h, Available; Needs: Productivity
 - [FN-102 · Command Line, Git and Reproducible Projects](../courses/FN-102.md): Level 100 · Explain, 21 h, Available; Needs: FN-101
 - [FN-103 · Mathematics for Machine Learning: Vectors, Gradients and Probability](../courses/FN-103.md): Level 100 · Explain, 26 h, Available; Needs: FN-101
 - [FN-104 · SQL and Data Wrangling](../courses/FN-104.md): Level 100 · Explain, 26 h, Available; Needs: FN-101

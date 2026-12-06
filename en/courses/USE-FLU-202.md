@@ -2,7 +2,6 @@
 
 - Track: Data & AI Fluency
 - Path: [Fluency for Everyone](../paths/USE-FLU.md)
-- On the learning path: [Start here](../paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked 30-day follow-up task
 - Total hours: 30 h
