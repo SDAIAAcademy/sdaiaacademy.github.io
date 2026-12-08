@@ -42,7 +42,7 @@ In the order their prerequisites suggest.
 
 ### 3. [DEV-DAT-203 · Streaming and Change Data Capture](../courses/DEV-DAT-203.md)
 
-- Level 200 · Apply · Intensive · 30 h · In development
+- Level 200 · Apply · Intensive · 30 h · Available
 - Needs: DEV-DAT-201
 - Distinguish logs from queues and the three delivery guarantees, and state what each costs.
 - Configure a partitioned log with keys, schemas and consumer groups that preserve per-entity ordering.

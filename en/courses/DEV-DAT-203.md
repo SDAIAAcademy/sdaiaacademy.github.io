@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-dat-203/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-dat-203/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-dat-203/practice.html
 
 ## Description
 
@@ -28,6 +31,39 @@ By the end, the participant can:
 - [DEV-DAT-201 · Modern Data Engineering](DEV-DAT-201.md)
 - Runs multi-service applications with containers on a laptop
 - A laptop with about 16 GB of memory for the container stack, or a provided remote workspace
+
+## Format and days
+
+### Day 1: Logs, queues and events
+
+- Logs, queues and delivery guarantees
+- Partitions, keys and offsets
+- Consumer groups
+- Event schemas and compatibility
+
+### Day 2: Change data capture
+
+- Log-based versus query-based capture
+- Snapshots, deletes and schema changes
+- Personal data in change streams
+- The outbox pattern
+
+### Day 3: State and time
+
+- Event time and windows
+- Watermarks and late data
+- Keyed state and checkpoints
+- Joining streams with tables
+
+### Day 4: Correctness, tables and views
+
+- Delivery guarantees and idempotent sinks
+- Lag, back-pressure, dead letters and replays
+- Streams into open table formats
+- Views, latency budgets and running cost
+
+### Day 5: Capstone: the parcel lockers, defended with a live kill
+
 
 ## Topics
 

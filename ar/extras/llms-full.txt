@@ -13943,7 +13943,10 @@ Streaming and Change Data Capture
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-dat-203/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-dat-203/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-dat-203/practice.html
 
 ## الوصف
 
@@ -13965,6 +13968,39 @@ Streaming and Change Data Capture
 - [DEV-DAT-201 · هندسة البيانات الحديثة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-201.md)
 - يشغّل تطبيقات متعددة الخدمات باستخدام الحاويات على حاسب محمول
 - يتوفر لديه حاسب محمول بذاكرة تقارب 16 GB لتشغيل مجموعة الحاويات، أو بيئة عمل بعيدة تُوفَّر له
+
+## الصيغة والأيام
+
+### اليوم 1: Logs, queues and events
+
+- Logs, queues and delivery guarantees
+- Partitions, keys and offsets
+- Consumer groups
+- Event schemas and compatibility
+
+### اليوم 2: Change data capture
+
+- Log-based versus query-based capture
+- Snapshots, deletes and schema changes
+- Personal data in change streams
+- The outbox pattern
+
+### اليوم 3: State and time
+
+- Event time and windows
+- Watermarks and late data
+- Keyed state and checkpoints
+- Joining streams with tables
+
+### اليوم 4: Correctness, tables and views
+
+- Delivery guarantees and idempotent sinks
+- Lag, back-pressure, dead letters and replays
+- Streams into open table formats
+- Views, latency budgets and running cost
+
+### اليوم 5: Capstone: the parcel lockers, defended with a live kill
+
 
 ## الموضوعات
 

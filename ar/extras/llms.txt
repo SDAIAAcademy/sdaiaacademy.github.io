@@ -172,6 +172,7 @@
 - [FN-105 · كيف يعمل تعلم الآلة والنماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/FN-105.md): المستوى 100 · الشرح, 21 ساعة, متاح
 - [FN-106 · الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة](https://sdaiaacademy.github.io/ar/courses/FN-106.md): المستوى 100 · الشرح, 21 ساعة, متاح
 - [DEV-DAT-201 · هندسة البيانات الحديثة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-201.md): المستوى 200 · التطبيق, 36 ساعة, متاح
+- [DEV-DAT-203 · المعالجة التدفقية والتقاط تغيرات البيانات](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-203.md): المستوى 200 · التطبيق, 30 ساعة, متاح
 - [AE-201 · أسس تعلم الآلة وتقييم النماذج](https://sdaiaacademy.github.io/ar/courses/AE-201.md): المستوى 200 · التطبيق, 26 ساعة, متاح
 - [AE-202 · أساسيات التعلم العميق والذكاء الاصطناعي التوليدي](https://sdaiaacademy.github.io/ar/courses/AE-202.md): المستوى 200 · التطبيق, 26 ساعة, متاح
 - [AE-203 · بناء التطبيقات القائمة على النماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/AE-203.md): المستوى 200 · التطبيق, 26 ساعة, متاح
@@ -293,7 +294,6 @@
 - [DEV-INF-404 · معمارية حلول الذكاء الاصطناعي وسجلات القرار](https://sdaiaacademy.github.io/ar/courses/DEV-INF-404.md): المستوى 400 · التقييم, 36 ساعة, قيد التطوير
 - [DEV-INF-405 · معمارية النشر في البيئات الخاضعة للتنظيم والبيئات السيادية](https://sdaiaacademy.github.io/ar/courses/DEV-INF-405.md): المستوى 400 · التقييم, 16 ساعة, قيد التطوير
 - [DEV-DAT-202 · هندسة التحليلات والطبقات الدلالية](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-202.md): المستوى 200 · التطبيق, 30 ساعة, قيد التطوير
-- [DEV-DAT-203 · المعالجة التدفقية والتقاط تغيرات البيانات](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-203.md): المستوى 200 · التطبيق, 30 ساعة, قيد التطوير
 - [DEV-DAT-204 · جودة البيانات والعقود وقابلية المراقبة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-204.md): المستوى 200 · التطبيق, 24 ساعة, قيد التطوير
 - [DEV-DAT-301 · نمذجة البيانات: من النموذج المفاهيمي إلى النموذج الدلالي](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-301.md): المستوى 300 · التطوير, 30 ساعة, قيد التطوير
 - [DEV-DAT-302 · البنية التحتية للبيانات لأنظمة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-302.md): المستوى 300 · التطوير, 36 ساعة, قيد التطوير
