@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-dat-202/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-dat-202/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-dat-202/practice.html
 
 ## Description
 
@@ -27,6 +30,39 @@ By the end, the participant can:
 
 - [DEV-DAT-201 · Modern Data Engineering](DEV-DAT-201.md)
 - Uses Git to branch, commit and open a review
+
+## Format and days
+
+### Day 1: One definition of net revenue
+
+- Three dashboards, three numbers
+- Layered models reviewed through continuous integration
+- Simple, ratio, cumulative and derived metrics
+- Grain, time spines and fan-out traps
+
+### Day 2: Tested metrics and the semantic model
+
+- Reconciliation tests, documentation and ownership
+- Entities, joins and dimensions
+- Access rules and classification-aware fields
+- Pre-aggregation, caching and query cost
+
+### Day 3: The semantic layer as the contract
+
+- Open interchange specifications and portability
+- Version-controlled definitions
+- Certified versus exploratory content
+- One metric edit through a pull request
+
+### Day 4: Natural-language querying, measured
+
+- Text-to-SQL failure modes
+- Context from semantic layer, glossary and examples
+- Execution accuracy and safeguards
+- Deciding what to route
+
+### Day 5: Capstone: a new subject area, its evaluation and its memo
+
 
 ## Topics
 

@@ -172,6 +172,7 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [FN-105 · How Machine Learning and Language Models Work](https://sdaiaacademy.github.io/en/courses/FN-105.md): Level 100 · Explain, 21 h, Available
 - [FN-106 · Responsible Data and AI Practice in the Kingdom](https://sdaiaacademy.github.io/en/courses/FN-106.md): Level 100 · Explain, 21 h, Available
 - [DEV-DAT-201 · Modern Data Engineering](https://sdaiaacademy.github.io/en/courses/DEV-DAT-201.md): Level 200 · Apply, 36 h, Available
+- [DEV-DAT-202 · Analytics Engineering and Semantic Layers](https://sdaiaacademy.github.io/en/courses/DEV-DAT-202.md): Level 200 · Apply, 30 h, Available
 - [DEV-DAT-203 · Streaming and Change Data Capture](https://sdaiaacademy.github.io/en/courses/DEV-DAT-203.md): Level 200 · Apply, 30 h, Available
 - [DEV-DAT-204 · Data Quality, Contracts and Observability](https://sdaiaacademy.github.io/en/courses/DEV-DAT-204.md): Level 200 · Apply, 24 h, Available
 - [AE-201 · Machine Learning Foundations and Model Evaluation](https://sdaiaacademy.github.io/en/courses/AE-201.md): Level 200 · Apply, 26 h, Available
@@ -294,7 +295,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-INF-403 · Designing an Internal AI Platform](https://sdaiaacademy.github.io/en/courses/DEV-INF-403.md): Level 400 · Evaluate, 40 h, In development
 - [DEV-INF-404 · AI Solution Architecture and Decision Records](https://sdaiaacademy.github.io/en/courses/DEV-INF-404.md): Level 400 · Evaluate, 36 h, In development
 - [DEV-INF-405 · Regulated and Sovereign Deployment Architecture](https://sdaiaacademy.github.io/en/courses/DEV-INF-405.md): Level 400 · Evaluate, 16 h, In development
-- [DEV-DAT-202 · Analytics Engineering and Semantic Layers](https://sdaiaacademy.github.io/en/courses/DEV-DAT-202.md): Level 200 · Apply, 30 h, In development
 - [DEV-DAT-301 · Data Modelling: Conceptual to Semantic](https://sdaiaacademy.github.io/en/courses/DEV-DAT-301.md): Level 300 · Develop, 30 h, In development
 - [DEV-DAT-302 · Data Infrastructure for AI](https://sdaiaacademy.github.io/en/courses/DEV-DAT-302.md): Level 300 · Develop, 36 h, In development
 - [DEV-DAT-303 · Data Platform Operations: Reliability, Security and Cost](https://sdaiaacademy.github.io/en/courses/DEV-DAT-303.md): Level 300 · Develop, 30 h, In development

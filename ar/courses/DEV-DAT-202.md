@@ -8,7 +8,10 @@ Analytics Engineering and Semantic Layers
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-dat-202/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-dat-202/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-dat-202/practice.html
 
 ## الوصف
 
@@ -29,6 +32,39 @@ Analytics Engineering and Semantic Layers
 
 - [DEV-DAT-201 · هندسة البيانات الحديثة](DEV-DAT-201.md)
 - يستخدم Git لإنشاء الفروع والإيداع وفتح طلب مراجعة
+
+## الصيغة والأيام
+
+### اليوم 1: One definition of net revenue
+
+- Three dashboards, three numbers
+- Layered models reviewed through continuous integration
+- Simple, ratio, cumulative and derived metrics
+- Grain, time spines and fan-out traps
+
+### اليوم 2: Tested metrics and the semantic model
+
+- Reconciliation tests, documentation and ownership
+- Entities, joins and dimensions
+- Access rules and classification-aware fields
+- Pre-aggregation, caching and query cost
+
+### اليوم 3: The semantic layer as the contract
+
+- Open interchange specifications and portability
+- Version-controlled definitions
+- Certified versus exploratory content
+- One metric edit through a pull request
+
+### اليوم 4: Natural-language querying, measured
+
+- Text-to-SQL failure modes
+- Context from semantic layer, glossary and examples
+- Execution accuracy and safeguards
+- Deciding what to route
+
+### اليوم 5: Capstone: a new subject area, its evaluation and its memo
+
 
 ## الموضوعات
 

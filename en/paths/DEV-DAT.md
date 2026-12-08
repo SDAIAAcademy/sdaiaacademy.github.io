@@ -31,7 +31,7 @@ In the order their prerequisites suggest.
 
 ### 2. [DEV-DAT-202 · Analytics Engineering and Semantic Layers](../courses/DEV-DAT-202.md)
 
-- Level 200 · Apply · Intensive · 30 h · In development
+- Level 200 · Apply · Intensive · 30 h · Available
 - Needs: DEV-DAT-201
 - Explain how a semantic layer differs from a dimensional model and from a business intelligence (BI) tool's internal model.
 - Implement metric definitions as code, including ratios, time grains and filters, with tests that reconcile them to source totals.
