@@ -172,6 +172,7 @@
 - [FN-105 · كيف يعمل تعلم الآلة والنماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/FN-105.md): المستوى 100 · الشرح, 21 ساعة, متاح
 - [FN-106 · الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة](https://sdaiaacademy.github.io/ar/courses/FN-106.md): المستوى 100 · الشرح, 21 ساعة, متاح
 - [DEV-LLM-204 · ذكاء الوثائق: التحليل والاستخراج والاسترجاع متعدد الوسائط](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-204.md): المستوى 200 · التطبيق, 16 ساعة, متاح
+- [DEV-INF-201 · أنظمة تعلم الآلة على جهاز واحد](https://sdaiaacademy.github.io/ar/courses/DEV-INF-201.md): المستوى 200 · التطبيق, 36 ساعة, متاح
 - [DEV-DAT-201 · هندسة البيانات الحديثة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-201.md): المستوى 200 · التطبيق, 36 ساعة, متاح
 - [DEV-DAT-202 · هندسة التحليلات والطبقات الدلالية](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-202.md): المستوى 200 · التطبيق, 30 ساعة, متاح
 - [DEV-DAT-203 · المعالجة التدفقية والتقاط تغيرات البيانات](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-203.md): المستوى 200 · التطبيق, 30 ساعة, متاح
@@ -285,7 +286,6 @@
 - [DEV-OPS-303 · تشغيل وكلاء الذكاء الاصطناعي: التنفيذ الدائم والعزل وإعادة تشغيل آثار التنفيذ](https://sdaiaacademy.github.io/ar/courses/DEV-OPS-303.md): المستوى 300 · التطوير, 16 ساعة, قيد التطوير
 - [DEV-OPS-304 · هندسة تكلفة الذكاء الاصطناعي: البوابات والتوجيه والتخزين المؤقت واقتصاديات الوحدة](https://sdaiaacademy.github.io/ar/courses/DEV-OPS-304.md): المستوى 300 · التطوير, 16 ساعة, قيد التطوير
 - [DEV-OPS-401 · هندسة الاعتمادية لخدمات الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/DEV-OPS-401.md): المستوى 400 · التقييم, 36 ساعة, قيد التطوير
-- [DEV-INF-201 · أنظمة تعلم الآلة على جهاز واحد](https://sdaiaacademy.github.io/ar/courses/DEV-INF-201.md): المستوى 200 · التطبيق, 36 ساعة, قيد التطوير
 - [DEV-INF-301 · تنسيق الحاويات لأعباء عمل الذكاء الاصطناعي: المسرِّعات والجدولة والتوسع التلقائي](https://sdaiaacademy.github.io/ar/courses/DEV-INF-301.md): المستوى 300 · التطوير, 36 ساعة, قيد التطوير
 - [DEV-INF-302 · البنية التحتية للذكاء الاصطناعي وتخطيط السعة](https://sdaiaacademy.github.io/ar/courses/DEV-INF-302.md): المستوى 300 · التطوير, 16 ساعة, قيد التطوير
 - [DEV-INF-303 · الذكاء الاصطناعي على الأجهزة الطرفية: النماذج الصغيرة والمعالجات العصبية](https://sdaiaacademy.github.io/ar/courses/DEV-INF-303.md): المستوى 300 · التطوير, 30 ساعة, قيد التطوير

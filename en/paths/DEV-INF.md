@@ -20,7 +20,7 @@ In the order their prerequisites suggest.
 
 ### 1. [DEV-INF-201 · Machine Learning Systems on One Machine](../courses/DEV-INF-201.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Needs: FND-PRG-101, FND-AIC-101
 - Compute a first-order time estimate with the roofline model and identify whether data, algorithm or machine binds the workload.
 - Measure where time goes in a training step and explain the gap from the estimate.

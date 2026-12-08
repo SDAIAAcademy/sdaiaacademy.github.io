@@ -8,7 +8,10 @@ Machine Learning Systems on One Machine
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 36 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-inf-201/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-inf-201/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-inf-201/practice.html
 
 ## الوصف
 
@@ -41,6 +44,39 @@ Machine Learning Systems on One Machine
 - [DEV-INF-304 · تعلم الآلة المدمج على المتحكمات الدقيقة](DEV-INF-304.md)
 - [DEV-INF-401 · هندسة أداء الاستنتاج وتكلفته](DEV-INF-401.md)
 - [DEV-INF-402 · توسيع أنظمة تعلم الآلة: التدريب الموزع وأساطيل الحوسبة](DEV-INF-402.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Estimates first
+
+- Deployment paradigms from data centre to microcontroller
+- Roofline model and arithmetic intensity
+- Finding the binding constraint first
+- Tensors, operators and automatic differentiation
+
+### اليوم 2: Frameworks and training
+
+- Eager execution, graph capture and compilation
+- Training memory
+- Mixed precision and activation checkpointing
+- Input pipelines and data loading
+
+### اليوم 3: Compression, acceleration and honest benchmarks
+
+- Numerical formats and post-training quantisation with calibration
+- Pruning and distillation, with the accuracy cost measured
+- Vectorisation, tiling and operator fusion
+- Benchmark hygiene and percentiles
+
+### اليوم 4: Serving and the decision
+
+- Latency budgets and queueing under load
+- Dynamic batching and key-value caching
+- Energy per inference; hand-off to DEV-OPS-201
+- Two targets and a ship, restrict or hold decision
+
+### اليوم 5: Capstone: one model, two targets, one decision
+
 
 ## الموضوعات
 

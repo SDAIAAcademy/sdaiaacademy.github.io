@@ -172,6 +172,7 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [FN-105 · How Machine Learning and Language Models Work](https://sdaiaacademy.github.io/en/courses/FN-105.md): Level 100 · Explain, 21 h, Available
 - [FN-106 · Responsible Data and AI Practice in the Kingdom](https://sdaiaacademy.github.io/en/courses/FN-106.md): Level 100 · Explain, 21 h, Available
 - [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](https://sdaiaacademy.github.io/en/courses/DEV-LLM-204.md): Level 200 · Apply, 16 h, Available
+- [DEV-INF-201 · Machine Learning Systems on One Machine](https://sdaiaacademy.github.io/en/courses/DEV-INF-201.md): Level 200 · Apply, 36 h, Available
 - [DEV-DAT-201 · Modern Data Engineering](https://sdaiaacademy.github.io/en/courses/DEV-DAT-201.md): Level 200 · Apply, 36 h, Available
 - [DEV-DAT-202 · Analytics Engineering and Semantic Layers](https://sdaiaacademy.github.io/en/courses/DEV-DAT-202.md): Level 200 · Apply, 30 h, Available
 - [DEV-DAT-203 · Streaming and Change Data Capture](https://sdaiaacademy.github.io/en/courses/DEV-DAT-203.md): Level 200 · Apply, 30 h, Available
@@ -285,7 +286,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-OPS-303 · Operating AI Agents: Durable Execution, Sandboxing and Replay](https://sdaiaacademy.github.io/en/courses/DEV-OPS-303.md): Level 300 · Develop, 16 h, In development
 - [DEV-OPS-304 · AI Cost Engineering: Gateways, Routing, Caching and Unit Economics](https://sdaiaacademy.github.io/en/courses/DEV-OPS-304.md): Level 300 · Develop, 16 h, In development
 - [DEV-OPS-401 · Reliability Engineering for AI Services](https://sdaiaacademy.github.io/en/courses/DEV-OPS-401.md): Level 400 · Evaluate, 36 h, In development
-- [DEV-INF-201 · Machine Learning Systems on One Machine](https://sdaiaacademy.github.io/en/courses/DEV-INF-201.md): Level 200 · Apply, 36 h, In development
 - [DEV-INF-301 · Container Orchestration for AI Workloads: Accelerators, Scheduling and Autoscaling](https://sdaiaacademy.github.io/en/courses/DEV-INF-301.md): Level 300 · Develop, 36 h, In development
 - [DEV-INF-302 · AI Infrastructure and Capacity Planning](https://sdaiaacademy.github.io/en/courses/DEV-INF-302.md): Level 300 · Develop, 16 h, In development
 - [DEV-INF-303 · Edge and On-Device AI: Small Models and Neural Processors](https://sdaiaacademy.github.io/en/courses/DEV-INF-303.md): Level 300 · Develop, 30 h, In development

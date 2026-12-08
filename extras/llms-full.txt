@@ -12835,7 +12835,10 @@ By the end, the participant can:
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-inf-201/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-inf-201/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-inf-201/practice.html
 
 ## Description
 
@@ -12868,6 +12871,39 @@ By the end, the participant can:
 - [DEV-INF-304 · Embedded Machine Learning on Microcontrollers](https://sdaiaacademy.github.io/en/courses/DEV-INF-304.md)
 - [DEV-INF-401 · Inference Performance and Cost Engineering](https://sdaiaacademy.github.io/en/courses/DEV-INF-401.md)
 - [DEV-INF-402 · Scaling Machine Learning Systems: Distributed Training and Fleets](https://sdaiaacademy.github.io/en/courses/DEV-INF-402.md)
+
+## Format and days
+
+### Day 1: Estimates first
+
+- Deployment paradigms from data centre to microcontroller
+- Roofline model and arithmetic intensity
+- Finding the binding constraint first
+- Tensors, operators and automatic differentiation
+
+### Day 2: Frameworks and training
+
+- Eager execution, graph capture and compilation
+- Training memory
+- Mixed precision and activation checkpointing
+- Input pipelines and data loading
+
+### Day 3: Compression, acceleration and honest benchmarks
+
+- Numerical formats and post-training quantisation with calibration
+- Pruning and distillation, with the accuracy cost measured
+- Vectorisation, tiling and operator fusion
+- Benchmark hygiene and percentiles
+
+### Day 4: Serving and the decision
+
+- Latency budgets and queueing under load
+- Dynamic batching and key-value caching
+- Energy per inference; hand-off to DEV-OPS-201
+- Two targets and a ship, restrict or hold decision
+
+### Day 5: Capstone: one model, two targets, one decision
+
 
 ## Topics
 
