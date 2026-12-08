@@ -41,7 +41,7 @@ In the order their prerequisites suggest.
 
 ### 3. [DEV-LLM-203 · Retrieval and Knowledge Engineering for Language Model Systems](../courses/DEV-LLM-203.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Needs: DEV-LLM-201
 - Distinguish lexical, dense, hybrid, multi-vector and agentic retrieval and the query types each suits.
 - Implement hybrid retrieval with rank fusion and a cross-encoder reranker.

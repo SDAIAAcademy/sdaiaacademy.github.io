@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-llm-203/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-llm-203/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-llm-203/practice.html
 
 ## Description
 
@@ -27,6 +30,39 @@ By the end, the participant can:
 
 - [DEV-LLM-201 · Building Applications on Language Models](DEV-LLM-201.md)
 - Writes SQL with joins and grouping
+
+## Format and days
+
+### Day 1: Lexical, dense and hybrid search
+
+- BM25 and inverted indexes
+- Approximate nearest-neighbour indexes
+- Rank fusion and reranking
+- Arabic morphology in lexical search
+
+### Day 2: Preparing the corpus and choosing the tool
+
+- Chunking by structure
+- Metadata, dates and deduplication
+- Long context versus retrieval
+- The cheapest tool that works first
+
+### Day 3: Agentic search, memory and schemas
+
+- Query rewriting and decomposition
+- Offloading large results to files
+- Memory files and wikis: bloat and staleness
+- Schema grounding
+
+### Day 4: Governed numbers, permissions and trust
+
+- Semantic layers and governed metrics
+- Validating generated SQL
+- Permission filters before ranking
+- Untrusted text, citations and source dates
+
+### Day 5: Capstone: a knowledge assistant and its defence
+
 
 ## Topics
 
