@@ -171,6 +171,7 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [FN-104 · SQL and Data Wrangling](https://sdaiaacademy.github.io/en/courses/FN-104.md): Level 100 · Explain, 26 h, Available
 - [FN-105 · How Machine Learning and Language Models Work](https://sdaiaacademy.github.io/en/courses/FN-105.md): Level 100 · Explain, 21 h, Available
 - [FN-106 · Responsible Data and AI Practice in the Kingdom](https://sdaiaacademy.github.io/en/courses/FN-106.md): Level 100 · Explain, 21 h, Available
+- [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](https://sdaiaacademy.github.io/en/courses/DEV-LLM-204.md): Level 200 · Apply, 16 h, Available
 - [DEV-DAT-201 · Modern Data Engineering](https://sdaiaacademy.github.io/en/courses/DEV-DAT-201.md): Level 200 · Apply, 36 h, Available
 - [DEV-DAT-202 · Analytics Engineering and Semantic Layers](https://sdaiaacademy.github.io/en/courses/DEV-DAT-202.md): Level 200 · Apply, 30 h, Available
 - [DEV-DAT-203 · Streaming and Change Data Capture](https://sdaiaacademy.github.io/en/courses/DEV-DAT-203.md): Level 200 · Apply, 30 h, Available
@@ -254,7 +255,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-LLM-201 · Building Applications on Language Models](https://sdaiaacademy.github.io/en/courses/DEV-LLM-201.md): Level 200 · Apply, 36 h, In development
 - [DEV-LLM-202 · Applied Natural Language Processing Engineering](https://sdaiaacademy.github.io/en/courses/DEV-LLM-202.md): Level 200 · Apply, 30 h, In development
 - [DEV-LLM-203 · Retrieval and Knowledge Engineering for Language Model Systems](https://sdaiaacademy.github.io/en/courses/DEV-LLM-203.md): Level 200 · Apply, 36 h, In development
-- [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](https://sdaiaacademy.github.io/en/courses/DEV-LLM-204.md): Level 200 · Apply, 16 h, In development
 - [DEV-LLM-205 · Voice and Conversational Applications](https://sdaiaacademy.github.io/en/courses/DEV-LLM-205.md): Level 200 · Apply, 16 h, In development
 - [DEV-LLM-301 · Model Adaptation for Applications: Fine-Tuning, Distillation and Small Models](https://sdaiaacademy.github.io/en/courses/DEV-LLM-301.md): Level 300 · Develop, 36 h, In development
 - [DEV-LLM-302 · Arabic and Multilingual Language Applications](https://sdaiaacademy.github.io/en/courses/DEV-LLM-302.md): Level 300 · Develop, 30 h, In development

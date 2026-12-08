@@ -52,7 +52,7 @@ In the order their prerequisites suggest.
 
 ### 4. [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](../courses/DEV-LLM-204.md)
 
-- Level 200 · Apply · Workshop · 16 h · In development
+- Level 200 · Apply · Workshop · 16 h · Available
 - Needs: DEV-LLM-201
 - Compare pipeline parsers, small document models and general vision-language models for layout, tables and Arabic text.
 - Measure parsing quality separately from extraction with edit distance and table-structure scores.

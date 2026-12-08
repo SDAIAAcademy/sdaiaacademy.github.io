@@ -171,6 +171,7 @@
 - [FN-104 · لغة SQL ومعالجة البيانات وتجهيزها](https://sdaiaacademy.github.io/ar/courses/FN-104.md): المستوى 100 · الشرح, 26 ساعة, متاح
 - [FN-105 · كيف يعمل تعلم الآلة والنماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/FN-105.md): المستوى 100 · الشرح, 21 ساعة, متاح
 - [FN-106 · الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة](https://sdaiaacademy.github.io/ar/courses/FN-106.md): المستوى 100 · الشرح, 21 ساعة, متاح
+- [DEV-LLM-204 · ذكاء الوثائق: التحليل والاستخراج والاسترجاع متعدد الوسائط](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-204.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [DEV-DAT-201 · هندسة البيانات الحديثة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-201.md): المستوى 200 · التطبيق, 36 ساعة, متاح
 - [DEV-DAT-202 · هندسة التحليلات والطبقات الدلالية](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-202.md): المستوى 200 · التطبيق, 30 ساعة, متاح
 - [DEV-DAT-203 · المعالجة التدفقية والتقاط تغيرات البيانات](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-203.md): المستوى 200 · التطبيق, 30 ساعة, متاح
@@ -254,7 +255,6 @@
 - [DEV-LLM-201 · بناء التطبيقات على النماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-201.md): المستوى 200 · التطبيق, 36 ساعة, قيد التطوير
 - [DEV-LLM-202 · هندسة معالجة اللغات الطبيعية التطبيقية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-202.md): المستوى 200 · التطبيق, 30 ساعة, قيد التطوير
 - [DEV-LLM-203 · هندسة الاسترجاع والمعرفة لأنظمة النماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-203.md): المستوى 200 · التطبيق, 36 ساعة, قيد التطوير
-- [DEV-LLM-204 · ذكاء الوثائق: التحليل والاستخراج والاسترجاع متعدد الوسائط](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-204.md): المستوى 200 · التطبيق, 16 ساعة, قيد التطوير
 - [DEV-LLM-205 · التطبيقات الصوتية والمحادثية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-205.md): المستوى 200 · التطبيق, 16 ساعة, قيد التطوير
 - [DEV-LLM-301 · تكييف النماذج للتطبيقات: الضبط الدقيق والتقطير والنماذج الصغيرة](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-301.md): المستوى 300 · التطوير, 36 ساعة, قيد التطوير
 - [DEV-LLM-302 · التطبيقات اللغوية العربية ومتعددة اللغات](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-302.md): المستوى 300 · التطوير, 30 ساعة, قيد التطوير

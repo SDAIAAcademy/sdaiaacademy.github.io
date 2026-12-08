@@ -10959,7 +10959,10 @@ Document Intelligence: Parsing, Extraction and Multimodal Retrieval
 - الصيغة: ورشة عمل: يومان فيهما مختبرات ومشروع بناء قصير، مع عمل تحضيري موجه
 - إجمالي الساعات: 16 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-llm-204/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-llm-204/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-llm-204/practice.html
 
 ## الوصف
 
@@ -10979,6 +10982,21 @@ Document Intelligence: Parsing, Extraction and Multimodal Retrieval
 
 - [DEV-LLM-201 · بناء التطبيقات على النماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-201.md)
 - يتحقق من صحة مخرجات النموذج مقابل مخطط بيانات بلغة بايثون
+
+## الصيغة والأيام
+
+### اليوم 1: Parse, then extract
+
+- Parsing pages and scoring the parse
+- Extraction with validation
+
+### اليوم 2: Retrieve and review
+
+- Page images as retrieval units
+- Confidence, abstention and review
+
+### اليوم 3: Capstone: an extraction pipeline and its defence
+
 
 ## الموضوعات
 

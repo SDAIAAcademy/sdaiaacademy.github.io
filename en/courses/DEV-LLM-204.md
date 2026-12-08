@@ -6,7 +6,10 @@
 - Format: Workshop: two days with labs and a short build project, with guided pre-work
 - Total hours: 16 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-llm-204/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-llm-204/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-llm-204/practice.html
 
 ## Description
 
@@ -26,6 +29,21 @@ By the end, the participant can:
 
 - [DEV-LLM-201 · Building Applications on Language Models](DEV-LLM-201.md)
 - Validates model output against a schema in Python
+
+## Format and days
+
+### Day 1: Parse, then extract
+
+- Parsing pages and scoring the parse
+- Extraction with validation
+
+### Day 2: Retrieve and review
+
+- Page images as retrieval units
+- Confidence, abstention and review
+
+### Day 3: Capstone: an extraction pipeline and its defence
+
 
 ## Topics
 
