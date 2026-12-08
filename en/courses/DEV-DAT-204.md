@@ -6,7 +6,10 @@
 - Format: Intensive: 3 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 24 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-dat-204/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-dat-204/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-dat-204/practice.html
 
 ## Description
 
@@ -27,6 +30,32 @@ By the end, the participant can:
 
 - [DEV-DAT-201 · Modern Data Engineering](DEV-DAT-201.md)
 - Runs and edits an orchestrated pipeline locally
+
+## Format and days
+
+### Day 1: Measure what consumers need
+
+- Dimensions as checks
+- Profiling
+- Rules with owners
+- Scores and trends
+
+### Day 2: Gate and agree
+
+- Warn, block or quarantine
+- Volume and distribution
+- Contracts with service levels
+- Versions in CI
+
+### Day 3: Trace and respond
+
+- Lineage as run events
+- Signals and routing
+- Root cause through lineage
+- The incident
+
+### Day 4: Capstone: quality controls for the prior-approval pipeline
+
 
 ## Topics
 

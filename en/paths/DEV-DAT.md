@@ -53,7 +53,7 @@ In the order their prerequisites suggest.
 
 ### 4. [DEV-DAT-204 · Data Quality, Contracts and Observability](../courses/DEV-DAT-204.md)
 
-- Level 200 · Apply · Intensive · 24 h · In development
+- Level 200 · Apply · Intensive · 24 h · Available
 - Needs: DEV-DAT-201
 - Describe the data quality dimensions and match each to a check that runs inside a pipeline.
 - Analyse tables with column, relationship and dependency profiling to propose rules.

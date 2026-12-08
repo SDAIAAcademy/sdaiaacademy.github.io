@@ -14048,7 +14048,10 @@ Data Quality, Contracts and Observability
 - الصيغة: دورة مكثفة: 3 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 24 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-dat-204/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-dat-204/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-dat-204/practice.html
 
 ## الوصف
 
@@ -14069,6 +14072,32 @@ Data Quality, Contracts and Observability
 
 - [DEV-DAT-201 · هندسة البيانات الحديثة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-201.md)
 - يشغّل مسار معالجة منسَّقًا ويعدّله على جهازه المحلي
+
+## الصيغة والأيام
+
+### اليوم 1: Measure what consumers need
+
+- Dimensions as checks
+- Profiling
+- Rules with owners
+- Scores and trends
+
+### اليوم 2: Gate and agree
+
+- Warn, block or quarantine
+- Volume and distribution
+- Contracts with service levels
+- Versions in CI
+
+### اليوم 3: Trace and respond
+
+- Lineage as run events
+- Signals and routing
+- Root cause through lineage
+- The incident
+
+### اليوم 4: Capstone: quality controls for the prior-approval pipeline
+
 
 ## الموضوعات
 
