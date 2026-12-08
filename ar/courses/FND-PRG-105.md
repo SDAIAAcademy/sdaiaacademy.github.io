@@ -8,7 +8,10 @@ Computer Systems and Cloud Essentials for AI Work
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-prg-105/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-prg-105/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-prg-105/practice.html
 
 ## الوصف
 
@@ -33,6 +36,39 @@ Computer Systems and Cloud Essentials for AI Work
 ## المقررات التالية
 
 - [DEV-SWE-202 · خدمات الواجهة الخلفية والواجهات البرمجية لتطبيقات الذكاء الاصطناعي](DEV-SWE-202.md)
+
+## الصيغة والأيام
+
+### اليوم 1: One machine under load
+
+- Cores, threads and accelerators
+- Memory hierarchy and bandwidth
+- Storage throughput
+- Processes, threads and the global interpreter lock
+
+### اليوم 2: Models in memory, and waiting well
+
+- Model memory from parameter count and number format
+- Loading weights: what the process really holds
+- Asynchronous input and output
+- What limits a workload
+
+### اليوم 3: Networks and APIs
+
+- Addresses, ports and name lookup
+- Transport encryption, methods, status codes and headers
+- Timeouts and retries
+- Rate limits
+
+### اليوم 4: Containers and the cloud
+
+- Pushing an image to a registry and running it remotely
+- Compute, object storage and managed services; regions and residency
+- Identity, roles and least privilege
+- Cost basics, idle resources and teardown
+
+### اليوم 5: Capstone: size, price and run a batch inference job
+
 
 ## الموضوعات
 

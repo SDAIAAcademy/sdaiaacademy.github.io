@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-prg-105/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-prg-105/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-prg-105/practice.html
 
 ## Description
 
@@ -31,6 +34,39 @@ By the end, the participant can:
 ## Next courses
 
 - [DEV-SWE-202 · Back-End Services and Interfaces for AI Applications](DEV-SWE-202.md)
+
+## Format and days
+
+### Day 1: One machine under load
+
+- Cores, threads and accelerators
+- Memory hierarchy and bandwidth
+- Storage throughput
+- Processes, threads and the global interpreter lock
+
+### Day 2: Models in memory, and waiting well
+
+- Model memory from parameter count and number format
+- Loading weights: what the process really holds
+- Asynchronous input and output
+- What limits a workload
+
+### Day 3: Networks and APIs
+
+- Addresses, ports and name lookup
+- Transport encryption, methods, status codes and headers
+- Timeouts and retries
+- Rate limits
+
+### Day 4: Containers and the cloud
+
+- Pushing an image to a registry and running it remotely
+- Compute, object storage and managed services; regions and residency
+- Identity, roles and least privilege
+- Cost basics, idle resources and teardown
+
+### Day 5: Capstone: size, price and run a batch inference job
+
 
 ## Topics
 

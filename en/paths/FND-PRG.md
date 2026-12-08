@@ -62,7 +62,7 @@ In the order their prerequisites suggest.
 
 ### 5. [FND-PRG-105 · Computer Systems and Cloud Essentials for AI Work](../courses/FND-PRG-105.md)
 
-- Level 100 · Explain · Intensive · 30 h · In development
+- Level 100 · Explain · Intensive · 30 h · Available
 - Needs: FND-PRG-101, FND-PRG-102
 - Explain the memory hierarchy and how accelerators differ from processors, and identify what limits a workload.
 - Describe the steps between calling an API and receiving its response, from name lookup to status code.
