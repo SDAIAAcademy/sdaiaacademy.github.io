@@ -73,7 +73,7 @@ In the order their prerequisites suggest.
 
 ### 6. [FND-PRG-106 · Code Reading and Debugging without Assistance](../courses/FND-PRG-106.md)
 
-- Level 100 · Explain · Workshop · 12 h · In development
+- Level 100 · Explain · Workshop · 12 h · Available
 - Needs: FND-PRG-101
 - Read unfamiliar code and state its output, including the effects of aliasing, scope and mutation.
 - Explain what a traceback or failing assertion reveals about where and what a fault is.

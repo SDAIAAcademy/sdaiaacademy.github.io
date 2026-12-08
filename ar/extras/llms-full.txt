@@ -8237,7 +8237,10 @@ Code Reading and Debugging without Assistance
 - الصيغة: ورشة عمل: يومان من التدريبات المتكررة واختبار عملي مراقب
 - إجمالي الساعات: 12 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-prg-106/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-prg-106/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-prg-106/practice.html
 
 ## الوصف
 
@@ -8257,6 +8260,25 @@ Code Reading and Debugging without Assistance
 
 - [FND-PRG-101 · البرمجة بلغة بايثون للبيانات والذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/FND-PRG-101.md)
 - يشغّل أوامر الطرفية؛ وتُقدَّم أوامر Git جاهزة
+
+## الصيغة والأيام
+
+### اليوم 1: Read before you run
+
+- Predict the output
+- Parsons problems and faded examples
+- Finding your way in a codebase
+- Reproduce, shrink, isolate, fix
+
+### اليوم 2: Hunt with method and tools
+
+- Bisecting history
+- What a traceback tells you
+- Debugger, assertions and logging
+- Assistants afterwards
+
+### اليوم 3: Supervised practical
+
 
 ## الموضوعات
 

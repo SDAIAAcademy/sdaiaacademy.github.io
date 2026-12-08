@@ -6,7 +6,10 @@
 - Format: Workshop: two days of drills and a supervised practical
 - Total hours: 12 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-prg-106/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-prg-106/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-prg-106/practice.html
 
 ## Description
 
@@ -26,6 +29,25 @@ By the end, the participant can:
 
 - [FND-PRG-101 · Python Programming for Data and AI](FND-PRG-101.md)
 - Runs terminal commands; Git commands are supplied
+
+## Format and days
+
+### Day 1: Read before you run
+
+- Predict the output
+- Parsons problems and faded examples
+- Finding your way in a codebase
+- Reproduce, shrink, isolate, fix
+
+### Day 2: Hunt with method and tools
+
+- Bisecting history
+- What a traceback tells you
+- Debugger, assertions and logging
+- Assistants afterwards
+
+### Day 3: Supervised practical
+
 
 ## Topics
 
