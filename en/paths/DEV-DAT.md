@@ -20,7 +20,7 @@ In the order their prerequisites suggest.
 
 ### 1. [DEV-DAT-201 · Modern Data Engineering](../courses/DEV-DAT-201.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Needs: FND-DAT-101, FND-PRG-102
 - Distinguish transactional, warehouse, lake and lakehouse platforms and the workloads each serves.
 - Analyse raw extracts with window functions, deduplication and incremental predicates in analytical SQL.

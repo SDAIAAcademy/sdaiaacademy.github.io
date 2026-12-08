@@ -13772,7 +13772,10 @@ Modern Data Engineering
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 36 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-dat-201/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-dat-201/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-dat-201/practice.html
 
 ## الوصف
 
@@ -13804,6 +13807,39 @@ Modern Data Engineering
 - [DEV-DAT-302 · البنية التحتية للبيانات لأنظمة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-302.md)
 - [DEV-DAT-303 · تشغيل منصات البيانات: الاعتمادية والأمن والتكلفة](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-303.md)
 - [DEV-DAT-401 · معمارية البيانات](https://sdaiaacademy.github.io/ar/courses/DEV-DAT-401.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Platform shapes and analytical SQL
+
+- Transactional and analytical systems, and ELT
+- Raw, cleaned and served zones
+- Window functions and incremental predicates
+- Columnar files and partitioning
+
+### اليوم 2: Ingestion and change
+
+- Schema drift and idempotent loads
+- Change data capture, merge and slowly changing dimensions
+- Single node first, distributed when measured
+- Classifying fields and dropping what is not needed
+
+### اليوم 3: Modelling, transformation and contracts
+
+- Grain, facts and dimensions
+- Tests, environments and state-aware builds
+- Open contract standards
+- Verifying agent-written transformations
+
+### اليوم 4: Orchestration and table formats
+
+- Retries, backfills and data-aware scheduling
+- Snapshots, schema evolution, time travel and compaction
+- Catalogues and multi-engine reads
+- Erasure through history and snapshots
+
+### اليوم 5: Capstone: the margin mart, re-run and defended
+
 
 ## الموضوعات
 

@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-dat-201/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-dat-201/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-dat-201/practice.html
 
 ## Description
 
@@ -38,6 +41,39 @@ By the end, the participant can:
 - [DEV-DAT-302 · Data Infrastructure for AI](DEV-DAT-302.md)
 - [DEV-DAT-303 · Data Platform Operations: Reliability, Security and Cost](DEV-DAT-303.md)
 - [DEV-DAT-401 · Data Architecture](DEV-DAT-401.md)
+
+## Format and days
+
+### Day 1: Platform shapes and analytical SQL
+
+- Transactional and analytical systems, and ELT
+- Raw, cleaned and served zones
+- Window functions and incremental predicates
+- Columnar files and partitioning
+
+### Day 2: Ingestion and change
+
+- Schema drift and idempotent loads
+- Change data capture, merge and slowly changing dimensions
+- Single node first, distributed when measured
+- Classifying fields and dropping what is not needed
+
+### Day 3: Modelling, transformation and contracts
+
+- Grain, facts and dimensions
+- Tests, environments and state-aware builds
+- Open contract standards
+- Verifying agent-written transformations
+
+### Day 4: Orchestration and table formats
+
+- Retries, backfills and data-aware scheduling
+- Snapshots, schema evolution, time travel and compaction
+- Catalogues and multi-engine reads
+- Erasure through history and snapshots
+
+### Day 5: Capstone: the margin mart, re-run and defended
+
 
 ## Topics
 
