@@ -51,7 +51,7 @@ In the order their prerequisites suggest.
 
 ### 4. [FND-PRG-104 · Software Testing, Code Review and Documentation](../courses/FND-PRG-104.md)
 
-- Level 100 · Explain · Intensive · 30 h · In development
+- Level 100 · Explain · Intensive · 30 h · Available
 - Needs: FND-PRG-101, FND-PRG-102
 - Distinguish unit, integration and end-to-end tests, and explain what each can and cannot show.
 - Design test cases from a specification using equivalence partitions, boundary values and error cases.

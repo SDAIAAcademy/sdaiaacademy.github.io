@@ -8,7 +8,10 @@ Software Testing, Code Review and Documentation
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-prg-104/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-prg-104/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-prg-104/practice.html
 
 ## الوصف
 
@@ -33,6 +36,39 @@ Software Testing, Code Review and Documentation
 ## المقررات التالية
 
 - [DEV-SWE-204 · اختبار الرموز البرمجية المكتوبة بمساعدة الذكاء الاصطناعي والتحقق منها](DEV-SWE-204.md)
+
+## الصيغة والأيام
+
+### اليوم 1: What to test
+
+- Tests as executable specification
+- Reading failures and testing errors
+- Test levels and their costs
+- What coverage hides
+
+### اليوم 2: Designing tests
+
+- Partitions and boundary values
+- Empty, missing and mixed-script text
+- Fixtures and parametrised tests
+- Regression tests from bug reports
+
+### اليوم 3: Isolating and reviewing
+
+- Test doubles for files and the clock
+- Test doubles for the network
+- Checklists and small pull requests
+- Code drafted with an assistant
+
+### اليوم 4: Documenting and releasing
+
+- Building and installing a package
+- README, docstrings and reference pages
+- Tests in CI on each pull request
+- Semantic versioning, change log and release
+
+### اليوم 5: Capstone: a tagged release and its defence
+
 
 ## الموضوعات
 
