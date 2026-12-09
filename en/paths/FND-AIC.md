@@ -49,7 +49,7 @@ In the order their prerequisites suggest.
 
 ### 4. [FND-AIC-104 · Responsible Data and AI Practice for Builders](../courses/FND-AIC-104.md)
 
-- Level 100 · Explain · Workshop · 12 h · In development
+- Level 100 · Explain · Workshop · 12 h · Available
 - Explain the data protection principles that shape a build, from lawful basis to transfer and breach notice.
 - Classify project data by sensitivity and decide what may go to an external model service.
 - Analyse model and dataset licences, including attribution and non-commercial terms, against a stated use.

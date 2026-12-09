@@ -9257,7 +9257,10 @@ By the end, the participant can:
 - Format: Workshop: one and a half days with labs and a tracked follow-up task
 - Total hours: 12 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-aic-104/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-aic-104/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-aic-104/practice.html
 
 ## Description
 
@@ -9276,6 +9279,22 @@ By the end, the participant can:
 ## Prerequisites
 
 - Has run a small Python project under version control (FND-PRG-102 or equivalent)
+
+## Format and days
+
+### Day 1: Before the first line of code
+
+- Data protection principles and classification
+- Personal data in text and the limits of masking
+- Licences and provenance
+- Security hygiene for the repository
+
+### Day 2: Principles as checks
+
+- Ethics principles as build checks
+
+### Day 3: Capstone: a responsible build pack and its review
+
 
 ## Topics
 

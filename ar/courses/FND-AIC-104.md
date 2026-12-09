@@ -8,7 +8,10 @@ Responsible Data and AI Practice for Builders
 - الصيغة: ورشة عمل: يوم ونصف مع مختبرات ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 12 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-aic-104/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-aic-104/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-aic-104/practice.html
 
 ## الوصف
 
@@ -27,6 +30,22 @@ Responsible Data and AI Practice for Builders
 ## المتطلبات السابقة
 
 - سبق له تنفيذ مشروع صغير بلغة بايثون تحت إدارة الإصدارات (FND-PRG-102 أو ما يعادله)
+
+## الصيغة والأيام
+
+### اليوم 1: Before the first line of code
+
+- Data protection principles and classification
+- Personal data in text and the limits of masking
+- Licences and provenance
+- Security hygiene for the repository
+
+### اليوم 2: Principles as checks
+
+- Ethics principles as build checks
+
+### اليوم 3: Capstone: a responsible build pack and its review
+
 
 ## الموضوعات
 
