@@ -10,6 +10,8 @@ AI for Security and IT Operations Staff
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-pro-212/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-pro-212/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-pro-212/practice.html
 
 ## الوصف
 

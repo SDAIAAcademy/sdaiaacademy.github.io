@@ -10,6 +10,8 @@ Research and Verification with AI
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-flu-203/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-flu-203/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-flu-203/practice.html
 
 ## الوصف
 

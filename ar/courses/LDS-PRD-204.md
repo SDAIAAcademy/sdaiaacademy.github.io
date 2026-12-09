@@ -10,6 +10,8 @@ Managing AI Projects and Delivery Teams
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-prd-204/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-prd-204/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-prd-204/practice.html
 
 ## الوصف
 

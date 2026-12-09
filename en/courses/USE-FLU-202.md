@@ -8,6 +8,8 @@
 - Audience: practitioner
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/use-flu-202/
+- The whole course in one file: https://sdaiaacademy.github.io/use-flu-202/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/use-flu-202/practice.html
 
 ## Description
 

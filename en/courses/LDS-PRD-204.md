@@ -8,6 +8,8 @@
 - Audience: practitioner
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/lds-prd-204/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-prd-204/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-prd-204/practice.html
 
 ## Description
 

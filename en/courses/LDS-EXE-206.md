@@ -8,6 +8,8 @@
 - Audience: leadership
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/lds-exe-206/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-exe-206/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-exe-206/practice.html
 
 ## Description
 

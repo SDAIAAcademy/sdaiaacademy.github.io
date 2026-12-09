@@ -10,6 +10,8 @@ Governing AI in the Organisation: Boards and Executives
 - الفئة المستهدفة: قيادي
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-exe-206/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-exe-206/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-exe-206/practice.html
 
 ## الوصف
 

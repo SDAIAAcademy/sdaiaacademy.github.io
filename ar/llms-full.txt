@@ -2270,6 +2270,8 @@ Operating Machine Learning and Language Model Systems
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/ae-305/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-305/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/ae-305/practice.html
 
 ## الوصف
 
@@ -2898,6 +2900,8 @@ Shaping the Build: Product Sense and Delivery Practice
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/ae-311/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-311/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/ae-311/practice.html
 
 ## الوصف
 

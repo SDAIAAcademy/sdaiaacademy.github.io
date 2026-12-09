@@ -576,6 +576,8 @@ AI Productivity for Knowledge Work
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-flu-202/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-flu-202/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-flu-202/practice.html
 
 ## الوصف
 
@@ -698,6 +700,8 @@ Research and Verification with AI
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-flu-203/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-flu-203/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-flu-203/practice.html
 
 ## الوصف
 
@@ -2676,6 +2680,8 @@ AI for Security and IT Operations Staff
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-pro-212/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-pro-212/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-pro-212/practice.html
 
 ## الوصف
 
@@ -3124,6 +3130,8 @@ AI in Financial Services
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-sec-206/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-sec-206/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/use-sec-206/practice.html
 
 ## الوصف
 
@@ -4214,6 +4222,8 @@ Governing AI in the Organisation: Boards and Executives
 - الفئة المستهدفة: قيادي
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-exe-206/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-exe-206/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-exe-206/practice.html
 
 ## الوصف
 
@@ -5246,6 +5256,8 @@ Managing AI Projects and Delivery Teams
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-prd-204/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-prd-204/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-prd-204/practice.html
 
 ## الوصف
 
@@ -5950,6 +5962,8 @@ AI Regulation and Standards in Practice
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-aig-202/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-aig-202/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-aig-202/practice.html
 
 ## الوصف
 
@@ -6766,6 +6780,8 @@ Privacy, Intellectual Property and Content Provenance in AI
 - الفئة المستهدفة: مختص
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-aig-306/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-aig-306/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-aig-306/practice.html
 
 ## الوصف
 
@@ -17569,6 +17585,8 @@ Operating Machine Learning and Language Model Systems
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/ae-305/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-305/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/ae-305/practice.html
 
 ## الوصف
 
@@ -18319,6 +18337,8 @@ Shaping the Build: Product Sense and Delivery Practice
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/ae-311/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-311/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/ae-311/practice.html
 
 ## الوصف
 
