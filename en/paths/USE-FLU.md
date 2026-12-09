@@ -148,7 +148,7 @@ In the order their prerequisites suggest.
 
 ### 13. [USE-FLU-302 · Team Build-and-Own Studio: One Application for One Entity](../courses/USE-FLU-302.md)
 
-- Level 300 · Develop · Studio · 40 h · In development
+- Level 300 · Develop · Studio · 40 h · Available
 - Needs: USE-FLU-202
 - Draft a problem statement with users, process, success measures, risk tier and constraints.
 - Prepare a data-use record classifying each source and stating what the application may read, store and send.
