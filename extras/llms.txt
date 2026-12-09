@@ -176,6 +176,7 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [FN-104 · SQL and Data Wrangling](https://sdaiaacademy.github.io/en/courses/FN-104.md): Level 100 · Explain, 26 h, Available
 - [FN-105 · How Machine Learning and Language Models Work](https://sdaiaacademy.github.io/en/courses/FN-105.md): Level 100 · Explain, 21 h, Available
 - [FN-106 · Responsible Data and AI Practice in the Kingdom](https://sdaiaacademy.github.io/en/courses/FN-106.md): Level 100 · Explain, 21 h, Available
+- [DEV-LLM-201 · Building Applications on Language Models](https://sdaiaacademy.github.io/en/courses/DEV-LLM-201.md): Level 200 · Apply, 36 h, Available
 - [DEV-LLM-202 · Applied Natural Language Processing Engineering](https://sdaiaacademy.github.io/en/courses/DEV-LLM-202.md): Level 200 · Apply, 30 h, Available
 - [DEV-LLM-203 · Retrieval and Knowledge Engineering for Language Model Systems](https://sdaiaacademy.github.io/en/courses/DEV-LLM-203.md): Level 200 · Apply, 36 h, Available
 - [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](https://sdaiaacademy.github.io/en/courses/DEV-LLM-204.md): Level 200 · Apply, 16 h, Available
@@ -259,7 +260,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-SWE-301 · System Design for AI Products](https://sdaiaacademy.github.io/en/courses/DEV-SWE-301.md): Level 300 · Develop, 30 h, In development
 - [DEV-SWE-302 · Agent-Ready Engineering Organisations: Parallel Agents, Review and Governance](https://sdaiaacademy.github.io/en/courses/DEV-SWE-302.md): Level 300 · Develop, 16 h, In development
 - [DEV-SWE-303 · Shaping the Build: Product Sense and Forward-Deployed Practice](https://sdaiaacademy.github.io/en/courses/DEV-SWE-303.md): Level 300 · Develop, 16 h, In development
-- [DEV-LLM-201 · Building Applications on Language Models](https://sdaiaacademy.github.io/en/courses/DEV-LLM-201.md): Level 200 · Apply, 36 h, In development
 - [DEV-LLM-301 · Model Adaptation for Applications: Fine-Tuning, Distillation and Small Models](https://sdaiaacademy.github.io/en/courses/DEV-LLM-301.md): Level 300 · Develop, 36 h, In development
 - [DEV-LLM-302 · Arabic and Multilingual Language Applications](https://sdaiaacademy.github.io/en/courses/DEV-LLM-302.md): Level 300 · Develop, 30 h, In development
 - [DEV-LLM-303 · Model Choice, Routing and Inference Economics](https://sdaiaacademy.github.io/en/courses/DEV-LLM-303.md): Level 300 · Develop, 12 h, In development

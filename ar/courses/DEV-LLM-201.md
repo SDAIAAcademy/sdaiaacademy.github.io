@@ -8,7 +8,10 @@ Building Applications on Language Models
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 36 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-llm-201/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-llm-201/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-llm-201/practice.html
 
 ## الوصف
 
@@ -44,6 +47,39 @@ Building Applications on Language Models
 - [DEV-MLE-304 · هندسة الأنظمة متعددة الوسائط](DEV-MLE-304.md)
 - [DEV-OPS-302 · تشغيل تطبيقات النماذج اللغوية: التتبع وبوابات التقييم والإطلاق الآمن](DEV-OPS-302.md)
 - [DEV-OPS-304 · هندسة تكلفة الذكاء الاصطناعي: البوابات والتوجيه والتخزين المؤقت واقتصاديات الوحدة](DEV-OPS-304.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Calling models without lock-in
+
+- Three API shapes and gateways
+- Sampling, reasoning effort and token limits
+- Streaming, retries and rate limits
+- Templates, versions and diffs
+
+### اليوم 2: Untrusted text, schemas and tools
+
+- User and retrieved text as untrusted data
+- Constrained decoding versus validate and retry
+- Tool schemas and tool errors
+- Confirmation before side effects
+
+### اليوم 3: Workflows and grounded answers
+
+- Fixed workflows before agents
+- Prompt versus retrieval on demand
+- Keyword and embedding search over a small corpus
+- Citations and saying no answer exists
+
+### اليوم 4: Measuring and choosing
+
+- Error analysis on the first traces
+- A small evaluation set from real tasks
+- Code checks and one model-graded check
+- Open-weight versus hosted models and licences
+
+### اليوم 5: Capstone: a grounded help-desk assistant and its defence
+
 
 ## الموضوعات
 

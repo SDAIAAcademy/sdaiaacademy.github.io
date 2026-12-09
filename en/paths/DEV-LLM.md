@@ -20,7 +20,7 @@ In the order their prerequisites suggest.
 
 ### 1. [DEV-LLM-201 · Building Applications on Language Models](../courses/DEV-LLM-201.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Distinguish the chat-message, item-list and provider-neutral response shapes of model APIs.
 - Implement prompts as versioned templates that keep instructions apart from untrusted user text.
 - Implement structured outputs that validate against a schema, with a bounded retry and a fallback.

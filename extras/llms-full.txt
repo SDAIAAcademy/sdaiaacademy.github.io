@@ -10592,7 +10592,10 @@ By the end, the participant can:
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-llm-201/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-llm-201/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-llm-201/practice.html
 
 ## Description
 
@@ -10628,6 +10631,39 @@ By the end, the participant can:
 - [DEV-MLE-304 · Multimodal Systems Engineering](https://sdaiaacademy.github.io/en/courses/DEV-MLE-304.md)
 - [DEV-OPS-302 · Operating Language Model Applications: Tracing, Evaluation Gates and Safe Releases](https://sdaiaacademy.github.io/en/courses/DEV-OPS-302.md)
 - [DEV-OPS-304 · AI Cost Engineering: Gateways, Routing, Caching and Unit Economics](https://sdaiaacademy.github.io/en/courses/DEV-OPS-304.md)
+
+## Format and days
+
+### Day 1: Calling models without lock-in
+
+- Three API shapes and gateways
+- Sampling, reasoning effort and token limits
+- Streaming, retries and rate limits
+- Templates, versions and diffs
+
+### Day 2: Untrusted text, schemas and tools
+
+- User and retrieved text as untrusted data
+- Constrained decoding versus validate and retry
+- Tool schemas and tool errors
+- Confirmation before side effects
+
+### Day 3: Workflows and grounded answers
+
+- Fixed workflows before agents
+- Prompt versus retrieval on demand
+- Keyword and embedding search over a small corpus
+- Citations and saying no answer exists
+
+### Day 4: Measuring and choosing
+
+- Error analysis on the first traces
+- A small evaluation set from real tasks
+- Code checks and one model-graded check
+- Open-weight versus hosted models and licences
+
+### Day 5: Capstone: a grounded help-desk assistant and its defence
+
 
 ## Topics
 
