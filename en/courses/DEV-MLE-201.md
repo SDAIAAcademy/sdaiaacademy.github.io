@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-mle-201/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-mle-201/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-mle-201/practice.html
 
 ## Description
 
@@ -35,6 +38,39 @@ By the end, the participant can:
 - [DEV-MLE-202 · Deep Learning Engineering](DEV-MLE-202.md)
 - [DEV-MLE-203 · Feature, Training-Data and Labelling Pipelines](DEV-MLE-203.md)
 - [DEV-MLE-303 · Recommender and Ranking Systems Engineering](DEV-MLE-303.md)
+
+## Format and days
+
+### Day 1: The baseline ladder
+
+- Framing target and metric
+- Constant, rule and linear baselines
+- Gradient-boosted trees, tuning budgets and simple ensembles
+- Automated and pretrained tabular models as challengers
+
+### Day 2: Validation and leakage
+
+- Grouped, stratified and time-ordered splits
+- Nested tuning and the untouched test set
+- Leakage types and fitting transforms inside folds
+- Feature availability at prediction time
+
+### Day 3: Probabilities and decisions
+
+- Calibration curves, Platt and isotonic methods
+- Thresholds from error costs
+- Error and calibration by subgroup
+- Pipeline objects and configuration files
+
+### Day 4: Engineering the pipeline
+
+- Seeds, locked environments and data hashes
+- Schema, invariance and minimum-performance tests
+- Model card and prediction interface for hand-off to DEV-OPS-301
+- Re-run from a clean checkout, and the capstone brief
+
+### Day 5: Capstone: a pipeline the assessor re-runs
+
 
 ## Topics
 

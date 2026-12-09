@@ -12345,7 +12345,10 @@ Machine Learning Engineering: Baselines, Validation and Pipelines
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 36 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-mle-201/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-mle-201/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-mle-201/practice.html
 
 ## الوصف
 
@@ -12374,6 +12377,39 @@ Machine Learning Engineering: Baselines, Validation and Pipelines
 - [DEV-MLE-202 · هندسة التعلم العميق](https://sdaiaacademy.github.io/ar/courses/DEV-MLE-202.md)
 - [DEV-MLE-203 · مسارات معالجة الخصائص وبيانات التدريب والوسم](https://sdaiaacademy.github.io/ar/courses/DEV-MLE-203.md)
 - [DEV-MLE-303 · هندسة أنظمة التوصية والترتيب](https://sdaiaacademy.github.io/ar/courses/DEV-MLE-303.md)
+
+## الصيغة والأيام
+
+### اليوم 1: The baseline ladder
+
+- Framing target and metric
+- Constant, rule and linear baselines
+- Gradient-boosted trees, tuning budgets and simple ensembles
+- Automated and pretrained tabular models as challengers
+
+### اليوم 2: Validation and leakage
+
+- Grouped, stratified and time-ordered splits
+- Nested tuning and the untouched test set
+- Leakage types and fitting transforms inside folds
+- Feature availability at prediction time
+
+### اليوم 3: Probabilities and decisions
+
+- Calibration curves, Platt and isotonic methods
+- Thresholds from error costs
+- Error and calibration by subgroup
+- Pipeline objects and configuration files
+
+### اليوم 4: Engineering the pipeline
+
+- Seeds, locked environments and data hashes
+- Schema, invariance and minimum-performance tests
+- Model card and prediction interface for hand-off to DEV-OPS-301
+- Re-run from a clean checkout, and the capstone brief
+
+### اليوم 5: Capstone: a pipeline the assessor re-runs
+
 
 ## الموضوعات
 

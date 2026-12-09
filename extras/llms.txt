@@ -180,6 +180,7 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-LLM-203 · Retrieval and Knowledge Engineering for Language Model Systems](https://sdaiaacademy.github.io/en/courses/DEV-LLM-203.md): Level 200 · Apply, 36 h, Available
 - [DEV-LLM-204 · Document Intelligence: Parsing, Extraction and Multimodal Retrieval](https://sdaiaacademy.github.io/en/courses/DEV-LLM-204.md): Level 200 · Apply, 16 h, Available
 - [DEV-LLM-205 · Voice and Conversational Applications](https://sdaiaacademy.github.io/en/courses/DEV-LLM-205.md): Level 200 · Apply, 16 h, Available
+- [DEV-MLE-201 · Machine Learning Engineering: Baselines, Validation and Pipelines](https://sdaiaacademy.github.io/en/courses/DEV-MLE-201.md): Level 200 · Apply, 36 h, Available
 - [DEV-MLE-202 · Deep Learning Engineering](https://sdaiaacademy.github.io/en/courses/DEV-MLE-202.md): Level 200 · Apply, 36 h, Available
 - [DEV-MLE-203 · Feature, Training-Data and Labelling Pipelines](https://sdaiaacademy.github.io/en/courses/DEV-MLE-203.md): Level 200 · Apply, 16 h, Available
 - [DEV-INF-201 · Machine Learning Systems on One Machine](https://sdaiaacademy.github.io/en/courses/DEV-INF-201.md): Level 200 · Apply, 36 h, Available
@@ -273,7 +274,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DEV-EVL-303 · Evaluating Retrieval and Grounded Generation](https://sdaiaacademy.github.io/en/courses/DEV-EVL-303.md): Level 300 · Develop, 12 h, In development
 - [DEV-EVL-304 · Annotation, Golden Data and Human Review Operations](https://sdaiaacademy.github.io/en/courses/DEV-EVL-304.md): Level 300 · Develop, 16 h, In development
 - [DEV-EVL-401 · Evaluation Programmes and Release Gates](https://sdaiaacademy.github.io/en/courses/DEV-EVL-401.md): Level 400 · Evaluate, 30 h, In development
-- [DEV-MLE-201 · Machine Learning Engineering: Baselines, Validation and Pipelines](https://sdaiaacademy.github.io/en/courses/DEV-MLE-201.md): Level 200 · Apply, 36 h, In development
 - [DEV-MLE-301 · Computer Vision Engineering](https://sdaiaacademy.github.io/en/courses/DEV-MLE-301.md): Level 300 · Develop, 36 h, In development
 - [DEV-MLE-302 · Speech and Audio Systems Engineering](https://sdaiaacademy.github.io/en/courses/DEV-MLE-302.md): Level 300 · Develop, 30 h, In development
 - [DEV-MLE-303 · Recommender and Ranking Systems Engineering](https://sdaiaacademy.github.io/en/courses/DEV-MLE-303.md): Level 300 · Develop, 30 h, In development

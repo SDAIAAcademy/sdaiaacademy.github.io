@@ -20,7 +20,7 @@ In the order their prerequisites suggest.
 
 ### 1. [DEV-MLE-201 · Machine Learning Engineering: Baselines, Validation and Pipelines](../courses/DEV-MLE-201.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Needs: FND-AIC-101
 - Explain why a validation estimate turns optimistic when splits ignore groups, time order or duplicate entities.
 - Implement a baseline ladder from a constant predictor through a regularised linear model to gradient-boosted trees tuned under a fixed budget, then test an automated or pretrained challenger.
