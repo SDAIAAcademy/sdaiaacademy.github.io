@@ -103,6 +103,7 @@
 - [USE-SEC-201 · الذكاء الاصطناعي في الأنظمة الصحية](https://sdaiaacademy.github.io/ar/courses/USE-SEC-201.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [USE-SEC-202 · الذكاء الاصطناعي في الطاقة والبتروكيماويات](https://sdaiaacademy.github.io/ar/courses/USE-SEC-202.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [USE-SEC-203 · الذكاء الاصطناعي في الخدمات الحكومية](https://sdaiaacademy.github.io/ar/courses/USE-SEC-203.md): المستوى 200 · التطبيق, 16 ساعة, متاح
+- [USE-SEC-204 · الذكاء الاصطناعي في منظومات التعليم](https://sdaiaacademy.github.io/ar/courses/USE-SEC-204.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [USE-SEC-205 · الذكاء الاصطناعي في التنقل والخدمات اللوجستية](https://sdaiaacademy.github.io/ar/courses/USE-SEC-205.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [USE-SEC-206 · الذكاء الاصطناعي في الخدمات المالية](https://sdaiaacademy.github.io/ar/courses/USE-SEC-206.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [USE-SEC-207 · الذكاء الاصطناعي في قطاع العدل والخدمات القانونية](https://sdaiaacademy.github.io/ar/courses/USE-SEC-207.md): المستوى 200 · التطبيق, 16 ساعة, متاح
@@ -246,7 +247,6 @@
 - [DS-407 · قيادة العمل التحليلي: المراجعة والمعايير وأصحاب المصلحة](https://sdaiaacademy.github.io/ar/courses/DS-407.md): المستوى 400 · التقييم, 21 ساعة, متاح
 - [DS-408 · منتجات التحليلات: الطبقات الدلالية والتحليلات الحوارية](https://sdaiaacademy.github.io/ar/courses/DS-408.md): المستوى 400 · التقييم, 26 ساعة, متاح
 - [USE-FLU-206 · إنتاج الصور والصوت والفيديو بالذكاء الاصطناعي بمسؤولية](https://sdaiaacademy.github.io/ar/courses/USE-FLU-206.md): المستوى 200 · التطبيق, 8 ساعات, قيد التطوير
-- [USE-SEC-204 · الذكاء الاصطناعي في منظومات التعليم](https://sdaiaacademy.github.io/ar/courses/USE-SEC-204.md): المستوى 200 · التطبيق, 16 ساعة, قيد التطوير
 - [USE-SEC-209 · الذكاء الاصطناعي في التصنيع والصناعة](https://sdaiaacademy.github.io/ar/courses/USE-SEC-209.md): المستوى 200 · التطبيق, 16 ساعة, قيد التطوير
 - [LDS-AIG-301 · تقييم النماذج والأنظمة: أدلة الإنصاف والمتانة والسلامة](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-301.md): المستوى 300 · التطوير, 30 ساعة, قيد التطوير
 - [LDS-DMG-201 · نموذج تشغيل حوكمة البيانات والإشراف على البيانات](https://sdaiaacademy.github.io/ar/courses/LDS-DMG-201.md): المستوى 200 · التطبيق, 24 ساعة, قيد التطوير

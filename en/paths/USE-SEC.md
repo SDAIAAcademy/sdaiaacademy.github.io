@@ -50,7 +50,7 @@ In the order their prerequisites suggest.
 
 ### 4. [USE-SEC-204 · AI in Education Systems](../courses/USE-SEC-204.md)
 
-- Level 200 · Apply · Workshop · 16 h · In development
+- Level 200 · Apply · Workshop · 16 h · Available
 - Needs: USE-FLU-103
 - Distinguish learning-support, assessment, admission and administrative AI uses by who is affected.
 - Test a tutoring assistant for answer-giving, accuracy and age-appropriate behaviour.

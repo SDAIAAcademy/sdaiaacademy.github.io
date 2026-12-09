@@ -6,7 +6,10 @@
 - Format: Workshop: two days of labs, tracked pre-work and a defended map
 - Total hours: 16 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/use-sec-204/
+- The whole course in one file: https://sdaiaacademy.github.io/use-sec-204/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/use-sec-204/practice.html
 
 ## Description
 
@@ -26,6 +29,21 @@ By the end, the participant can:
 
 - [USE-FLU-103 · How AI Systems Learn and Where They Fail](USE-FLU-103.md)
 - Leads or advises schools or universities
+
+## Format and days
+
+### Day 1: المرشد والمصحِّح
+
+- من يتأثر، وماذا يتعلم الطالب؟
+- مصحِّح يوافق المصححين، في المجموع
+
+### Day 2: الإنذار والسياسة
+
+- إنذار مبكر لمن؟
+- قواعد تحمي الطالب، ومشروع يقيس التعلم
+
+### Day 3: خريطة الفرص والمخاطر أمام مجلس الأمناء
+
 
 ## Topics
 
