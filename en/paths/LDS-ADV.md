@@ -38,7 +38,7 @@ In the order their prerequisites suggest.
 
 ### 3. [LDS-ADV-301 · Data Products, Valuation and Monetisation](../courses/LDS-ADV-301.md)
 
-- Level 300 · Develop · Intensive · 30 h · In development
+- Level 300 · Develop · Intensive · 30 h · Available
 - Needs: LDS-DMG-101
 - Classify data assets by expected value and assess their readiness for productisation.
 - Analyse demand, beneficiary segments and substitutes to define use cases for a data product.

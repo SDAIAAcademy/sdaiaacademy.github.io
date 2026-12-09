@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: specialist
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/lds-adv-301/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-adv-301/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-adv-301/practice.html
 
 ## Description
 
@@ -28,6 +31,39 @@ By the end, the participant can:
 - [LDS-DMG-101 · Data Management Foundations](LDS-DMG-101.md)
 - Builds a spreadsheet financial model with net present value and scenarios
 - States what data classification and sharing rules permit
+
+## Format and days
+
+### Day 1: البيانات بوصفها منتجات والجاهزية
+
+- المنتجات لا البيانات الخام
+- حصر الأصول ومعايير الجاهزية
+- القيمة المتوقعة وجدارة الاستثمار
+- ما يجوز بيعه ولمن وبأي مقابل
+
+### Day 2: الطلب وتقدير القيمة
+
+- شرائح المستفيدين وحالات الاستخدام
+- أدلة الطلب والبدائل والشركاء والقنوات
+- منهجا التكلفة والسوق
+- منهج الدخل والسلع غير التنافسية والتوفيق
+
+### Day 3: المنتج والترخيص والشروط التنظيمية
+
+- تصميم المنتج
+- شروط الترخيص ونماذج التسعير
+- حدود إخفاء الهوية وخطر إعادة التعرف
+- التصنيف والمشاركة والملكية الفكرية وحوكمة الإيرادات
+
+### Day 4: دراسة الجدوى والمحفظة
+
+- التوقعات والتكاليف
+- نقطة التعادل وصافي القيمة الحالية
+- الحساسية والسيناريوهات
+- مؤشرات المحفظة وإعادة التسعير والإيقاف
+
+### Day 5: مناقشة دراسات الجدوى أمام اللجنة
+
 
 ## Topics
 
