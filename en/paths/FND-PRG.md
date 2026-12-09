@@ -40,7 +40,7 @@ In the order their prerequisites suggest.
 
 ### 3. [FND-PRG-103 · Data Structures, Algorithms and Complexity](../courses/FND-PRG-103.md)
 
-- Level 100 · Explain · Extended · 60 h · In development
+- Level 100 · Explain · Extended · 60 h · Available
 - Needs: FND-PRG-101
 - Explain big-O notation and identify the cost class of a given piece of code.
 - Compare arrays, linked structures, hash tables, heaps and trees by operation cost and memory layout.

@@ -8,7 +8,10 @@ Data Structures, Algorithms and Complexity
 - الصيغة: برنامج ممتد: 12 جلسة أسبوعية مدة كل منها ثلاث ساعات، مع مختبرات ومجموعات مسائل مقيَّمة ومشروع نهائي
 - إجمالي الساعات: 60 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-prg-103/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-prg-103/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-prg-103/practice.html
 
 ## الوصف
 
@@ -29,6 +32,59 @@ Data Structures, Algorithms and Complexity
 
 - [FND-PRG-101 · البرمجة بلغة بايثون للبيانات والذكاء الاصطناعي](FND-PRG-101.md)
 - يستخدم جبر المرحلة المدرسية، بما في ذلك القوى واللوغاريتمات
+
+## الصيغة والأيام
+
+### اليوم 1: Counting the cost of code
+
+- Counting operations, big-O and the three cases
+
+### اليوم 2: Amortised cost and recursion
+
+- Amortised cost, recursion and simple recurrences
+
+### اليوم 3: Arrays, memory and linked lists
+
+- Dynamic arrays, memory layout and linked lists
+
+### اليوم 4: Hashing and dictionaries
+
+- Hashing, collisions, load factor and Python's dictionaries
+
+### اليوم 5: Sorting and binary search
+
+- Comparison sorts, stable sort keys and binary search
+
+### اليوم 6: Heaps and top-k
+
+- Merge sort, binary heaps and top-k selection
+
+### اليوم 7: Search trees and balance
+
+- Binary search trees and balance
+
+### اليوم 8: Tries for text prefixes
+
+- Tries, prefix search and Arabic text
+
+### اليوم 9: Graphs, traversal and shortest paths
+
+- Breadth-first and depth-first search, and Dijkstra's algorithm
+
+### اليوم 10: Memory and streaming
+
+- Object overhead, contiguous data and streaming
+
+### اليوم 11: Joins and deduplication
+
+- Profiling, joins as hashing or sorting, and deduplication
+
+### اليوم 12: Approximate lookups
+
+- Edit distance, nearest neighbours and approximate indexes
+
+### اليوم 13: Capstone defences
+
 
 ## الموضوعات
 

@@ -8137,7 +8137,10 @@ Data Structures, Algorithms and Complexity
 - الصيغة: برنامج ممتد: 12 جلسة أسبوعية مدة كل منها ثلاث ساعات، مع مختبرات ومجموعات مسائل مقيَّمة ومشروع نهائي
 - إجمالي الساعات: 60 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-prg-103/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-prg-103/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-prg-103/practice.html
 
 ## الوصف
 
@@ -8158,6 +8161,59 @@ Data Structures, Algorithms and Complexity
 
 - [FND-PRG-101 · البرمجة بلغة بايثون للبيانات والذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/FND-PRG-101.md)
 - يستخدم جبر المرحلة المدرسية، بما في ذلك القوى واللوغاريتمات
+
+## الصيغة والأيام
+
+### اليوم 1: Counting the cost of code
+
+- Counting operations, big-O and the three cases
+
+### اليوم 2: Amortised cost and recursion
+
+- Amortised cost, recursion and simple recurrences
+
+### اليوم 3: Arrays, memory and linked lists
+
+- Dynamic arrays, memory layout and linked lists
+
+### اليوم 4: Hashing and dictionaries
+
+- Hashing, collisions, load factor and Python's dictionaries
+
+### اليوم 5: Sorting and binary search
+
+- Comparison sorts, stable sort keys and binary search
+
+### اليوم 6: Heaps and top-k
+
+- Merge sort, binary heaps and top-k selection
+
+### اليوم 7: Search trees and balance
+
+- Binary search trees and balance
+
+### اليوم 8: Tries for text prefixes
+
+- Tries, prefix search and Arabic text
+
+### اليوم 9: Graphs, traversal and shortest paths
+
+- Breadth-first and depth-first search, and Dijkstra's algorithm
+
+### اليوم 10: Memory and streaming
+
+- Object overhead, contiguous data and streaming
+
+### اليوم 11: Joins and deduplication
+
+- Profiling, joins as hashing or sorting, and deduplication
+
+### اليوم 12: Approximate lookups
+
+- Edit distance, nearest neighbours and approximate indexes
+
+### اليوم 13: Capstone defences
+
 
 ## الموضوعات
 
@@ -9162,7 +9218,10 @@ Data Wrangling with DataFrames
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-dat-102/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-dat-102/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-dat-102/practice.html
 
 ## الوصف
 
@@ -9190,6 +9249,39 @@ Data Wrangling with DataFrames
 - [SPC-ANL-201 · التحليل الاستكشافي وتصور البيانات](https://sdaiaacademy.github.io/ar/courses/SPC-ANL-201.md)
 - [SPC-ANL-204 · جمع البيانات وإعدادها وضمان جودتها للتحليل](https://sdaiaacademy.github.io/ar/courses/SPC-ANL-204.md)
 - [SPC-MOD-201 · تعلم الآلة للبيانات الجدولية: خطوط الأساس والتحقق](https://sdaiaacademy.github.io/ar/courses/SPC-MOD-201.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Loading and typing raw files
+
+- Delimited, spreadsheet and columnar files
+- Spreadsheet traps: serial dates, leading zeros, merged headers
+- Nullable, string and categorical types
+- Copy behaviour and method chaining
+
+### اليوم 2: Cleaning
+
+- Missing values: causes and treatments
+- Duplicates and keys
+- Range and plausibility checks
+- Dates, periods, and Hijri and Gregorian calendars
+
+### اليوم 3: Text, including Arabic, and tidy data
+
+- String methods and regular expressions
+- Arabic letter variants, diacritics, elongation and digit forms
+- Names and addresses across scripts
+- Tidy data, melt and pivot
+
+### اليوم 4: Joining, aggregating and reproducing
+
+- Joins with validated cardinality
+- Group-by and window-style operations
+- Eager and lazy engines
+- Reproducible notebooks and assistant-written code
+
+### اليوم 5: Capstone: an analysis-ready table and a live rerun
+
 
 ## الموضوعات
 

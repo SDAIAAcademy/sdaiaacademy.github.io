@@ -6,7 +6,10 @@
 - Format: Extended: 12 weekly three-hour sessions with labs, graded problem sets and a final project
 - Total hours: 60 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-prg-103/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-prg-103/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-prg-103/practice.html
 
 ## Description
 
@@ -27,6 +30,59 @@ By the end, the participant can:
 
 - [FND-PRG-101 · Python Programming for Data and AI](FND-PRG-101.md)
 - Uses school algebra, including powers and logarithms
+
+## Format and days
+
+### Day 1: Counting the cost of code
+
+- Counting operations, big-O and the three cases
+
+### Day 2: Amortised cost and recursion
+
+- Amortised cost, recursion and simple recurrences
+
+### Day 3: Arrays, memory and linked lists
+
+- Dynamic arrays, memory layout and linked lists
+
+### Day 4: Hashing and dictionaries
+
+- Hashing, collisions, load factor and Python's dictionaries
+
+### Day 5: Sorting and binary search
+
+- Comparison sorts, stable sort keys and binary search
+
+### Day 6: Heaps and top-k
+
+- Merge sort, binary heaps and top-k selection
+
+### Day 7: Search trees and balance
+
+- Binary search trees and balance
+
+### Day 8: Tries for text prefixes
+
+- Tries, prefix search and Arabic text
+
+### Day 9: Graphs, traversal and shortest paths
+
+- Breadth-first and depth-first search, and Dijkstra's algorithm
+
+### Day 10: Memory and streaming
+
+- Object overhead, contiguous data and streaming
+
+### Day 11: Joins and deduplication
+
+- Profiling, joins as hashing or sorting, and deduplication
+
+### Day 12: Approximate lookups
+
+- Edit distance, nearest neighbours and approximate indexes
+
+### Day 13: Capstone defences
+
 
 ## Topics
 

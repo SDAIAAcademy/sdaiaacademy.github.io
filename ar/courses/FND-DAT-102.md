@@ -8,7 +8,10 @@ Data Wrangling with DataFrames
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-dat-102/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-dat-102/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-dat-102/practice.html
 
 ## الوصف
 
@@ -36,6 +39,39 @@ Data Wrangling with DataFrames
 - [SPC-ANL-201 · التحليل الاستكشافي وتصور البيانات](SPC-ANL-201.md)
 - [SPC-ANL-204 · جمع البيانات وإعدادها وضمان جودتها للتحليل](SPC-ANL-204.md)
 - [SPC-MOD-201 · تعلم الآلة للبيانات الجدولية: خطوط الأساس والتحقق](SPC-MOD-201.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Loading and typing raw files
+
+- Delimited, spreadsheet and columnar files
+- Spreadsheet traps: serial dates, leading zeros, merged headers
+- Nullable, string and categorical types
+- Copy behaviour and method chaining
+
+### اليوم 2: Cleaning
+
+- Missing values: causes and treatments
+- Duplicates and keys
+- Range and plausibility checks
+- Dates, periods, and Hijri and Gregorian calendars
+
+### اليوم 3: Text, including Arabic, and tidy data
+
+- String methods and regular expressions
+- Arabic letter variants, diacritics, elongation and digit forms
+- Names and addresses across scripts
+- Tidy data, melt and pivot
+
+### اليوم 4: Joining, aggregating and reproducing
+
+- Joins with validated cardinality
+- Group-by and window-style operations
+- Eager and lazy engines
+- Reproducible notebooks and assistant-written code
+
+### اليوم 5: Capstone: an analysis-ready table and a live rerun
+
 
 ## الموضوعات
 

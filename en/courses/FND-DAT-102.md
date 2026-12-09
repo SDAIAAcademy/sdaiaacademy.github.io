@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-dat-102/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-dat-102/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-dat-102/practice.html
 
 ## Description
 
@@ -34,6 +37,39 @@ By the end, the participant can:
 - [SPC-ANL-201 · Exploratory Analysis and Visualisation](SPC-ANL-201.md)
 - [SPC-ANL-204 · Data Acquisition, Preparation and Quality for Analysis](SPC-ANL-204.md)
 - [SPC-MOD-201 · Machine Learning for Tabular Data: Baselines and Validation](SPC-MOD-201.md)
+
+## Format and days
+
+### Day 1: Loading and typing raw files
+
+- Delimited, spreadsheet and columnar files
+- Spreadsheet traps: serial dates, leading zeros, merged headers
+- Nullable, string and categorical types
+- Copy behaviour and method chaining
+
+### Day 2: Cleaning
+
+- Missing values: causes and treatments
+- Duplicates and keys
+- Range and plausibility checks
+- Dates, periods, and Hijri and Gregorian calendars
+
+### Day 3: Text, including Arabic, and tidy data
+
+- String methods and regular expressions
+- Arabic letter variants, diacritics, elongation and digit forms
+- Names and addresses across scripts
+- Tidy data, melt and pivot
+
+### Day 4: Joining, aggregating and reproducing
+
+- Joins with validated cardinality
+- Group-by and window-style operations
+- Eager and lazy engines
+- Reproducible notebooks and assistant-written code
+
+### Day 5: Capstone: an analysis-ready table and a live rerun
+
 
 ## Topics
 

@@ -30,7 +30,7 @@ In the order their prerequisites suggest.
 
 ### 2. [FND-DAT-102 · Data Wrangling with DataFrames](../courses/FND-DAT-102.md)
 
-- Level 100 · Explain · Intensive · 30 h · In development
+- Level 100 · Explain · Intensive · 30 h · Available
 - Describe tidy data and identify the reshaping operation that makes a given table tidy.
 - Distinguish the ways data can be missing and explain how dropping, filling or flagging changes a summary.
 - Implement a cleaning pipeline as chained, tested functions for types, dates, duplicates and categories.
