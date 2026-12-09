@@ -12106,7 +12106,10 @@ By the end, the participant can:
 - Format: Workshop: 2 days with labs and a short tracked follow-up task
 - Total hours: 16 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-mle-203/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-mle-203/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-mle-203/practice.html
 
 ## Description
 
@@ -12126,6 +12129,21 @@ By the end, the participant can:
 
 - [DEV-MLE-201 · Machine Learning Engineering: Baselines, Validation and Pipelines](https://sdaiaacademy.github.io/en/courses/DEV-MLE-201.md)
 - Writes analytical SQL with joins and window functions
+
+## Format and days
+
+### Day 1: Features at the right time
+
+- Entities, event time and as-of joins
+- Features defined once
+
+### Day 2: Skew and labels
+
+- Training-serving skew
+- Labelling flows
+
+### Day 3: Capstone: a training set the assessor can re-run
+
 
 ## Topics
 

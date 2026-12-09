@@ -42,7 +42,7 @@ In the order their prerequisites suggest.
 
 ### 3. [DEV-MLE-203 · Feature, Training-Data and Labelling Pipelines](../courses/DEV-MLE-203.md)
 
-- Level 200 · Apply · Workshop · 16 h · In development
+- Level 200 · Apply · Workshop · 16 h · Available
 - Needs: DEV-MLE-201
 - Explain how point-in-time errors, stale features and training-serving skew enter a prediction system.
 - Implement an as-of join that uses only feature values available at each label's time.

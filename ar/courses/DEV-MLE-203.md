@@ -8,7 +8,10 @@ Feature, Training-Data and Labelling Pipelines
 - الصيغة: ورشة عمل: يومان فيهما مختبرات ومهمة متابعة قصيرة متعقَّبة
 - إجمالي الساعات: 16 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-mle-203/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-mle-203/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-mle-203/practice.html
 
 ## الوصف
 
@@ -28,6 +31,21 @@ Feature, Training-Data and Labelling Pipelines
 
 - [DEV-MLE-201 · هندسة تعلم الآلة: خطوط الأساس والتحقق ومسارات المعالجة](DEV-MLE-201.md)
 - يكتب استعلامات تحليلية بلغة SQL تستخدم الربط ودوال النافذة
+
+## الصيغة والأيام
+
+### اليوم 1: Features at the right time
+
+- Entities, event time and as-of joins
+- Features defined once
+
+### اليوم 2: Skew and labels
+
+- Training-serving skew
+- Labelling flows
+
+### اليوم 3: Capstone: a training set the assessor can re-run
+
 
 ## الموضوعات
 
