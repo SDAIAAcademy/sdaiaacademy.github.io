@@ -40,7 +40,7 @@ In the order their prerequisites suggest.
 
 ### 3. [FND-AIC-103 · Reading AI Evidence: Benchmarks, Claims and Statistics](../courses/FND-AIC-103.md)
 
-- Level 100 · Explain · Workshop · 8 h · In development
+- Level 100 · Explain · Workshop · 8 h · Available
 - Explain what a benchmark measures and name threats to its validity, such as contamination, saturation and invalid items.
 - Identify why two reported scores are not comparable: partial credit, attempts, harness, token budget or grader.
 - Compute an interval for a reported accuracy difference and decide whether it exceeds sampling noise.

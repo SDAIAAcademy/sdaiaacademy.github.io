@@ -9190,7 +9190,10 @@ By the end, the participant can:
 - Format: Workshop: one day with labs and short guided pre-reading
 - Total hours: 8 h
 - Audience: beginner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/fnd-aic-103/
+- The whole course in one file: https://sdaiaacademy.github.io/fnd-aic-103/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/fnd-aic-103/practice.html
 
 ## Description
 
@@ -9209,6 +9212,18 @@ By the end, the participant can:
 ## Prerequisites
 
 - Reads percentages and chart axes and writes a spreadsheet formula; no programming is required
+
+## Format and days
+
+### Day 1: Reading AI evidence
+
+- What a benchmark score counts
+- A gain or sampling noise
+- Same benchmark, different result
+- Claims about use and value
+
+### Day 2: Scenario check and evidence brief
+
 
 ## Topics
 

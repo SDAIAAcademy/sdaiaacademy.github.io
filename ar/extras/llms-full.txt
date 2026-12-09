@@ -9408,7 +9408,10 @@ Reading AI Evidence: Benchmarks, Claims and Statistics
 - الصيغة: ورشة عمل: يوم واحد مع مختبرات وقراءة تحضيرية موجهة قصيرة
 - إجمالي الساعات: 8 ساعات
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-aic-103/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-aic-103/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-aic-103/practice.html
 
 ## الوصف
 
@@ -9427,6 +9430,18 @@ Reading AI Evidence: Benchmarks, Claims and Statistics
 ## المتطلبات السابقة
 
 - يقرأ النسب المئوية ومحاور الرسوم البيانية ويكتب صيغة في جدول بيانات، ولا تُشترط معرفة البرمجة
+
+## الصيغة والأيام
+
+### اليوم 1: Reading AI evidence
+
+- What a benchmark score counts
+- A gain or sampling noise
+- Same benchmark, different result
+- Claims about use and value
+
+### اليوم 2: Scenario check and evidence brief
+
 
 ## الموضوعات
 
