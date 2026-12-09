@@ -10907,7 +10907,10 @@ Applied Natural Language Processing Engineering
 - الصيغة: دورة مكثفة: 3 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 30 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-llm-202/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-llm-202/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-llm-202/practice.html
 
 ## الوصف
 
@@ -10933,6 +10936,32 @@ Applied Natural Language Processing Engineering
 
 - [DEV-LLM-301 · تكييف النماذج للتطبيقات: الضبط الدقيق والتقطير والنماذج الصغيرة](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-301.md)
 - [DEV-LLM-302 · التطبيقات اللغوية العربية ومتعددة اللغات](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-302.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Representing text
+
+- Subword tokenisers
+- Arabic script, diacritics and normalisation
+- Embeddings, vector indexes and semantic search
+- Attention and positions
+
+### اليوم 2: Models that decide
+
+- Encoders, decoders and pretrained checkpoints
+- Baselines first, and the heads on top
+- A prompted model as a zero-shot classifier
+- Labels, splits and leakage; fine-tuning an encoder
+
+### اليوم 3: Adapting and shipping
+
+- Token classification for entities
+- Low-rank adapters
+- Quantised low-rank adapters
+- CPU latency and a demo
+
+### اليوم 4: Capstone: a routing and extraction service and its defence
+
 
 ## الموضوعات
 

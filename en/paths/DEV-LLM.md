@@ -30,7 +30,7 @@ In the order their prerequisites suggest.
 
 ### 2. [DEV-LLM-202 · Applied Natural Language Processing Engineering](../courses/DEV-LLM-202.md)
 
-- Level 200 · Apply · Intensive · 30 h · In development
+- Level 200 · Apply · Intensive · 30 h · Available
 - Needs: FND-AIC-101
 - Explain how tokenisation, embeddings and attention turn a sentence into a prediction.
 - Implement semantic search and measure recall at ten for two embedding models.

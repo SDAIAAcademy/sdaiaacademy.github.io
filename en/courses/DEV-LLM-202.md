@@ -6,7 +6,10 @@
 - Format: Intensive: 3 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-llm-202/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-llm-202/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-llm-202/practice.html
 
 ## Description
 
@@ -32,6 +35,32 @@ By the end, the participant can:
 
 - [DEV-LLM-301 · Model Adaptation for Applications: Fine-Tuning, Distillation and Small Models](DEV-LLM-301.md)
 - [DEV-LLM-302 · Arabic and Multilingual Language Applications](DEV-LLM-302.md)
+
+## Format and days
+
+### Day 1: Representing text
+
+- Subword tokenisers
+- Arabic script, diacritics and normalisation
+- Embeddings, vector indexes and semantic search
+- Attention and positions
+
+### Day 2: Models that decide
+
+- Encoders, decoders and pretrained checkpoints
+- Baselines first, and the heads on top
+- A prompted model as a zero-shot classifier
+- Labels, splits and leakage; fine-tuning an encoder
+
+### Day 3: Adapting and shipping
+
+- Token classification for entities
+- Low-rank adapters
+- Quantised low-rank adapters
+- CPU latency and a demo
+
+### Day 4: Capstone: a routing and extraction service and its defence
+
 
 ## Topics
 
