@@ -10,8 +10,6 @@ AI Regulation and Standards in Practice
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-aig-202/
-- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-aig-202/llms-full.txt
-- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-aig-202/practice.html
 
 ## الوصف
 
