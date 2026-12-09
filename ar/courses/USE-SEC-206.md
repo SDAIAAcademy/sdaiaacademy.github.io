@@ -10,8 +10,6 @@ AI in Financial Services
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-sec-206/
-- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-sec-206/llms-full.txt
-- أسئلة للتدريب: https://sdaiaacademy.github.io/use-sec-206/practice.html
 
 ## الوصف
 

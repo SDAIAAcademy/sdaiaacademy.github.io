@@ -141,6 +141,7 @@
 - [LDS-AIG-202 · تنظيمات الذكاء الاصطناعي ومعاييره في التطبيق العملي](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-202.md): المستوى 200 · التطبيق, 16 ساعة, متاح
 - [LDS-AIG-203 · الذكاء الاصطناعي من أطراف خارجية: التراخيص وسلسلة الإمداد والإيقاف](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-203.md): المستوى 200 · التطبيق, 12 ساعة, متاح
 - [LDS-AIG-204 · إدارة مخاطر الذكاء الاصطناعي في التطبيق العملي](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-204.md): المستوى 200 · التطبيق, 30 ساعة, متاح
+- [LDS-AIG-301 · تقييم النماذج والأنظمة: أدلة الإنصاف والمتانة والسلامة](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-301.md): المستوى 300 · التطوير, 30 ساعة, متاح
 - [LDS-AIG-302 · مختبر ضوابط الذكاء الاصطناعي التوليدي والوكلاء](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-302.md): المستوى 300 · التطوير, 24 ساعة, متاح
 - [LDS-AIG-303 · تقييم أثر الذكاء الاصطناعي وتوثيق الأنظمة](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-303.md): المستوى 300 · التطوير, 16 ساعة, متاح
 - [LDS-AIG-304 · أنظمة إدارة الذكاء الاصطناعي والتدقيق الداخلي](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-304.md): المستوى 300 · التطوير, 24 ساعة, متاح
@@ -250,7 +251,6 @@
 - [DS-407 · قيادة العمل التحليلي: المراجعة والمعايير وأصحاب المصلحة](https://sdaiaacademy.github.io/ar/courses/DS-407.md): المستوى 400 · التقييم, 21 ساعة, متاح
 - [DS-408 · منتجات التحليلات: الطبقات الدلالية والتحليلات الحوارية](https://sdaiaacademy.github.io/ar/courses/DS-408.md): المستوى 400 · التقييم, 26 ساعة, متاح
 - [USE-FLU-206 · إنتاج الصور والصوت والفيديو بالذكاء الاصطناعي بمسؤولية](https://sdaiaacademy.github.io/ar/courses/USE-FLU-206.md): المستوى 200 · التطبيق, 8 ساعات, قيد التطوير
-- [LDS-AIG-301 · تقييم النماذج والأنظمة: أدلة الإنصاف والمتانة والسلامة](https://sdaiaacademy.github.io/ar/courses/LDS-AIG-301.md): المستوى 300 · التطوير, 30 ساعة, قيد التطوير
 - [LDS-DMG-201 · نموذج تشغيل حوكمة البيانات والإشراف على البيانات](https://sdaiaacademy.github.io/ar/courses/LDS-DMG-201.md): المستوى 200 · التطبيق, 24 ساعة, قيد التطوير
 - [FND-AIC-105 · الذكاء الاصطناعي التقليدي: البحث والتخطيط وتمثيل المعرفة](https://sdaiaacademy.github.io/ar/courses/FND-AIC-105.md): المستوى 100 · الشرح, 30 ساعة, قيد التطوير
 - [DEV-SWE-201 · هندسة البرمجيات باستخدام وكلاء البرمجة](https://sdaiaacademy.github.io/ar/courses/DEV-SWE-201.md): المستوى 200 · التطبيق, 36 ساعة, قيد التطوير

@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 30 h
 - Audience: specialist
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/lds-aig-301/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-aig-301/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-aig-301/practice.html
 
 ## Description
 
@@ -30,6 +33,39 @@ By the end, the participant can:
 - Reads a confusion matrix and computes precision, recall and false positive rate
 - Runs, edits and re-runs cells in a provided Python notebook
 - Places an AI system on a risk level and states what that level requires (LDS-AIG-201, or LDS-AIG-204 for risk analysts)
+
+## Format and days
+
+### Day 1: الأدلة التي يحتاج إليها الضمان
+
+- ما يحتاج إليه الضمان من التقييم
+- من نتيجة الاختبار إلى السلوك بعد النشر
+- معايير الإنصاف الجماعية وعدم توافقها
+- الفئات الفرعية الصغيرة والفترات
+
+### Day 2: الإنصاف والاعتمادية عند التغير
+
+- الشرائح المتقاطعة والمتغيرات الوكيلة والبيانات الحساسة
+- خيارات التخفيف وآثارها الجانبية
+- تغير التوزيع والانحراف الزمني
+- الاضطراب وعدم اليقين وحالات الإجهاد
+
+### Day 3: الأنظمة التوليدية وأدلة المورّد
+
+- فئات الضرر ومجموعة الاختبار والاستناد
+- المصحح المعايَر ونتائج الفرق الحمراء
+- التلوث والوعي بالاختبار وبطاقات النماذج
+- تقارير الموردين وطلب الأدلة الناقصة
+
+### Day 4: من النتائج إلى القرار
+
+- عتبات التحمل وشروط الموافقة
+- متطلبات المراقبة
+- تقرير التقييم وبطاقة النموذج وبيان الإنصاف
+- الدفاع عن التوصية
+
+### Day 5: عروض المشروع الختامي
+
 
 ## Topics
 

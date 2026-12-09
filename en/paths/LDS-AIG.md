@@ -63,7 +63,7 @@ In the order their prerequisites suggest.
 
 ### 5. [LDS-AIG-301 · Assessing Models and Systems: Fairness, Robustness and Safety Evidence](../courses/LDS-AIG-301.md)
 
-- Level 300 · Develop · Intensive · 30 h · In development
+- Level 300 · Develop · Intensive · 30 h · Available
 - Explain why common group fairness criteria cannot all hold at once and which criterion suits which decision context.
 - Compute subgroup performance and fairness metrics with confidence intervals and flag differences that exceed a stated tolerance.
 - Test model behaviour under distribution shift and input perturbation, including Arabic and English text variants.
