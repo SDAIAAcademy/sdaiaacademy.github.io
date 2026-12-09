@@ -6189,7 +6189,10 @@ By the end, the participant can:
 - Format: Intensive: 3 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 24 h
 - Audience: specialist
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/lds-aig-302/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-aig-302/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-aig-302/practice.html
 
 ## Description
 
@@ -6212,6 +6215,32 @@ By the end, the participant can:
 - Uses a terminal to run provided commands and edits YAML or JSON configuration files
 - Describes how a language model assistant calls tools and retrieves documents
 - Scores a risk by likelihood and impact against a stated appetite (LDS-AIG-204 or equivalent)
+
+## Format and days
+
+### Day 1: نموذج التهديد وضوابط الحماية
+
+- المدخل غير الموثوق في كل مكان
+- قوائم المخاطر وقواعد التهديد على وكيل واحد
+- ضوابط الحماية تُقاس بخطأين
+- إجابة مستندة ومخرجات صالحة
+
+### Day 2: احتواء الوكيل وخوادم الأدوات
+
+- العزل والهوية وأقل الصلاحيات
+- الموافقة والحدود والإيقاف الفوري
+- ما يصل إليه خادم الأدوات
+- النطاق وقواعد الاشتباك
+
+### Day 3: الفرق الحمراء والسجلات والأدلة
+
+- الفحص الآلي واليدوي
+- الخطورة والاحتمالية واختبارات الانحدار
+- سجل تدقيق بلا بيانات شخصية
+- إعادة بناء الحادثة وحزمة الأدلة
+
+### Day 4: عروض المشروع الختامي
+
 
 ## Topics
 

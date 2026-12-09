@@ -74,7 +74,7 @@ In the order their prerequisites suggest.
 
 ### 6. [LDS-AIG-302 · Generative AI and Agent Controls Laboratory](../courses/LDS-AIG-302.md)
 
-- Level 300 · Develop · Intensive · 24 h · In development
+- Level 300 · Develop · Intensive · 24 h · Available
 - Needs: LDS-AIG-201
 - Identify the main risk classes of language model and agent applications and distinguish model-as-component risks from model-as-actor risks.
 - Configure input and output guardrails, groundedness checks and content filters, and measure their effect on blocked attacks and false refusals.
