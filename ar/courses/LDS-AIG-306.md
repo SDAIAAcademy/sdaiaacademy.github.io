@@ -10,8 +10,6 @@ Privacy, Intellectual Property and Content Provenance in AI
 - الفئة المستهدفة: مختص
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/lds-aig-306/
-- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/lds-aig-306/llms-full.txt
-- أسئلة للتدريب: https://sdaiaacademy.github.io/lds-aig-306/practice.html
 
 ## الوصف
 

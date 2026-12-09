@@ -10,8 +10,6 @@ AI Productivity for Knowledge Work
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/use-flu-202/
-- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/use-flu-202/llms-full.txt
-- أسئلة للتدريب: https://sdaiaacademy.github.io/use-flu-202/practice.html
 
 ## الوصف
 
