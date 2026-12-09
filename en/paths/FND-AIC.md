@@ -31,7 +31,7 @@ In the order their prerequisites suggest.
 
 ### 2. [FND-AIC-102 · How Language Models Work](../courses/FND-AIC-102.md)
 
-- Level 100 · Explain · Workshop · 16 h · In development
+- Level 100 · Explain · Workshop · 16 h · Available
 - Explain how a model generates text by repeated next-token prediction and how sampling settings change the output.
 - Measure token counts for parallel Arabic and English text across two tokenisers.
 - Describe how pretraining, post-training and reasoning effort shape an assistant's answers, and what a knowledge cut-off limits.

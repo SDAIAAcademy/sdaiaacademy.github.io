@@ -8,7 +8,10 @@ How Language Models Work
 - الصيغة: ورشة عمل: يومان مع مختبرات ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 16 ساعة
 - الفئة المستهدفة: مبتدئ
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/fnd-aic-102/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fnd-aic-102/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/fnd-aic-102/practice.html
 
 ## الوصف
 
@@ -31,6 +34,24 @@ How Language Models Work
 ## المقررات التالية
 
 - [SPC-MOD-303 · النصوص والبيانات غير المهيكلة في علم البيانات](SPC-MOD-303.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Tokens, prediction and how models are made
+
+- Tokens and Arabic script
+- One token at a time
+- How models are made
+- Context windows and recall
+
+### اليوم 2: Tools, effort and failure modes
+
+- The program runs the tools
+- What extra effort buys
+- Failure modes
+
+### اليوم 3: Behaviour sheet review
+
 
 ## الموضوعات
 
