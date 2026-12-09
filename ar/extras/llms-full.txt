@@ -17573,8 +17573,6 @@ Operating Machine Learning and Language Model Systems
 - الفئة المستهدفة: ممارس
 - الحالة: متاح
 - افتح المقرر: https://sdaiaacademy.github.io/ae-305/
-- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-305/llms-full.txt
-- أسئلة للتدريب: https://sdaiaacademy.github.io/ae-305/practice.html
 
 ## الوصف
 
