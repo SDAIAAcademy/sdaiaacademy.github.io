@@ -100,7 +100,7 @@ In the order their prerequisites suggest.
 
 ### 9. [USE-SEC-209 · AI in Manufacturing and Industry](../courses/USE-SEC-209.md)
 
-- Level 200 · Apply · Workshop · 16 h · In development
+- Level 200 · Apply · Workshop · 16 h · Available
 - Needs: USE-FLU-201
 - Describe the data, labels and owners that inspection, maintenance, optimisation and robotics cells need.
 - Measure an inspection model's miss and false-reject rates and convert them into cost per thousand parts.

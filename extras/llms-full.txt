@@ -3304,7 +3304,10 @@ By the end, the participant can:
 - Format: Workshop: two days of eight sessions with labs, tracked pre-work and a defended map
 - Total hours: 16 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/use-sec-209/
+- The whole course in one file: https://sdaiaacademy.github.io/use-sec-209/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/use-sec-209/practice.html
 
 ## Description
 
@@ -3324,6 +3327,33 @@ By the end, the participant can:
 
 - [USE-FLU-201 · Working with AI Assistants: Delegate, Describe, Judge, Own](https://sdaiaacademy.github.io/en/courses/USE-FLU-201.md)
 - Knows how a production line, its quality checks and maintenance run; uses a spreadsheet
+
+## Format and days
+
+### Day 1: الفحص والصيانة: قراءة النتائج بتكلفة الخطأ
+
+- البيانات والوسوم والمسؤولون في أربعة استخدامات
+- وسم صور الفحص
+- اختلاف المفتشين
+- معدل الإخفاق ومعدل الرفض الخاطئ
+- التكلفة لكل ألف قطعة ونقطة التشغيل
+- قراءة تنبؤ العمر المتبقي
+- محفّز الصيانة أمام الجدول الثابت
+- تحسين العمليات والطاقة
+
+### Day 2: البيانات والسلامة والخريطة
+
+- العيوب النادرة والفئات المفقودة
+- الاختلاف في الوسوم أثناء الإنتاج
+- الانحراف والورديات وتغيير الخط
+- مذكرة الجاهزية وحدود مراقبة العاملين
+- الخلايا الروبوتية والتوائم الرقمية والسلامة الوظيفية
+- صلاحية الإيقاف وأمن التقنيات التشغيلية
+- خريطة الفرص والمخاطر
+- الخريطة في صفحة والدفاع في خمس دقائق
+
+### Day 3: الخريطة أمام مدير المصنع
+
 
 ## Topics
 
