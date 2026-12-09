@@ -6,7 +6,10 @@
 - Format: Intensive: 4 teaching days and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 36 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/dev-mle-202/
+- The whole course in one file: https://sdaiaacademy.github.io/dev-mle-202/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/dev-mle-202/practice.html
 
 ## Description
 
@@ -36,6 +39,39 @@ By the end, the participant can:
 - [DEV-MLE-303 · Recommender and Ranking Systems Engineering](DEV-MLE-303.md)
 - [DEV-MLE-305 · Geospatial and Earth-Observation AI Engineering](DEV-MLE-305.md)
 - [DEV-INF-402 · Scaling Machine Learning Systems: Distributed Training and Fleets](DEV-INF-402.md)
+
+## Format and days
+
+### Day 1: Tensors and automatic differentiation
+
+- Shapes, broadcasting and devices
+- Reverse mode and gradient checking
+- Memory held by saved activations
+- Building blocks: linear, convolution, attention, normalisation, residual
+
+### Day 2: The training loop
+
+- Loaders, losses and reductions
+- Optimisers and learning-rate schedules
+- Regularisation, early stopping and validation curves
+- Checkpointing, resumption and determinism
+
+### Day 3: Debugging training
+
+- Overfit one batch first; reading loss and gradient-norm curves
+- Exploding, vanishing and dead units
+- Data and label bugs
+- Choosing an open-weight backbone and checking its licence
+
+### Day 4: Transfer, throughput and experiments
+
+- Frozen, partial and full fine-tuning; adapters in brief
+- Mixed precision, loss scaling and graph compilation
+- Data loading, gradient accumulation, profiling and GPU-hour accounting
+- Seeds, bounded search and ablations
+
+### Day 5: Capstone project presentations
+
 
 ## Topics
 

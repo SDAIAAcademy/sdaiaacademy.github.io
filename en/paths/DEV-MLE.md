@@ -31,7 +31,7 @@ In the order their prerequisites suggest.
 
 ### 2. [DEV-MLE-202 · Deep Learning Engineering](../courses/DEV-MLE-202.md)
 
-- Level 200 · Apply · Intensive · 36 h · In development
+- Level 200 · Apply · Intensive · 36 h · Available
 - Needs: DEV-MLE-201
 - Compute gradients by reverse-mode automatic differentiation and estimate the memory held by saved activations.
 - Implement a training loop with learning-rate scheduling, checkpointing, resumption and fixed seeds.

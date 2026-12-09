@@ -8,7 +8,10 @@ Deep Learning Engineering
 - الصيغة: دورة مكثفة: 4 أيام تدريبية ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
 - إجمالي الساعات: 36 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-mle-202/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-mle-202/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-mle-202/practice.html
 
 ## الوصف
 
@@ -38,6 +41,39 @@ Deep Learning Engineering
 - [DEV-MLE-303 · هندسة أنظمة التوصية والترتيب](DEV-MLE-303.md)
 - [DEV-MLE-305 · هندسة الذكاء الاصطناعي الجغرافي المكاني ورصد الأرض](DEV-MLE-305.md)
 - [DEV-INF-402 · توسيع أنظمة تعلم الآلة: التدريب الموزع وأساطيل الحوسبة](DEV-INF-402.md)
+
+## الصيغة والأيام
+
+### اليوم 1: Tensors and automatic differentiation
+
+- Shapes, broadcasting and devices
+- Reverse mode and gradient checking
+- Memory held by saved activations
+- Building blocks: linear, convolution, attention, normalisation, residual
+
+### اليوم 2: The training loop
+
+- Loaders, losses and reductions
+- Optimisers and learning-rate schedules
+- Regularisation, early stopping and validation curves
+- Checkpointing, resumption and determinism
+
+### اليوم 3: Debugging training
+
+- Overfit one batch first; reading loss and gradient-norm curves
+- Exploding, vanishing and dead units
+- Data and label bugs
+- Choosing an open-weight backbone and checking its licence
+
+### اليوم 4: Transfer, throughput and experiments
+
+- Frozen, partial and full fine-tuning; adapters in brief
+- Mixed precision, loss scaling and graph compilation
+- Data loading, gradient accumulation, profiling and GPU-hour accounting
+- Seeds, bounded search and ablations
+
+### اليوم 5: Capstone project presentations
+
 
 ## الموضوعات
 
