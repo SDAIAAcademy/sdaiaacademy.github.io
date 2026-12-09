@@ -62,7 +62,7 @@ In the order their prerequisites suggest.
 
 ### 5. [DEV-LLM-205 · Voice and Conversational Applications](../courses/DEV-LLM-205.md)
 
-- Level 200 · Apply · Workshop · 16 h · In development
+- Level 200 · Apply · Workshop · 16 h · Available
 - Needs: DEV-LLM-201
 - Distinguish cascaded, speech-to-speech and full-duplex voice architectures by latency, control and inspectable text.
 - Implement a cascaded agent with voice activity detection, streaming recognition, tools and streaming synthesis.

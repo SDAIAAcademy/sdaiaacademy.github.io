@@ -11072,7 +11072,10 @@ Voice and Conversational Applications
 - الصيغة: ورشة عمل: يومان فيهما مختبرات ومشروع بناء قصير، مع عمل تحضيري موجه
 - إجمالي الساعات: 16 ساعة
 - الفئة المستهدفة: ممارس
-- الحالة: قيد التطوير
+- الحالة: متاح
+- افتح المقرر: https://sdaiaacademy.github.io/dev-llm-205/
+- المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/dev-llm-205/llms-full.txt
+- أسئلة للتدريب: https://sdaiaacademy.github.io/dev-llm-205/practice.html
 
 ## الوصف
 
@@ -11092,6 +11095,21 @@ Voice and Conversational Applications
 
 - [DEV-LLM-201 · بناء التطبيقات على النماذج اللغوية](https://sdaiaacademy.github.io/ar/courses/DEV-LLM-201.md)
 - يكتب برامج غير متزامنة بلغة بايثون
+
+## الصيغة والأيام
+
+### اليوم 1: Fast enough to talk to
+
+- The cascade and its latency budget
+- Speech-to-speech sessions and full duplex
+
+### اليوم 2: Turns, channels and dialects
+
+- Turn-taking and read-backs
+- Channels and Arabic speech
+
+### اليوم 3: Capstone: the visit line on a live channel
+
 
 ## الموضوعات
 
