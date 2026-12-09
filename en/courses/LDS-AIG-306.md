@@ -6,7 +6,10 @@
 - Format: Workshop: one and a half days with labs and a follow-up review
 - Total hours: 12 h
 - Audience: specialist
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/lds-aig-306/
+- The whole course in one file: https://sdaiaacademy.github.io/lds-aig-306/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/lds-aig-306/practice.html
 
 ## Description
 
@@ -27,6 +30,22 @@ By the end, the participant can:
 - [LDS-AIG-201 · AI Governance Foundations: Principles, Roles and Lifecycle Controls](LDS-AIG-201.md)
 - Explains lawful basis and data subject rights (LDS-DMG-206 or equivalent)
 - Runs provided notebook cells
+
+## Format and days
+
+### Day 1: البيانات الشخصية من التدريب إلى الحذف
+
+- أين تسكن البيانات الشخصية في مسار الذكاء الاصطناعي
+- الحفظ الحرفي والاستخراج ومرشحات المخرجات
+- الحذف في مقابل الأوزان
+
+### Day 2: الحقوق والمنشأ
+
+- من يملك ما تتعلمه النماذج وما تنتجه
+- المنشأ والعلامات المائية والوسم
+
+### Day 3: مراجعة الخصوصية والملكية الفكرية والمنشأ
+
 
 ## Topics
 

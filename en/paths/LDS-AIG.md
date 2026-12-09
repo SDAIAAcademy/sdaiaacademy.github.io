@@ -116,7 +116,7 @@ In the order their prerequisites suggest.
 
 ### 10. [LDS-AIG-306 · Privacy, Intellectual Property and Content Provenance in AI](../courses/LDS-AIG-306.md)
 
-- Level 300 · Develop · Workshop · 12 h · In development
+- Level 300 · Develop · Workshop · 12 h · Available
 - Needs: LDS-AIG-201
 - Prepare a personal data map of a fine-tuning and retrieval pipeline with lawful basis and transfers.
 - Test a model for disclosure of planted records, with and without an output filter.
