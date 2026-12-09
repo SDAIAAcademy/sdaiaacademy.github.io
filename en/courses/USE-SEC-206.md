@@ -6,7 +6,10 @@
 - Format: Workshop: two days of labs, tracked pre-work and a defended map
 - Total hours: 16 h
 - Audience: practitioner
-- Status: In development
+- Status: Available
+- Open the course: https://sdaiaacademy.github.io/use-sec-206/
+- The whole course in one file: https://sdaiaacademy.github.io/use-sec-206/llms-full.txt
+- Practice questions: https://sdaiaacademy.github.io/use-sec-206/practice.html
 
 ## Description
 
@@ -26,6 +29,21 @@ By the end, the participant can:
 
 - [USE-FLU-103 · How AI Systems Learn and Where They Fail](USE-FLU-103.md)
 - Works in or advises a financial services firm
+
+## Format and days
+
+### Day 1: العتبة قرار أعمال
+
+- من سجل الحصر إلى عتبة الاحتيال
+- ترتيب تنبيهات غسل الأموال
+
+### Day 2: قرارات تُفسَّر ومساعد يُختبر
+
+- نموذج الائتمان مقابل بطاقة التقييم
+- المساعد يتكلم باسم المصرف، ثم الخريطة
+
+### Day 3: خريطة الفرص والمخاطر أمام لجنة المخاطر
+
 
 ## Topics
 
