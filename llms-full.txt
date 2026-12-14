@@ -11,7 +11,6 @@
 # FN-101 · Python for Data and AI Work
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -133,7 +132,6 @@ By the end, the participant can:
 # FN-102 · Command Line, Git and Reproducible Projects
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -239,7 +237,6 @@ By the end, the participant can:
 # FN-103 · Mathematics for Machine Learning: Vectors, Gradients and Probability
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -353,7 +350,6 @@ By the end, the participant can:
 # FN-104 · SQL and Data Wrangling
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -469,7 +465,6 @@ By the end, the participant can:
 # FN-105 · How Machine Learning and Language Models Work
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -574,7 +569,6 @@ By the end, the participant can:
 # FN-106 · Responsible Data and AI Practice in the Kingdom
 
 - Track: Data & AI Foundations
-- Path: [Shared Foundations: the entry courses for both badge tracks](https://sdaiaacademy.github.io/en/paths/FN-100.md)
 - On the learning path: [Foundations](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -674,7 +668,6 @@ By the end, the participant can:
 # AE-201 · Machine Learning Foundations and Model Evaluation
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -828,7 +821,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-202 · Deep Learning and Generative AI Fundamentals
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -975,7 +967,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-203 · Building Applications on Language Models
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1137,7 +1128,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-204 · Software Engineering with Coding Agents
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1292,7 +1282,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-205 · Deploying AI Services: Containers, Serving and Monitoring
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1449,7 +1438,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-206 · Machine Learning Systems on One Machine
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1599,7 +1587,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-207 · Responsible and Secure AI Engineering Practice
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/AE-200.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1740,7 +1727,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-301 · Applied Natural Language Processing Engineering
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1851,7 +1837,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-302 · Agentic Systems Engineering: Loops, Context and Harnesses
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -1972,7 +1957,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-303 · Evaluation-Driven Development for Language Model Applications
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2104,7 +2088,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-304 · Retrieval and Knowledge Engineering for Language Model Systems
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2226,7 +2209,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-305 · Operating Machine Learning and Language Model Systems
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2355,7 +2337,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-306 · Modern Data Engineering
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2474,7 +2455,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-307 · Container Orchestration and Cloud Infrastructure for AI Workloads
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2596,7 +2576,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-308 · Securing Language Model and Agent Applications
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2723,7 +2702,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-310 · Model Adaptation: Fine-Tuning, Distillation and Small Models
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2846,7 +2824,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-311 · Shaping the Build: Product Sense and Delivery Practice
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -2958,7 +2935,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-312 · AI Cost Engineering and Model Routing
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/AE-300.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3068,7 +3044,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-401 · Inference Performance and Cost Engineering
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3187,7 +3162,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-402 · AI Solution Architecture and Platform Design
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3308,7 +3282,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-403 · Reliability Engineering for AI Services
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3429,7 +3402,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-405 · Evaluation Programmes and Release Decisions
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3548,7 +3520,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-406 · Post-Training Open Models on Domain Data
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3671,7 +3642,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-407 · AI Assurance, Red Teaming and Governance for Engineering Leads
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3791,7 +3761,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # AE-408 · Multimodal and Speech Systems Engineering
 
 - Track: AI Engineering
-- Path: [AI Engineering: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/AE-400.md)
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -3911,7 +3880,6 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 # DS-201 · Statistical Inference by Simulation
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4040,7 +4008,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-202 · Data Acquisition, Preparation and Quality
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4161,7 +4128,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-203 · Exploratory Analysis and Visualisation
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4284,7 +4250,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-204 · Machine Learning for Tabular Data: Baselines and Validation
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4410,7 +4375,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-205 · Designing and Reading Experiments
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4525,7 +4489,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-206 · Analysis with AI Assistants: Delegate, Verify, Reproduce
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4633,7 +4596,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-207 · Responsible Data Practice and Conduct in Analytical Work
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Assistant level](https://sdaiaacademy.github.io/en/paths/DS-200.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4743,7 +4705,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-301 · Regression and Generalised Linear Modelling
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4866,7 +4827,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-302 · Online Experiments and A/B Testing
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -4982,7 +4942,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-303 · Causal Inference from Observational Data
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5096,7 +5055,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-304 · Forecasting and Time Series
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5211,7 +5169,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-305 · Uncertainty, Interpretability and Model Validation
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5333,7 +5290,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-306 · Text and Unstructured Data for Data Science
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5443,7 +5399,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-307 · Metrics, Semantic Models and Dashboards
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5557,7 +5512,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-308 · Data Storytelling and Decision Briefings
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5660,7 +5614,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-309 · Responsible Data Science: Privacy, Fairness and Documentation
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5782,7 +5735,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-310 · Problem Framing and Analytical Review
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5888,7 +5840,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-311 · Data Quality, Labelling and Pipelines for Analysis
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Associate level](https://sdaiaacademy.github.io/en/paths/DS-300.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -5998,7 +5949,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-401 · Bayesian Modelling and Decisions under Uncertainty
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -6108,7 +6058,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-403 · Statistical Evaluation of AI Systems
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -6216,7 +6165,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-404 · Advanced Modelling for Structured Data
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -6328,7 +6276,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-405 · Data Preparation at Scale: Contracts, Synthetic Data and Privacy
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -6442,7 +6389,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-406 · Measuring the Impact of Data and AI Programmes
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
@@ -6553,7 +6499,6 @@ The share of this course's hours spent on each of the seven Data Science domains
 # DS-407 · Leading Analytical Work: Review, Standards and Stakeholders
 
 - Track: Data Science
-- Path: [Data Science: courses that help prepare for the Expert level](https://sdaiaacademy.github.io/en/paths/DS-400.md)
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task

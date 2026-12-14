@@ -101,7 +101,3 @@ For people who produce evidence, models and methods, from analysis and experimen
 - [DS-405 · Data Preparation at Scale: Contracts, Synthetic Data and Privacy](../courses/DS-405.md): Level 400 · Evaluate, 26 h, Available; Needs: DS-309
 - [DS-406 · Measuring the Impact of Data and AI Programmes](../courses/DS-406.md): Level 400 · Evaluate, 26 h, Available; Needs: DS-302, DS-303
 - [DS-407 · Leading Analytical Work: Review, Standards and Stakeholders](../courses/DS-407.md): Level 400 · Evaluate, 21 h, Available; Needs: DS-310
-
-## Extras
-
-- [Extras: the full catalog, with every track, stream and course](../../extras/llms.txt)

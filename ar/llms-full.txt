@@ -13,7 +13,6 @@
 Python for Data and AI Work
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -137,7 +136,6 @@ Python for Data and AI Work
 Command Line, Git and Reproducible Projects
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -245,7 +243,6 @@ Command Line, Git and Reproducible Projects
 Mathematics for Machine Learning: Vectors, Gradients and Probability
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -361,7 +358,6 @@ Mathematics for Machine Learning: Vectors, Gradients and Probability
 SQL and Data Wrangling
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -479,7 +475,6 @@ SQL and Data Wrangling
 How Machine Learning and Language Models Work
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -586,7 +581,6 @@ How Machine Learning and Language Models Work
 Responsible Data and AI Practice in the Kingdom
 
 - المسار: أساسيات البيانات والذكاء الاصطناعي
-- المسار: [الأساسيات المشتركة: مقررات الدخول إلى مساري الشارتين](https://sdaiaacademy.github.io/ar/paths/FN-100.md)
 - ضمن مسار التعلم: [الأساسيات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 100 · الشرح
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -688,7 +682,6 @@ Responsible Data and AI Practice in the Kingdom
 Machine Learning Foundations and Model Evaluation
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -844,7 +837,6 @@ Machine Learning Foundations and Model Evaluation
 Deep Learning and Generative AI Fundamentals
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -993,7 +985,6 @@ Deep Learning and Generative AI Fundamentals
 Building Applications on Language Models
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1157,7 +1148,6 @@ Building Applications on Language Models
 Software Engineering with Coding Agents
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1314,7 +1304,6 @@ Software Engineering with Coding Agents
 Deploying AI Services: Containers, Serving and Monitoring
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1473,7 +1462,6 @@ Deploying AI Services: Containers, Serving and Monitoring
 Machine Learning Systems on One Machine
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1625,7 +1613,6 @@ Machine Learning Systems on One Machine
 Responsible and Secure AI Engineering Practice
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/AE-200.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1768,7 +1755,6 @@ Responsible and Secure AI Engineering Practice
 Applied Natural Language Processing Engineering
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -1881,7 +1867,6 @@ Applied Natural Language Processing Engineering
 Agentic Systems Engineering: Loops, Context and Harnesses
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2004,7 +1989,6 @@ Agentic Systems Engineering: Loops, Context and Harnesses
 Evaluation-Driven Development for Language Model Applications
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2138,7 +2122,6 @@ Evaluation-Driven Development for Language Model Applications
 Retrieval and Knowledge Engineering for Language Model Systems
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2262,7 +2245,6 @@ Retrieval and Knowledge Engineering for Language Model Systems
 Operating Machine Learning and Language Model Systems
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2393,7 +2375,6 @@ Operating Machine Learning and Language Model Systems
 Modern Data Engineering
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2514,7 +2495,6 @@ Modern Data Engineering
 Container Orchestration and Cloud Infrastructure for AI Workloads
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2638,7 +2618,6 @@ Container Orchestration and Cloud Infrastructure for AI Workloads
 Securing Language Model and Agent Applications
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2767,7 +2746,6 @@ Securing Language Model and Agent Applications
 Model Adaptation: Fine-Tuning, Distillation and Small Models
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -2892,7 +2870,6 @@ Model Adaptation: Fine-Tuning, Distillation and Small Models
 Shaping the Build: Product Sense and Delivery Practice
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3006,7 +2983,6 @@ Shaping the Build: Product Sense and Delivery Practice
 AI Cost Engineering and Model Routing
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/AE-300.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3118,7 +3094,6 @@ AI Cost Engineering and Model Routing
 Inference Performance and Cost Engineering
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3239,7 +3214,6 @@ Inference Performance and Cost Engineering
 AI Solution Architecture and Platform Design
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3362,7 +3336,6 @@ AI Solution Architecture and Platform Design
 Reliability Engineering for AI Services
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3485,7 +3458,6 @@ Reliability Engineering for AI Services
 Evaluation Programmes and Release Decisions
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3606,7 +3578,6 @@ Evaluation Programmes and Release Decisions
 Post-Training Open Models on Domain Data
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3731,7 +3702,6 @@ Post-Training Open Models on Domain Data
 AI Assurance, Red Teaming and Governance for Engineering Leads
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3853,7 +3823,6 @@ AI Assurance, Red Teaming and Governance for Engineering Leads
 Multimodal and Speech Systems Engineering
 
 - المسار: هندسة الذكاء الاصطناعي
-- المسار: [هندسة الذكاء الاصطناعي: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/AE-400.md)
 - ضمن مسار التعلم: [هندسة الذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -3975,7 +3944,6 @@ Multimodal and Speech Systems Engineering
 Statistical Inference by Simulation
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4106,7 +4074,6 @@ Statistical Inference by Simulation
 Data Acquisition, Preparation and Quality
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4229,7 +4196,6 @@ Data Acquisition, Preparation and Quality
 Exploratory Analysis and Visualisation
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4354,7 +4320,6 @@ Exploratory Analysis and Visualisation
 Machine Learning for Tabular Data: Baselines and Validation
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4482,7 +4447,6 @@ Machine Learning for Tabular Data: Baselines and Validation
 Designing and Reading Experiments
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4599,7 +4563,6 @@ Designing and Reading Experiments
 Analysis with AI Assistants: Delegate, Verify, Reproduce
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4709,7 +4672,6 @@ Analysis with AI Assistants: Delegate, Verify, Reproduce
 Responsible Data Practice and Conduct in Analytical Work
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مساعد](https://sdaiaacademy.github.io/ar/paths/DS-200.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 200 · التطبيق
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4821,7 +4783,6 @@ Responsible Data Practice and Conduct in Analytical Work
 Regression and Generalised Linear Modelling
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -4946,7 +4907,6 @@ Regression and Generalised Linear Modelling
 Online Experiments and A/B Testing
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5064,7 +5024,6 @@ Online Experiments and A/B Testing
 Causal Inference from Observational Data
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5180,7 +5139,6 @@ Causal Inference from Observational Data
 Forecasting and Time Series
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5297,7 +5255,6 @@ Forecasting and Time Series
 Uncertainty, Interpretability and Model Validation
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5421,7 +5378,6 @@ Uncertainty, Interpretability and Model Validation
 Text and Unstructured Data for Data Science
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5533,7 +5489,6 @@ Text and Unstructured Data for Data Science
 Metrics, Semantic Models and Dashboards
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5649,7 +5604,6 @@ Metrics, Semantic Models and Dashboards
 Data Storytelling and Decision Briefings
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5754,7 +5708,6 @@ Data Storytelling and Decision Briefings
 Responsible Data Science: Privacy, Fairness and Documentation
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5878,7 +5831,6 @@ Responsible Data Science: Privacy, Fairness and Documentation
 Problem Framing and Analytical Review
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -5986,7 +5938,6 @@ Problem Framing and Analytical Review
 Data Quality, Labelling and Pipelines for Analysis
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى مشارك](https://sdaiaacademy.github.io/ar/paths/DS-300.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 300 · التطوير
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6098,7 +6049,6 @@ Data Quality, Labelling and Pipelines for Analysis
 Bayesian Modelling and Decisions under Uncertainty
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6210,7 +6160,6 @@ Bayesian Modelling and Decisions under Uncertainty
 Statistical Evaluation of AI Systems
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6320,7 +6269,6 @@ Statistical Evaluation of AI Systems
 Advanced Modelling for Structured Data
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6434,7 +6382,6 @@ Advanced Modelling for Structured Data
 Data Preparation at Scale: Contracts, Synthetic Data and Privacy
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6550,7 +6497,6 @@ Data Preparation at Scale: Contracts, Synthetic Data and Privacy
 Measuring the Impact of Data and AI Programmes
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 4 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة
@@ -6663,7 +6609,6 @@ Measuring the Impact of Data and AI Programmes
 Leading Analytical Work: Review, Standards and Stakeholders
 
 - المسار: علم البيانات
-- المسار: [علم البيانات: مقررات تساعد على التهيئة لمستوى خبير](https://sdaiaacademy.github.io/ar/paths/DS-400.md)
 - ضمن مسار التعلم: [علم البيانات](https://sdaiaacademy.github.io/ar/paths/index.md)
 - المستوى: المستوى 400 · التقييم
 - الصيغة: دورة مكثفة: 3 أيام تدريبية في كل منها أربع جلسات ويوم للمشروع الختامي، مع عمل تحضيري موجه ومهمة متابعة متعقَّبة

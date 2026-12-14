@@ -125,12 +125,10 @@
   function linked() {                                /* published Markdown can be read by an assistant only from the web */
     return /^https?:$/.test(window.location.protocol);
   }
-  /* The pages under the Extras tab (the explorer, Extras, the streams, the courses off the learning paths)
-     carry data-tab="extras": the "catalog" of Ask AI is then the whole catalog, elsewhere the learning paths. */
-  function extrasPage() { return document.body && document.body.getAttribute("data-tab") === "extras"; }
-  function onPaths(code) { return Boolean(byCode[code] && byCode[code].m); }
-  function llmsUrl(extras) {
-    return absolute(siteRoot() + (lang === "ar" ? "ar/" : "") + (extras ? "extras/" : "") + "llms.txt");
+  /* The site holds the learning paths only (the Extras tab was removed on 14 December 2026): the "catalog"
+     of Ask AI is the learning paths, as llms.txt. */
+  function llmsUrl() {
+    return absolute(siteRoot() + (lang === "ar" ? "ar/" : "") + "llms.txt");
   }
   function pathCodes() {                             /* the entry course and the courses of the learning paths */
     return C.courses.filter(function (c) { return c.m; }).map(function (c) { return c.c; });
@@ -847,15 +845,12 @@
       if (s === "plan") {
         var plan = pathOrder(getPlan());
         var planUrls = plan.length <= 4 ? plan.map(function (code) { return absolute(langRoot() + "courses/" + code + ".md"); })
-          : [llmsUrl(!plan.every(onPaths))];
+          : [llmsUrl()];
         return { title: ui("scope.plan") + " (" + plan.join(", ") + ")", brief: ui("scope.plan") + ": " + plan.join(", "), content: planMaterial(plan),
           urls: planUrls, cite: plan[0], empty: !plan.length };
       }
-      if (extrasPage()) {                              /* under Extras: the whole catalog */
-        return { title: ui("scope.catalog"), content: catalogMaterial(), urls: [llmsUrl(true)], cite: "AE-201" };
-      }
-      var main = pathOrder(pathCodes());               /* elsewhere: the learning paths, as llms.txt */
-      return { title: ui("scope.paths"), content: catalogMaterial(main), urls: [llmsUrl(false)], cite: main[0] };
+      var main = pathOrder(pathCodes());               /* the learning paths, as llms.txt */
+      return { title: ui("scope.paths"), content: catalogMaterial(main), urls: [llmsUrl()], cite: main[0] };
     }
 
     function prompt() {

@@ -2,7 +2,7 @@
 
 > The SDAIA Academy course catalog: learning paths in AI Engineering and Data Science over shared Foundations, with a page for every course.
 
-SDAIA Academy publishes this catalog of courses in data and artificial intelligence. This file lists the learning paths: a first course, then the Foundations, then two tracks, AI Engineering and Data Science, from level 200 to level 400. Each line gives a course's level, hours and status, and the courses it needs first. Every course has a Markdown page; courses marked available have a published course site with their full material. The other courses of the catalog are in the Extras file linked at the end.
+SDAIA Academy publishes this catalog of courses in data and artificial intelligence. This file lists the learning paths: a first course, then the Foundations, then two tracks, AI Engineering and Data Science, from level 200 to level 400. Each line gives a course's level, hours and status, and the courses it needs first. Every course has a Markdown page; courses marked available have a published course site with their full material.
 
 - [The courses of the learning paths in one file](https://sdaiaacademy.github.io/llms-full.txt)
 - [Learning paths](https://sdaiaacademy.github.io/en/paths/index.md)
@@ -74,10 +74,6 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 - [DS-405 · Data Preparation at Scale: Contracts, Synthetic Data and Privacy](https://sdaiaacademy.github.io/en/courses/DS-405.md): Level 400 · Evaluate, 26 h, Available; Needs: DS-309
 - [DS-406 · Measuring the Impact of Data and AI Programmes](https://sdaiaacademy.github.io/en/courses/DS-406.md): Level 400 · Evaluate, 26 h, Available; Needs: DS-302, DS-303
 - [DS-407 · Leading Analytical Work: Review, Standards and Stakeholders](https://sdaiaacademy.github.io/en/courses/DS-407.md): Level 400 · Evaluate, 21 h, Available; Needs: DS-310
-
-## Extras
-
-- [Extras: the full catalog, with every track, stream and course](https://sdaiaacademy.github.io/extras/llms.txt)
 
 ## Optional
 
