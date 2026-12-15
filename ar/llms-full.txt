@@ -1081,7 +1081,7 @@ Building Applications on Language Models
 - Tokens, context and cost
 - Three API shapes, one interface
 - Prompts as versioned code
-- Timeouts, retries and a fallback on one call
+- Streaming, timeouts and retries
 
 ### اليوم 2: Structured data and tools
 
@@ -1090,18 +1090,18 @@ Building Applications on Language Models
 - Tool calling
 - Workflow or agent
 
-### اليوم 3: Conversations and grounded answers
+### اليوم 3: Grounded answers
 
-- Conversations the model does not remember
-- A provided retriever, measured before use
+- Chunking and indexing a policy corpus
+- Lexical, dense and hybrid search
 - Answers with citations
 - Saying the answer is not there
 
-### اليوم 4: Evaluate, choose and ship
+### اليوم 4: Evaluate, protect and ship
 
 - A small evaluation set
 - One model grader, checked against labels
-- Examples in the prompt, chosen with the evaluation set
+- Input and output checks
 - Packaging the assistant as a service
 
 ### اليوم 5: Capstone project presentations
@@ -1232,33 +1232,33 @@ Software Engineering and Integration for AI Services
 
 ## الصيغة والأيام
 
-### اليوم 1: Read, test, review and secure
+### اليوم 1: Read, specify, plan
 
+- How a coding agent works
 - Reading code by hand (assessed AI-off checkpoint)
+- From request to specification
+- Plans an agent can follow
+
+### اليوم 2: Make the repository agent-ready
+
+- Context files that stay short
+- Skills and hooks
+- Permissions, sandboxes and secrets
+- Executing in small steps
+
+### اليوم 3: Verify and review
+
 - Tests as the contract
-- Reviewing generated code by risk
-- Securing generated code
+- Property-based and mutation testing
+- Reviewing by risk
+- Security of generated code
 
-### اليوم 2: Contracts, deadlines and retries
+### اليوم 4: Integrate and deliver
 
-- HTTP contracts and status semantics
-- Validating model output before it is written
-- Deadlines, timeouts and cancellation
-- Retries, backoff and retry budgets
-
-### اليوم 3: Outages, load and configuration
-
-- Queues and asynchronous jobs
-- Batch endpoints, rate limits and connection pools
-- Caching by input, and streaming through a gateway
-- Configuration and secrets at run time
-
-### اليوم 4: Change a live service safely
-
-- Stubs and contract checks against the hosted model
 - Continuous integration as the gate
-- Migrating behind a facade
-- A regression in production: roll back, then debug
+- Debugging a regression
+- Explaining a change
+- Team rules for agent use
 
 ### اليوم 5: Capstone project presentations
 
@@ -1390,15 +1390,15 @@ Deploying AI Services: Containers, Serving and Monitoring
 
 ### اليوم 2: Containers and a cluster
 
-- Small, reproducible, pinned images
-- Scanning and environment configuration
-- A local cluster from manifests as code
-- A second model with its own image
+- Images that are small and reproducible
+- Scanning and configuration
+- Running on a local cluster
+- Serving the embedding model
 
 ### اليوم 3: Observe and size
 
-- Metrics, SLIs and saturation
-- Logs, capture and traces
+- Metrics that matter
+- Logs and traces
 - Load testing
 - Sizing and cost
 
@@ -1406,7 +1406,7 @@ Deploying AI Services: Containers, Serving and Monitoring
 
 - Rolling, canary and shadow releases
 - Rollback on evidence
-- Data drift and concept drift
+- Drift in replayed traffic
 - Alerts and a runbook
 
 ### اليوم 5: Capstone: a monitored service and its defence
@@ -1561,8 +1561,8 @@ Machine Learning Systems on One Machine
 
 ### اليوم 3: Inference and compression
 
-- Latency, throughput and dynamic batching
-- A small language model on the device
+- Latency, throughput and batching
+- Language model inference on a laptop
 - Quantisation
 - Pruning or a smaller model
 
@@ -1571,7 +1571,7 @@ Machine Learning Systems on One Machine
 - Export to a portable runtime
 - A benchmark you can trust
 - Quality must survive
-- From photo to answer: the request path
+- Budgets and trade-offs
 
 ### اليوم 5: Capstone: an optimisation study and its defence
 
@@ -1702,24 +1702,24 @@ Responsible and Secure AI Engineering Practice
 
 ## الصيغة والأيام
 
-### اليوم 1: Data duties in code
+### اليوم 1: Data duties in a build
 
-- Duties as tests, and when to re-approve
-- Exits: hosting, transfer and logs
+- From law to engineering requirements
+- Classify before you build
 - Minimise, mask and pseudonymise
-- Rights requests, retention and deletion
+- Records, retention and deletion
 
 ### اليوم 2: Risks of language model applications
 
 - A risk list for language model applications
 - Prompt injection and data leakage
 - Basic controls
-- Scoring the assistant's risks from test evidence
+- Risk assessment with the national framework
 
 ### اليوم 3: Fairness, documentation and stakeholders
 
-- Fairness criteria, missing labels, oversight
-- Model licences and provider terms
+- Fairness checks on the screening model
+- Third-party models and licences
 - System cards
 - Communicating limits to stakeholders
 
@@ -1843,18 +1843,18 @@ Agentic Systems Engineering: Loops, Context and Harnesses
 
 ## الصيغة والأيام
 
-### اليوم 1: Tools and the Agent Loop
+### اليوم 1: From Model to Agent
 
-- Designing a tool set
-- Tool errors and recovery
-- Steps compound: success and cost of a run
+- Three API shapes
+- Structured outputs
+- Tools
 - The agent loop from scratch
 
 ### اليوم 2: Context Engineering
 
 - Context as a budget
-- Memory across sessions
-- Skills and context files
+- Retrieval for agents
+- Memory, skills and context files
 - Model Context Protocol
 
 ### اليوم 3: Harness and Loop
@@ -1862,7 +1862,7 @@ Agentic Systems Engineering: Loops, Context and Harnesses
 - Anatomy of a harness
 - Agent SDKs and hosted agents
 - Loop engineering
-- Planning and re-planning
+- Evaluating agents
 
 ### اليوم 4: Graph and Production
 
@@ -1986,21 +1986,21 @@ Evaluation-Driven Development for Language Model Applications
 - Checks you can write in code
 - Grounding and citation checks
 - Model graders with binary criteria
-- Is the grader valid in every category?
+- Calibrating a grader against people
 
 ### اليوم 3: Agents and comparisons
 
 - Grading a transcript and an outcome
 - Consistency over repeated trials
 - Is B better than A
-- Slices and the production mix
+- Cost and latency belong in the decision
 
 ### اليوم 4: Gate the release
 
 - Golden sets, versions and leakage
 - A regression gate in continuous integration
 - From offline suites to online monitoring
-- A/B tests when offline gains do not transfer
+- Reporting results people can act on
 
 ### اليوم 5: Capstone: an evaluation suite and its release gate
 
@@ -2120,7 +2120,7 @@ Retrieval and Knowledge Engineering for Language Model Systems
 
 - Search as tools for an agent
 - Multi-step questions
-- Assembling the context
+- Paging and offloading
 - Knowledge graphs for linked facts
 
 ### اليوم 4: Structured data and diagnosis
@@ -2242,14 +2242,14 @@ Operating Machine Learning and Language Model Systems
 
 - Continuous delivery for models
 - Language model releases
-- The statistics of a canary decision
-- Mix shift or model change
+- Shadow and canary on evidence
+- Cost and capacity signals
 
 ### اليوم 3: Observe
 
-- Traces that name the release
+- Tracing requests end to end
 - Drift, skew and delayed labels
-- Alerts worth waking for
+- Online evaluation and review queues
 - Retraining and refresh policies
 
 ### اليوم 4: Operate agents
@@ -2603,8 +2603,8 @@ Securing Language Model and Agent Applications
 
 - A fooled model must break nothing important
 - Data flows and trust boundaries
-- Risk lists, techniques and a test budget
-- Threats to the model and its training data
+- Risk lists and technique catalogues
+- Scoring and choosing what to test
 
 ### اليوم 2: Attack
 
@@ -2737,7 +2737,7 @@ Model Adaptation: Fine-Tuning, Distillation and Small Models
 
 - Prompt, retrieve, tune or distil
 - The baseline tuning must beat
-- Fine-tuning an encoder for classification
+- Licences and terms of open-weight models
 - Cost and placement of the options
 
 ### اليوم 2: Data for tuning
@@ -2994,12 +2994,12 @@ AI Cost Engineering and Model Routing
 - Prompt layout for prefix caching
 - Semantic caches and their risks
 
-### اليوم 3: Host, place and buy
+### اليوم 3: Host or buy, and report
 
 - Self-hosting economics
 - Batch versus interactive
 - Cost per successful outcome
-- Many small models: placement and pools
+- The cost review
 
 ### اليوم 4: Capstone: the cost review, defended
 
@@ -3104,26 +3104,26 @@ Inference Performance and Cost Engineering
 - Goodput against an objective
 - Curves, not single numbers
 
-### اليوم 2: Scheduling, adapters and constrained decoding in the engine
+### اليوم 2: Scheduling and caching in the engine
 
 - Continuous batching and admission
 - Long prompts slow short ones
-- Many adapters on one base model
-- Structured output in the decoder
+- Prefix caching starts with prompt layout
+- Semantic caching and wrong answers
 
 ### اليوم 3: Cheaper tokens, same quality
 
-- Quantised weights in the engine
+- Quantising weights
 - Cache precision buys concurrency
 - Speculative decoding
-- Choosing the accelerator for the workload
+- Distilled models and routing to them
 
-### اليوم 4: Across replicas and cards
+### اليوم 4: Across replicas and over the day
 
 - Disaggregated prefill and decode
 - Routing across replicas
-- Queueing, answer length and the tail
-- One model on two cards
+- Autoscaling and cold starts
+- Cost per successful request
 
 ### اليوم 5: Capstone project presentations
 
@@ -3231,16 +3231,16 @@ Reliability Engineering for AI Services
 
 ### اليوم 2: Capacity and failure
 
-- Headroom and failure domains
+- Capacity with headroom
 - Admission control and shedding
 - Degraded modes
 - Chaos experiments
 
-### اليوم 3: Incidents and release policy
+### اليوم 3: Incidents and safe releases
 
 - Finding silent regressions
 - Running an incident
-- Error-budget policy for releases
+- Canary and rollback
 - Learning from incidents
 
 ### اليوم 4: Integrity and readiness
@@ -3471,14 +3471,14 @@ Post-Training Open Models on Domain Data
 
 - When post-training beats prompting and retrieval
 - Data mixtures against forgetting
-- Synthetic data: correctness and coverage
+- Synthetic data and its validation
 - Memory and compute accounting
 
-### اليوم 2: Supervised tuning at scale
+### اليوم 2: Supervised tuning
 
-- Continued pre-training on domain text
-- How much data: learning curves for tuning
-- Safety after tuning: refusals against over-refusals
+- Full tuning against adapters
+- Hyperparameters that matter
+- Forgetting and regressions
 - Scaling out
 
 ### اليوم 3: Preferences and rewards
@@ -3490,10 +3490,10 @@ Post-Training Open Models on Domain Data
 
 ### اليوم 4: Distillation, traces and the decision
 
-- Distilling probabilities: token-level and on-policy distillation
+- Distilling a teacher
 - Training on agent traces
 - Merging task adapters
-- The release decision for a post-trained model
+- Evaluating the adapted model
 
 ### اليوم 5: Capstone project presentations
 
@@ -3599,26 +3599,26 @@ AI Assurance, Red Teaming and Governance for Engineering Leads
 - Assurance is an argument with evidence
 - Scoping from the threat model
 - Objectives, scope and rules of engagement
-- Plan coverage, both ways
+- Choosing techniques from catalogues
 
 ### اليوم 2: Run the red team
 
 - Manual probing in two languages
-- Adaptive attacks against a known defence
-- Spending calls and comparing techniques
-- Findings and the evidence to close them
+- Indirect injection and goal hijack
+- Automated campaigns over repeated trials
+- Findings people can act on
 
 ### اليوم 3: Assess the risk
 
-- Context and scope for an agent assessment
-- Calibrating risk scores across assessors
+- The national framework as method
+- Scoring and calibration
 - Treatment and residual risk
-- Supplier changes and retirement notices
+- Supplier and model-change risk
 
 ### اليوم 4: Review and assemble the evidence
 
 - Security architecture review
-- Reviewing agent identities and entitlements
+- Identity and delegated authority
 - Assurance evidence packs
 - Briefing the accountable executive
 
@@ -3869,12 +3869,12 @@ Statistical Inference by Simulation
 - Effect size and practical significance
 - Thirty districts, many false alarms
 
-### اليوم 4: Fair comparisons
+### اليوم 4: Regression and reporting
 
-- Paired designs and the paired t-test
-- Relative change and small groups
+- Least squares as a summary
+- Slopes with intervals
 - Residuals and confounding
-- Non-response and self-selection
+- Writing an inference brief
 
 ### اليوم 5: Capstone: the inference brief and its defence
 
@@ -3983,12 +3983,12 @@ Data Acquisition, Preparation and Quality
 - Provenance and sharing basis
 - Coverage and sampling frames
 
-### اليوم 2: Extract, parse and reconcile
+### اليوم 2: Join and clean
 
-- Paging, retries and complete extracts
-- Parsing traps in forms and CSV files
+- Encodings and Arabic text
+- Keys and cardinality
 - Matching without a clean key
-- Golden records and survivorship rules
+- Types, units and dates
 
 ### اليوم 3: Missing data and measurement
 
@@ -3997,11 +3997,11 @@ Data Acquisition, Preparation and Quality
 - Sensitivity ranges
 - Measurement error and proxies
 
-### اليوم 4: Validate, load and report
+### اليوم 4: Validate and protect
 
 - Quality dimensions as rules
 - Cross-field and cross-source checks
-- Incremental loads and change capture
+- Minimise and pseudonymise
 - A data-quality report
 
 ### اليوم 5: Capstone project presentations
@@ -4239,16 +4239,16 @@ Designing and Reading Experiments
 
 ### اليوم 2: Size and run
 
-- Power and a not-worse margin
+- Power and the minimum effect
 - Power by simulation
 - Cluster randomisation
 - Run time and seasonality
 
 ### اليوم 3: Read the result
 
-- Missing units and analysis as assigned
+- Did randomisation work
 - Estimate, interval and effect
-- False wins and regression to the mean
+- False wins by simulation
 - Reviewing a reported result
 
 ### اليوم 4: Capstone: the design and analysis pack and its defence
@@ -4462,26 +4462,26 @@ Responsible Data Practice in Analytical Work
 
 ## الصيغة والأيام
 
-### اليوم 1: Personal data in a dataset
+### اليوم 1: Lawful analysis
 
+- What the law asks of an analyst
 - Purpose, minimisation and secondary use
-- Pseudonymised data and its rights
-- Withdrawal: what stops, what stays
-- Destroy or retain
+- Classifying data and outputs
+- Sharing requests
 
-### اليوم 2: Safe outputs and fair data
+### اليوم 2: Fair and safe outputs
 
 - Aggregate release and small cells
 - Where bias enters
-- Measuring bias in a dataset before training
+- Comparing groups
 - Naming the bias
 
-### اليوم 3: Bias in use and the impact assessment
+### اليوم 3: Professional conduct
 
-- Proxy targets
-- Feedback loops
-- Automation bias and human review
-- The impact assessment for sensitive data
+- Datasheets and analysis logs
+- Scoping with a sponsor
+- Pushing back without obstructing
+- Explaining limits
 
 ### اليوم 4: Capstone: the responsible-practice pack
 
@@ -4703,7 +4703,7 @@ Online Experiments and A/B Testing
 - Assignment, exposure and triggering
 - Sample ratio mismatch and A/A tests
 - Metrics for AI features
-- Sizing tests on heavy-tailed metrics
+- Power for heavy-tailed metrics
 
 ### اليوم 2: Precision
 
@@ -4717,12 +4717,12 @@ Online Experiments and A/B Testing
 - Group sequential designs
 - Always-valid tests
 - Interference in marketplaces
-- Switchback designs
+- Cluster and switchback designs
 
 ### اليوم 4: Decide and review
 
 - Testing AI features
-- Many metrics and segments
+- Many segments
 - Writing the recommendation
 - The review board
 
@@ -5050,16 +5050,16 @@ Uncertainty, Interpretability and Model Validation
 ### اليوم 1: Can the probabilities be trusted
 
 - What a validator needs
-- Proper scores and recalibration maps
-- Scorecards when reasons must be given
+- Proper scores and reliability
+- Recalibration
 - Calibration by subgroup
 
-### اليوم 2: Intervals, and how long evidence holds
+### اليوم 2: Intervals with guarantees
 
 - Conformal intervals
 - Prediction sets
 - Coverage by group
-- Decay and retraining cadence
+- Coverage under shift
 
 ### اليوم 3: What drives the predictions
 
@@ -5072,7 +5072,7 @@ Uncertainty, Interpretability and Model Validation
 
 - Subgroup validation
 - Diagnosing degradation
-- The validator's checklist
+- Checklists and model cards
 - The fit-for-use decision
 
 ### اليوم 5: Capstone: an independent validation
@@ -5405,8 +5405,8 @@ Responsible Data Science: Privacy, Fairness and Documentation
 
 ### اليوم 1: Find the personal data
 
-- Finding personal data, including the fund's own formats
-- Release controls: guarantee and cost
+- Personal data in an analysis
+- Classification and permitted use
 - Linkage attacks
 - Measuring disclosure risk
 
@@ -5414,22 +5414,22 @@ Responsible Data Science: Privacy, Fairness and Documentation
 
 - Generalisation and suppression
 - Differential privacy for counts
-- Differencing attacks on minimum-group rules
-- Format-preserving masking and output filters
+- Budgets and composition
+- Synthetic data and leakage
 
 ### اليوم 3: Audit for fairness
 
-- Fairness metrics by group and intersection
+- Disaggregating errors
 - Criteria that conflict
-- Oversight after release: scheduled output reviews and user training
+- Bias across the lifecycle
 - Mitigation and its cost
 
 ### اليوم 4: Document and assess
 
 - Datasheets
-- Intended use and per-group performance
-- Risk scores argued from evidence
-- Evidence behind a fairness claim
+- Model cards
+- Impact assessment
+- Review by someone else
 
 ### اليوم 5: Capstone: the release pack
 
@@ -5654,18 +5654,18 @@ Data Quality, Labelling and Pipelines for Analysis
 - Rater drift and workload
 - Cost and model pre-labels
 
-### اليوم 3: Rules, monitors and contracts
+### اليوم 3: Rules and contracts
 
-- From a profile to owned rules
-- Rules with severity, and a schema at read
-- Profile monitoring for unknown defects
+- Profiling to rules
+- Rules with severity
+- Duplicates and merchant matching
 - A data contract
 
 ### اليوم 4: Pipelines for analysis
 
 - From notebook to pipeline
-- Gates and late sources
-- Lineage and a changed figure
+- Gates in the pipeline
+- Tracing a changed figure
 - Handing over prepared data
 
 ### اليوم 5: Capstone project presentations
@@ -5762,9 +5762,9 @@ Text and Unstructured Data for Data Science
 - Near-duplicates
 - Redacting personal data
 
-### اليوم 2: From word lists to learned classifiers
+### اليوم 2: Labels you can trust
 
-- Counting with word lists
+- Gold sets and agreement
 - Sparse baselines
 - Embeddings as features
 - Comparing classifiers fairly
@@ -5772,7 +5772,7 @@ Text and Unstructured Data for Data Science
 ### اليوم 3: Language models as instruments
 
 - Prompted classification
-- Testing with minimal pairs
+- Ask it twice
 - Dialect gaps
 - Is the model a good annotator
 
@@ -5887,11 +5887,11 @@ Bayesian Modelling and Decisions under Uncertainty
 - Is the code right
 - How much the priors matter
 
-### اليوم 4: Bayesian decisions: expected loss and the value of information
+### اليوم 4: From posterior to decision
 
-- Expected loss and the Bayes action
-- Rankings and the optimiser’s curse
-- The value of information
+- Loss, utility and the decision table
+- Choosing under a budget
+- What more data is worth
 - Reviewing a Bayesian analysis
 
 ### اليوم 5: Capstone project presentations
@@ -5988,28 +5988,28 @@ Evaluating AI Systems: Statistics, Release Criteria and Evaluation Programmes
 - An evaluation is a sample
 - Clustered items
 - Repeated samples
-- Small sets and exact intervals
+- Plan before results
 
 ### اليوم 2: Comparing systems
 
 - Paired designs
 - Many configurations
-- Sizing an evaluation within a budget
+- Sizing an evaluation
+- Spending the budget
+
+### اليوم 3: Small sets and imperfect graders
+
+- Where large-sample intervals fail
+- Exact and Bayesian intervals
+- Graders against people
 - Correcting for grader error
 
-### اليوم 3: Safety, contamination and release criteria
+### اليوم 4: Auditing claims and setting standards
 
-- Safety scoring on a fixed prompt set
 - Contamination and unequal budgets
-- Release criteria
-- Back-testing release criteria
-
-### اليوم 4: Evaluation programmes and the release board
-
-- Inventory and risk tiers
-- Evidence by tier and change classes
-- Scorecards with uncertainty
-- Briefing a release board
+- Auditing a report
+- Slicing by language
+- A reporting standard
 
 ### اليوم 5: Capstone project presentations
 
@@ -6098,17 +6098,17 @@ Advanced Modelling for Structured Data
 
 ### اليوم 1: Pretrained models for tables
 
-- A fair baseline under a stated budget
+- Tuned boosted trees first
 - In-context learning on tables
 - Learning curves decide
 - Reading a leaderboard claim
 
-### اليوم 2: Stronger tabular models, built honestly
+### اليوم 2: Forecasting with pretrained models
 
-- Many categories: target statistics without leakage
-- Constraints that encode what you know
-- The loss decides what is estimated
-- Stacking worth its cost
+- Zero-shot against a benchmark floor
+- Where zero-shot loses
+- Holidays that move
+- Ensembles worth their cost
 
 ### اليوم 3: From forecast to order
 
@@ -6216,14 +6216,14 @@ Data Preparation at Scale: Contracts, Synthetic Data and Privacy
 
 - Preparation breaks where producers disagree
 - One contract, three producers
-- Privacy-preserving linkage across producers
+- Linking patients across producers
 - Versions and breaking changes
 
 ### اليوم 2: Prepare at scale
 
 - Columnar files and lazy execution
-- Partitions, late data and backfills
-- Change data capture at scale
+- Incremental and idempotent loads
+- Tables with history
 - Gates and lineage at scale
 
 ### اليوم 3: Synthesise and attack
@@ -6337,7 +6337,7 @@ Measuring the Impact of Data and AI Programmes
 
 ### اليوم 2: Design before the rollout
 
-- Choosing a design the rollout can run
+- Units, clusters and design effects
 - Stepped-wedge rollouts
 - When use cannot be forced
 - The measurement plan
@@ -6345,7 +6345,7 @@ Measuring the Impact of Data and AI Programmes
 ### اليوم 3: After the rollout
 
 - Selection into adoption
-- Reading a phased rollout for the committee
+- The phased rollout as evidence
 - Who gains and who loses
 - Effects that spill or fade
 
