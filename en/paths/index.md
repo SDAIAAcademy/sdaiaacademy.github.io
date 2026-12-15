@@ -71,7 +71,7 @@ For people who produce evidence, models and methods, from analysis and experimen
 ### Level 200 · Apply
 
 - [DS-201 · Statistical Inference by Simulation](../courses/DS-201.md): Level 200 · Apply, 26 h, Available; Needs: FN-101, FN-103
-- [DS-202 · Data Acquisition, Preparation and Quality](../courses/DS-202.md): Level 200 · Apply, 26 h, Available; Needs: FN-101, FN-104, FN-106
+- [DS-202 · Data Acquisition, Preparation and Quality](../courses/DS-202.md): Level 200 · Apply, 26 h, Available; Needs: FN-101, FN-104, FN-106, DS-201
 - [DS-203 · Exploratory Analysis and Visualisation](../courses/DS-203.md): Level 200 · Apply, 26 h, Available; Needs: FN-101, FN-104, DS-201
 - [AE-201 · Machine Learning Foundations and Model Evaluation](../courses/AE-201.md): Level 200 · Apply, 26 h, Available; Needs: FN-101, FN-103, FN-104, FN-105
 - [DS-205 · Designing and Reading Experiments](../courses/DS-205.md): Level 200 · Apply, 21 h, Available; Needs: DS-201

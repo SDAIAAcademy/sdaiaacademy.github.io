@@ -3766,6 +3766,7 @@ By the end, the participant can:
 
 ## Next courses
 
+- [DS-202 · Data Acquisition, Preparation and Quality](https://sdaiaacademy.github.io/en/courses/DS-202.md)
 - [DS-203 · Exploratory Analysis and Visualisation](https://sdaiaacademy.github.io/en/courses/DS-203.md)
 - [DS-205 · Designing and Reading Experiments](https://sdaiaacademy.github.io/en/courses/DS-205.md)
 - [DS-301 · Regression and Generalised Linear Modelling](https://sdaiaacademy.github.io/en/courses/DS-301.md)
@@ -3891,6 +3892,7 @@ By the end, the participant can:
 - [FN-101 · Python for Data and AI Work](https://sdaiaacademy.github.io/en/courses/FN-101.md)
 - [FN-104 · SQL and Data Wrangling](https://sdaiaacademy.github.io/en/courses/FN-104.md)
 - [FN-106 · Responsible Data and AI Practice in the Kingdom](https://sdaiaacademy.github.io/en/courses/FN-106.md)
+- [DS-201 · Statistical Inference by Simulation](https://sdaiaacademy.github.io/en/courses/DS-201.md)
 - Writes SQL joins and group-by queries without assistance
 
 ## Next courses

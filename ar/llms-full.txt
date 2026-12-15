@@ -3826,6 +3826,7 @@ Statistical Inference by Simulation
 
 ## المقررات التالية
 
+- [DS-202 · جمع البيانات وإعدادها وضمان جودتها](https://sdaiaacademy.github.io/ar/courses/DS-202.md)
 - [DS-203 · التحليل الاستكشافي وتصوير البيانات](https://sdaiaacademy.github.io/ar/courses/DS-203.md)
 - [DS-205 · تصميم التجارب وقراءة نتائجها](https://sdaiaacademy.github.io/ar/courses/DS-205.md)
 - [DS-301 · الانحدار والنماذج الخطية المُعمَّمة](https://sdaiaacademy.github.io/ar/courses/DS-301.md)
@@ -3953,6 +3954,7 @@ Data Acquisition, Preparation and Quality
 - [FN-101 · بايثون لأعمال البيانات والذكاء الاصطناعي](https://sdaiaacademy.github.io/ar/courses/FN-101.md)
 - [FN-104 · لغة SQL ومعالجة البيانات وتجهيزها](https://sdaiaacademy.github.io/ar/courses/FN-104.md)
 - [FN-106 · الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة](https://sdaiaacademy.github.io/ar/courses/FN-106.md)
+- [DS-201 · الاستدلال الإحصائي بالمحاكاة](https://sdaiaacademy.github.io/ar/courses/DS-201.md)
 - يكتب استعلامات ربط وتجميع بلغة SQL دون مساعدة
 
 ## المقررات التالية
