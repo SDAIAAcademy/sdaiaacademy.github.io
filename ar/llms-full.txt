@@ -3983,12 +3983,12 @@ Data Acquisition, Preparation and Quality
 - Provenance and sharing basis
 - Coverage and sampling frames
 
-### اليوم 2: Join and clean
+### اليوم 2: Extract, parse and reconcile
 
-- Encodings and Arabic text
-- Keys and cardinality
+- Paging, retries and complete extracts
+- Parsing traps in forms and CSV files
 - Matching without a clean key
-- Types, units and dates
+- Golden records and survivorship rules
 
 ### اليوم 3: Missing data and measurement
 
@@ -3997,11 +3997,11 @@ Data Acquisition, Preparation and Quality
 - Sensitivity ranges
 - Measurement error and proxies
 
-### اليوم 4: Validate and protect
+### اليوم 4: Validate, load and report
 
 - Quality dimensions as rules
 - Cross-field and cross-source checks
-- Minimise and pseudonymise
+- Incremental loads and change capture
 - A data-quality report
 
 ### اليوم 5: Capstone project presentations

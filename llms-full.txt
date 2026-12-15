@@ -3921,12 +3921,12 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Provenance and sharing basis
 - Coverage and sampling frames
 
-### Day 2: Join and clean
+### Day 2: Extract, parse and reconcile
 
-- Encodings and Arabic text
-- Keys and cardinality
+- Paging, retries and complete extracts
+- Parsing traps in forms and CSV files
 - Matching without a clean key
-- Types, units and dates
+- Golden records and survivorship rules
 
 ### Day 3: Missing data and measurement
 
@@ -3935,11 +3935,11 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Sensitivity ranges
 - Measurement error and proxies
 
-### Day 4: Validate and protect
+### Day 4: Validate, load and report
 
 - Quality dimensions as rules
 - Cross-field and cross-source checks
-- Minimise and pseudonymise
+- Incremental loads and change capture
 - A data-quality report
 
 ### Day 5: Capstone project presentations
