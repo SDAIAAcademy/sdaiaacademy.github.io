@@ -133,6 +133,9 @@
   function pathCodes() {                             /* the entry course and the courses of the learning paths */
     return C.courses.filter(function (c) { return c.m; }).map(function (c) { return c.c; });
   }
+  /* "m" of a course is its path, or its paths separated by a space with the primary path first ("AE DS") */
+  function pathsOf(c) { return c.m ? c.m.split(" ") : []; }
+  function onPath(c, key) { return pathsOf(c).indexOf(key) !== -1; }
   function courseHref(code) { return langRoot() + "courses/" + code + ".html"; }
   function estimatedDays(c) { return c.d || Math.max(1, Math.ceil(c.h / 6)); }
   function lengthText(c) { return c.d ? count("day", c.d) + " · " + count("hour", c.h) : count("hour", c.h); }
@@ -652,13 +655,17 @@
     var outcomes = window.CATALOG_OUTCOMES || {};
 
     /* the candidates: the courses of the learning paths and the entry course (with Foundations), narrowed by
-       the path and by a level band (a stream of the path) */
+       the path and by a level band (a stream of the path). A course the path shares with its primary path
+       counts in the path's own stream of the same level (the page offers no option for its stream there). */
+    function sharedIn(c, track, stream) {
+      return pathsOf(c)[0] !== track && C.courses.some(function (x) { return x.s === stream && pathsOf(x)[0] === track && x.l === c.l; });
+    }
     function candidates() {
       var track = trackSel.value, stream = streamSel.value;
       var codes = C.courses.filter(function (c) {
         if (!c.m) { return false; }
-        if (stream) { return c.s === stream && c.m === track; }
-        return !track || c.m === track || (track === "FN" && c.m === "S");
+        if (stream) { return onPath(c, track) && (c.s === stream || sharedIn(c, track, stream)); }
+        return !track || onPath(c, track) || (track === "FN" && c.m === "S");
       }).map(function (c) { return c.c; });
       return pathOrder(codes);
     }
@@ -904,12 +911,23 @@
   function initFlow() {
     var flow = document.getElementById("lp-flow");
     if (!flow) { return; }
-    var cards = {}, needs = {}, unlocks = {};
+    /* A course on two paths has a card in each section, so a card is known by its section and its code
+       ("data-science AE-201"), and a prerequisite is the card of that course in the same section, else its card
+       in its primary path (id c-CODE). */
+    var cards = {}, needs = {}, unlocks = {}, byId = {};
+    function keyOf(card) {
+      var section = card.closest ? card.closest("section") : null;
+      return (section ? section.id : "") + " " + card.getAttribute("data-code");
+    }
     Array.prototype.forEach.call(flow.querySelectorAll(".lp-card[data-code]"), function (card) {
-      cards[card.getAttribute("data-code")] = card;
+      cards[keyOf(card)] = card;
+      if (card.id) { byId[card.id] = keyOf(card); }
     });
     Object.keys(cards).forEach(function (code) {
-      needs[code] = (cards[code].getAttribute("data-pre") || "").split(" ").filter(function (p) { return cards[p]; });
+      var section = code.split(" ")[0];
+      needs[code] = (cards[code].getAttribute("data-pre") || "").split(" ").map(function (p) {
+        return p && cards[section + " " + p] ? section + " " + p : byId["c-" + p];
+      }).filter(Boolean);
       needs[code].forEach(function (p) { (unlocks[p] = unlocks[p] || []).push(code); });
     });
     function closure(code, map, out) {
@@ -995,7 +1013,7 @@
     }
     function cardOf(node) {
       var card = node && node.closest ? node.closest(".lp-card[data-code]") : null;
-      return card ? card.getAttribute("data-code") : null;
+      return card ? keyOf(card) : null;
     }
     flow.addEventListener("mouseover", function (event) { setActive(cardOf(event.target)); });
     flow.addEventListener("mouseleave", function () { setActive(null); });

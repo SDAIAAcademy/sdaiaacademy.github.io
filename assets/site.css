@@ -444,6 +444,8 @@ html[lang="ar"] .chip { line-height: 1.75; }
 .lp-title { font-weight: 600; line-height: 1.4; }
 .lp-name:hover .lp-title { text-decoration: underline; text-decoration-thickness: .08em; text-underline-offset: .2em; }
 .lp-meta { display: flex; flex-wrap: wrap; gap: .35rem; margin: 0; }
+.lp-also { margin: 0; font-size: .8125rem; color: var(--muted); }      /* a course shared by two paths, on its card in the other one */
+.lp-also a { color: inherit; text-underline-offset: .2em; }
 .lp-needs { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .4rem; font-size: .8125rem; color: var(--muted); }
 .lp-needs ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
 .lp-pre { display: inline-block; padding: 0 .5rem; border: 1px solid var(--line-strong); border-radius: 999px; text-decoration: none; line-height: 1.6; }
