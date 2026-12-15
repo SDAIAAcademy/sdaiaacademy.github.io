@@ -1063,7 +1063,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Tokens, context and cost
 - Three API shapes, one interface
 - Prompts as versioned code
-- Streaming, timeouts and retries
+- Timeouts, retries and a fallback on one call
 
 ### Day 2: Structured data and tools
 
@@ -1072,18 +1072,18 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Tool calling
 - Workflow or agent
 
-### Day 3: Grounded answers
+### Day 3: Conversations and grounded answers
 
-- Chunking and indexing a policy corpus
-- Lexical, dense and hybrid search
+- Conversations the model does not remember
+- A provided retriever, measured before use
 - Answers with citations
 - Saying the answer is not there
 
-### Day 4: Evaluate, protect and ship
+### Day 4: Evaluate, choose and ship
 
 - A small evaluation set
 - One model grader, checked against labels
-- Input and output checks
+- Examples in the prompt, chosen with the evaluation set
 - Packaging the assistant as a service
 
 ### Day 5: Capstone project presentations
