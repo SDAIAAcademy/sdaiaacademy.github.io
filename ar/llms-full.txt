@@ -3869,12 +3869,12 @@ Statistical Inference by Simulation
 - Effect size and practical significance
 - Thirty districts, many false alarms
 
-### اليوم 4: Regression and reporting
+### اليوم 4: Fair comparisons
 
-- Least squares as a summary
-- Slopes with intervals
+- Paired designs and the paired t-test
+- Relative change and small groups
 - Residuals and confounding
-- Writing an inference brief
+- Non-response and self-selection
 
 ### اليوم 5: Capstone: the inference brief and its defence
 
