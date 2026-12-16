@@ -1212,33 +1212,33 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Format and days
 
-### Day 1: Read, specify, plan
+### Day 1: Read, test, review and secure
 
-- How a coding agent works
 - Reading code by hand (assessed AI-off checkpoint)
-- From request to specification
-- Plans an agent can follow
-
-### Day 2: Make the repository agent-ready
-
-- Context files that stay short
-- Skills and hooks
-- Permissions, sandboxes and secrets
-- Executing in small steps
-
-### Day 3: Verify and review
-
 - Tests as the contract
-- Property-based and mutation testing
-- Reviewing by risk
-- Security of generated code
+- Reviewing generated code by risk
+- Securing generated code
 
-### Day 4: Integrate and deliver
+### Day 2: Contracts, deadlines and retries
 
+- HTTP contracts and status semantics
+- Validating model output before it is written
+- Deadlines, timeouts and cancellation
+- Retries, backoff and retry budgets
+
+### Day 3: Outages, load and configuration
+
+- Queues and asynchronous jobs
+- Batch endpoints, rate limits and connection pools
+- Caching by input, and streaming through a gateway
+- Configuration and secrets at run time
+
+### Day 4: Change a live service safely
+
+- Stubs and contract checks against the hosted model
 - Continuous integration as the gate
-- Debugging a regression
-- Explaining a change
-- Team rules for agent use
+- Migrating behind a facade
+- A regression in production: roll back, then debug
 
 ### Day 5: Capstone project presentations
 
@@ -1676,24 +1676,24 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Format and days
 
-### Day 1: Data duties in a build
+### Day 1: Data duties in code
 
-- From law to engineering requirements
-- Classify before you build
+- Duties as tests, and when to re-approve
+- Exits: hosting, transfer and logs
 - Minimise, mask and pseudonymise
-- Records, retention and deletion
+- Rights requests, retention and deletion
 
 ### Day 2: Risks of language model applications
 
 - A risk list for language model applications
 - Prompt injection and data leakage
 - Basic controls
-- Risk assessment with the national framework
+- Scoring the assistant's risks from test evidence
 
 ### Day 3: Fairness, documentation and stakeholders
 
-- Fairness checks on the screening model
-- Third-party models and licences
+- Fairness criteria, missing labels, oversight
+- Model licences and provider terms
 - System cards
 - Communicating limits to stakeholders
 
@@ -1815,18 +1815,18 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Format and days
 
-### Day 1: From Model to Agent
+### Day 1: Tools and the Agent Loop
 
-- Three API shapes
-- Structured outputs
-- Tools
+- Designing a tool set
+- Tool errors and recovery
+- Steps compound: success and cost of a run
 - The agent loop from scratch
 
 ### Day 2: Context Engineering
 
 - Context as a budget
-- Retrieval for agents
-- Memory, skills and context files
+- Memory across sessions
+- Skills and context files
 - Model Context Protocol
 
 ### Day 3: Harness and Loop
@@ -1834,7 +1834,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Anatomy of a harness
 - Agent SDKs and hosted agents
 - Loop engineering
-- Evaluating agents
+- Planning and re-planning
 
 ### Day 4: Graph and Production
 
@@ -1956,21 +1956,21 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Checks you can write in code
 - Grounding and citation checks
 - Model graders with binary criteria
-- Calibrating a grader against people
+- Is the grader valid in every category?
 
 ### Day 3: Agents and comparisons
 
 - Grading a transcript and an outcome
 - Consistency over repeated trials
 - Is B better than A
-- Cost and latency belong in the decision
+- Slices and the production mix
 
 ### Day 4: Gate the release
 
 - Golden sets, versions and leakage
 - A regression gate in continuous integration
 - From offline suites to online monitoring
-- Reporting results people can act on
+- A/B tests when offline gains do not transfer
 
 ### Day 5: Capstone: an evaluation suite and its release gate
 
@@ -2088,7 +2088,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Search as tools for an agent
 - Multi-step questions
-- Paging and offloading
+- Assembling the context
 - Knowledge graphs for linked facts
 
 ### Day 4: Structured data and diagnosis
@@ -2208,14 +2208,14 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Continuous delivery for models
 - Language model releases
-- Shadow and canary on evidence
-- Cost and capacity signals
+- The statistics of a canary decision
+- Mix shift or model change
 
 ### Day 3: Observe
 
-- Tracing requests end to end
+- Traces that name the release
 - Drift, skew and delayed labels
-- Online evaluation and review queues
+- Alerts worth waking for
 - Retraining and refresh policies
 
 ### Day 4: Operate agents
@@ -2563,8 +2563,8 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - A fooled model must break nothing important
 - Data flows and trust boundaries
-- Risk lists and technique catalogues
-- Scoring and choosing what to test
+- Risk lists, techniques and a test budget
+- Threats to the model and its training data
 
 ### Day 2: Attack
 
@@ -2695,7 +2695,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Prompt, retrieve, tune or distil
 - The baseline tuning must beat
-- Licences and terms of open-weight models
+- Fine-tuning an encoder for classification
 - Cost and placement of the options
 
 ### Day 2: Data for tuning
@@ -2948,12 +2948,12 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Prompt layout for prefix caching
 - Semantic caches and their risks
 
-### Day 3: Host or buy, and report
+### Day 3: Host, place and buy
 
 - Self-hosting economics
 - Batch versus interactive
 - Cost per successful outcome
-- The cost review
+- Many small models: placement and pools
 
 ### Day 4: Capstone: the cost review, defended
 
@@ -3056,26 +3056,26 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Goodput against an objective
 - Curves, not single numbers
 
-### Day 2: Scheduling and caching in the engine
+### Day 2: Scheduling, adapters and constrained decoding in the engine
 
 - Continuous batching and admission
 - Long prompts slow short ones
-- Prefix caching starts with prompt layout
-- Semantic caching and wrong answers
+- Many adapters on one base model
+- Structured output in the decoder
 
 ### Day 3: Cheaper tokens, same quality
 
-- Quantising weights
+- Quantised weights in the engine
 - Cache precision buys concurrency
 - Speculative decoding
-- Distilled models and routing to them
+- Choosing the accelerator for the workload
 
-### Day 4: Across replicas and over the day
+### Day 4: Across replicas and cards
 
 - Disaggregated prefill and decode
 - Routing across replicas
-- Autoscaling and cold starts
-- Cost per successful request
+- Queueing, answer length and the tail
+- One model on two cards
 
 ### Day 5: Capstone project presentations
 
@@ -3181,16 +3181,16 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ### Day 2: Capacity and failure
 
-- Capacity with headroom
+- Headroom and failure domains
 - Admission control and shedding
 - Degraded modes
 - Chaos experiments
 
-### Day 3: Incidents and safe releases
+### Day 3: Incidents and release policy
 
 - Finding silent regressions
 - Running an incident
-- Canary and rollback
+- Error-budget policy for releases
 - Learning from incidents
 
 ### Day 4: Integrity and readiness
@@ -3417,14 +3417,14 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - When post-training beats prompting and retrieval
 - Data mixtures against forgetting
-- Synthetic data and its validation
+- Synthetic data: correctness and coverage
 - Memory and compute accounting
 
-### Day 2: Supervised tuning
+### Day 2: Supervised tuning at scale
 
-- Full tuning against adapters
-- Hyperparameters that matter
-- Forgetting and regressions
+- Continued pre-training on domain text
+- How much data: learning curves for tuning
+- Safety after tuning: refusals against over-refusals
 - Scaling out
 
 ### Day 3: Preferences and rewards
@@ -3436,10 +3436,10 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ### Day 4: Distillation, traces and the decision
 
-- Distilling a teacher
+- Distilling probabilities: token-level and on-policy distillation
 - Training on agent traces
 - Merging task adapters
-- Evaluating the adapted model
+- The release decision for a post-trained model
 
 ### Day 5: Capstone project presentations
 
@@ -3543,26 +3543,26 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Assurance is an argument with evidence
 - Scoping from the threat model
 - Objectives, scope and rules of engagement
-- Choosing techniques from catalogues
+- Plan coverage, both ways
 
 ### Day 2: Run the red team
 
 - Manual probing in two languages
-- Indirect injection and goal hijack
-- Automated campaigns over repeated trials
-- Findings people can act on
+- Adaptive attacks against a known defence
+- Spending calls and comparing techniques
+- Findings and the evidence to close them
 
 ### Day 3: Assess the risk
 
-- The national framework as method
-- Scoring and calibration
+- Context and scope for an agent assessment
+- Calibrating risk scores across assessors
 - Treatment and residual risk
-- Supplier and model-change risk
+- Supplier changes and retirement notices
 
 ### Day 4: Review and assemble the evidence
 
 - Security architecture review
-- Identity and delegated authority
+- Reviewing agent identities and entitlements
 - Assurance evidence packs
 - Briefing the accountable executive
 
@@ -4629,7 +4629,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Assignment, exposure and triggering
 - Sample ratio mismatch and A/A tests
 - Metrics for AI features
-- Power for heavy-tailed metrics
+- Sizing tests on heavy-tailed metrics
 
 ### Day 2: Precision
 
@@ -4643,12 +4643,12 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Group sequential designs
 - Always-valid tests
 - Interference in marketplaces
-- Cluster and switchback designs
+- Switchback designs
 
 ### Day 4: Decide and review
 
 - Testing AI features
-- Many segments
+- Many metrics and segments
 - Writing the recommendation
 - The review board
 
@@ -4970,16 +4970,16 @@ The share of this course's hours spent on each of the seven Data Science domains
 ### Day 1: Can the probabilities be trusted
 
 - What a validator needs
-- Proper scores and reliability
-- Recalibration
+- Proper scores and recalibration maps
+- Scorecards when reasons must be given
 - Calibration by subgroup
 
-### Day 2: Intervals with guarantees
+### Day 2: Intervals, and how long evidence holds
 
 - Conformal intervals
 - Prediction sets
 - Coverage by group
-- Coverage under shift
+- Decay and retraining cadence
 
 ### Day 3: What drives the predictions
 
@@ -4992,7 +4992,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 - Subgroup validation
 - Diagnosing degradation
-- Checklists and model cards
+- The validator's checklist
 - The fit-for-use decision
 
 ### Day 5: Capstone: an independent validation
@@ -5319,8 +5319,8 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 ### Day 1: Find the personal data
 
-- Personal data in an analysis
-- Classification and permitted use
+- Finding personal data, including the fund's own formats
+- Release controls: guarantee and cost
 - Linkage attacks
 - Measuring disclosure risk
 
@@ -5328,22 +5328,22 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 - Generalisation and suppression
 - Differential privacy for counts
-- Budgets and composition
-- Synthetic data and leakage
+- Differencing attacks on minimum-group rules
+- Format-preserving masking and output filters
 
 ### Day 3: Audit for fairness
 
-- Disaggregating errors
+- Fairness metrics by group and intersection
 - Criteria that conflict
-- Bias across the lifecycle
+- Oversight after release: scheduled output reviews and user training
 - Mitigation and its cost
 
 ### Day 4: Document and assess
 
 - Datasheets
-- Model cards
-- Impact assessment
-- Review by someone else
+- Intended use and per-group performance
+- Risk scores argued from evidence
+- Evidence behind a fairness claim
 
 ### Day 5: Capstone: the release pack
 
@@ -5564,18 +5564,18 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Rater drift and workload
 - Cost and model pre-labels
 
-### Day 3: Rules and contracts
+### Day 3: Rules, monitors and contracts
 
-- Profiling to rules
-- Rules with severity
-- Duplicates and merchant matching
+- From a profile to owned rules
+- Rules with severity, and a schema at read
+- Profile monitoring for unknown defects
 - A data contract
 
 ### Day 4: Pipelines for analysis
 
 - From notebook to pipeline
-- Gates in the pipeline
-- Tracing a changed figure
+- Gates and late sources
+- Lineage and a changed figure
 - Handing over prepared data
 
 ### Day 5: Capstone project presentations
@@ -5670,9 +5670,9 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Near-duplicates
 - Redacting personal data
 
-### Day 2: Labels you can trust
+### Day 2: From word lists to learned classifiers
 
-- Gold sets and agreement
+- Counting with word lists
 - Sparse baselines
 - Embeddings as features
 - Comparing classifiers fairly
@@ -5680,7 +5680,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 ### Day 3: Language models as instruments
 
 - Prompted classification
-- Ask it twice
+- Testing with minimal pairs
 - Dialect gaps
 - Is the model a good annotator
 
@@ -5793,11 +5793,11 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Is the code right
 - How much the priors matter
 
-### Day 4: From posterior to decision
+### Day 4: Bayesian decisions: expected loss and the value of information
 
-- Loss, utility and the decision table
-- Choosing under a budget
-- What more data is worth
+- Expected loss and the Bayes action
+- Rankings and the optimiser’s curse
+- The value of information
 - Reviewing a Bayesian analysis
 
 ### Day 5: Capstone project presentations
@@ -5892,28 +5892,28 @@ The share of this course's hours spent on each of the seven Data Science domains
 - An evaluation is a sample
 - Clustered items
 - Repeated samples
-- Plan before results
+- Small sets and exact intervals
 
 ### Day 2: Comparing systems
 
 - Paired designs
 - Many configurations
-- Sizing an evaluation
-- Spending the budget
-
-### Day 3: Small sets and imperfect graders
-
-- Where large-sample intervals fail
-- Exact and Bayesian intervals
-- Graders against people
+- Sizing an evaluation within a budget
 - Correcting for grader error
 
-### Day 4: Auditing claims and setting standards
+### Day 3: Safety, contamination and release criteria
 
+- Safety scoring on a fixed prompt set
 - Contamination and unequal budgets
-- Auditing a report
-- Slicing by language
-- A reporting standard
+- Release criteria
+- Back-testing release criteria
+
+### Day 4: Evaluation programmes and the release board
+
+- Inventory and risk tiers
+- Evidence by tier and change classes
+- Scorecards with uncertainty
+- Briefing a release board
 
 ### Day 5: Capstone project presentations
 
@@ -6000,17 +6000,17 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 ### Day 1: Pretrained models for tables
 
-- Tuned boosted trees first
+- A fair baseline under a stated budget
 - In-context learning on tables
 - Learning curves decide
 - Reading a leaderboard claim
 
-### Day 2: Forecasting with pretrained models
+### Day 2: Stronger tabular models, built honestly
 
-- Zero-shot against a benchmark floor
-- Where zero-shot loses
-- Holidays that move
-- Ensembles worth their cost
+- Many categories: target statistics without leakage
+- Constraints that encode what you know
+- The loss decides what is estimated
+- Stacking worth its cost
 
 ### Day 3: From forecast to order
 
@@ -6116,14 +6116,14 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 - Preparation breaks where producers disagree
 - One contract, three producers
-- Linking patients across producers
+- Privacy-preserving linkage across producers
 - Versions and breaking changes
 
 ### Day 2: Prepare at scale
 
 - Columnar files and lazy execution
-- Incremental and idempotent loads
-- Tables with history
+- Partitions, late data and backfills
+- Change data capture at scale
 - Gates and lineage at scale
 
 ### Day 3: Synthesise and attack
@@ -6235,7 +6235,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 
 ### Day 2: Design before the rollout
 
-- Units, clusters and design effects
+- Choosing a design the rollout can run
 - Stepped-wedge rollouts
 - When use cannot be forced
 - The measurement plan
@@ -6243,7 +6243,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 ### Day 3: After the rollout
 
 - Selection into adoption
-- The phased rollout as evidence
+- Reading a phased rollout for the committee
 - Who gains and who loses
 - Effects that spill or fade
 
