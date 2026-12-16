@@ -1368,15 +1368,15 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ### Day 2: Containers and a cluster
 
-- Images that are small and reproducible
-- Scanning and configuration
-- Running on a local cluster
-- Serving the embedding model
+- Small, reproducible, pinned images
+- Scanning and environment configuration
+- A local cluster from manifests as code
+- A second model with its own image
 
 ### Day 3: Observe and size
 
-- Metrics that matter
-- Logs and traces
+- Metrics, SLIs and saturation
+- Logs, capture and traces
 - Load testing
 - Sizing and cost
 
@@ -1384,7 +1384,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Rolling, canary and shadow releases
 - Rollback on evidence
-- Drift in replayed traffic
+- Data drift and concept drift
 - Alerts and a runbook
 
 ### Day 5: Capstone: a monitored service and its defence
