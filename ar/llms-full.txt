@@ -4239,16 +4239,16 @@ Designing and Reading Experiments
 
 ### اليوم 2: Size and run
 
-- Power and the minimum effect
+- Power and a not-worse margin
 - Power by simulation
 - Cluster randomisation
 - Run time and seasonality
 
 ### اليوم 3: Read the result
 
-- Did randomisation work
+- Missing units and analysis as assigned
 - Estimate, interval and effect
-- False wins by simulation
+- False wins and regression to the mean
 - Reviewing a reported result
 
 ### اليوم 4: Capstone: the design and analysis pack and its defence
