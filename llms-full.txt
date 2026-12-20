@@ -1000,7 +1000,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -1306,7 +1306,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 200 · Apply
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -1765,7 +1765,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -2025,7 +2025,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -2268,7 +2268,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -2639,7 +2639,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -3003,7 +3003,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -3369,7 +3369,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -4576,7 +4576,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -4805,7 +4805,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -4919,7 +4919,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -5269,7 +5269,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -5392,7 +5392,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 3 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 21 h
 - Audience: practitioner
 - Status: Available
@@ -5839,7 +5839,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning paths: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md), [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -5871,7 +5871,7 @@ By the end, the participant can:
 - [DS-305 · Uncertainty, Interpretability and Model Validation](https://sdaiaacademy.github.io/en/courses/DS-305.md)
 - Either AE-303 (AI Engineering path) or DS-302 and DS-305 (Data Science path)
 - Computes bootstrap intervals and paired tests in code
-- Has logged a language model's outputs through an API
+- Reads item-level logs of a language model's answers: question, sample and grader verdict
 
 ## Course hours by domain
 
@@ -6069,7 +6069,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
@@ -6182,7 +6182,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Track: Data Science
 - On the learning path: [Data Science](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 400 · Evaluate
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: specialist
 - Status: Available
