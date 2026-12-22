@@ -1635,7 +1635,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Description
 
-Participants turn data protection, security and responsible-AI duties into engineering work on one application. For a fictional housing support fund that uses a language model to summarise applicant documents and a model to screen eligibility, they turn an approved impact assessment into tests and a re-approval gate, pin personal data exits in the Kingdom, mask identifiers before a hosted model, answer rights requests and prove deletions in every store, test the assistant against injection and leakage attacks, add basic controls, score risks with the national framework, choose a fairness criterion, correct for labels seen only for approved cases, read licences and provider terms, and write a system card and a plain statement of limits. Attack depth is left to AE-308.
+Participants turn data protection, security and responsible-AI duties into engineering work on one application. For a fictional housing support fund that uses a language model to summarise applicant documents and a model to screen eligibility, they turn an approved impact assessment into tests and a re-approval gate, pin personal data exits in the Kingdom, mask identifiers before a hosted model, answer rights requests and prove deletions in every store, test the assistant against injection and leakage attacks, add basic controls, score risks with the national framework, choose a fairness criterion, correct for labels seen only for assessed cases, read licences and provider terms, and write a system card and a plain statement of limits. Attack depth is left to AE-308.
 
 ## Learning outcomes
 
@@ -1645,7 +1645,7 @@ By the end, the participant can:
 - Implement and test the personal data controls of an AI application: masking before a hosted model, endpoints pinned in the Kingdom, logs without personal data, access and correction requests, and retention and deletion that reach every store.
 - Test a language model application against prepared injection and data-leakage cases mapped to a standard risk list, and record which succeed.
 - Implement basic controls: separation of untrusted content, output validation, least-privilege tool access and a human approval step for decisions about people.
-- Analyse the risks of an AI application, including a fairness criterion for the screening model, selection bias from labels that exist only for approved cases, and model licences and provider terms, and record each in a risk register.
+- Analyse the risks of an AI application, including a fairness criterion for the screening model, selection bias from labels that exist only for assessed cases, and model licences and provider terms, and record each in a risk register.
 - Defend the release conditions of an AI application to non-technical stakeholders using a system card, the risk register and a plain-language statement of limits.
 
 ## Prerequisites
@@ -1737,7 +1737,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 ### Fairness and risk management
 
 - Four fairness criteria, starting from subgroup errors
-- Selection bias from labels that exist only for approved cases, and a random review
+- Selection bias from labels that exist only for assessed cases, and a random review
 - Oversight tiers by impact and reversibility
 - Risk tiers in the AI Ethics Principles
 - Scoring risks from test evidence with the national framework
@@ -1775,7 +1775,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Description
 
-Participants build an agent as a model in a loop calling typed tools inside a sandbox, with most of the engineering in the harness. For a fictional port authority they design a tool set and its error handling, measure how steps compound, write the loop from scratch, budget the context, add a memory across sessions, a context file, a skill and a Model Context Protocol (MCP) server, compare an agent SDK with their own harness, plan and re-plan, gate bookings in a checkpointed state graph, and ship a traced and contained agent behind an API.
+Participants build an agent as a model in a loop calling typed tools, with most of the engineering in the harness. For a fictional port authority they design a tool set and its error handling, measure how steps compound, write the loop from scratch, budget the context, add a memory across sessions, a context file, a skill and a Model Context Protocol (MCP) server, compare an agent SDK with their own harness, plan and re-plan, gate bookings in a checkpointed state graph, and ship a traced and contained agent behind an API.
 
 ## Learning outcomes
 
@@ -1882,7 +1882,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - The agentic risk list of the Open Worldwide Application Security Project (OWASP)
 - Private data, untrusted content, exit path: remove one leg
-- Sandboxes and egress allowlists
+- Egress allowlists and data minimisation
 
 ---
 
@@ -2025,7 +2025,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Track: AI Engineering
 - On the learning path: [AI Engineering](https://sdaiaacademy.github.io/en/paths/index.md)
 - Level: Level 300 · Develop
-- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1
+- Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
 - Audience: practitioner
 - Status: Available
@@ -3624,7 +3624,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 ## Description
 
-Participants build and evaluate applications that see, listen and speak, with Arabic as the main case. For a fictional authority that runs heritage sites and trails (the case organisation) they extract grounded fields from visitor and ranger photos with vision-language models, benchmark open-weight speech recognisers on dialects and code-switched speech, test synthesised read-back, and assemble a bilingual voice booking line with turn-taking, interruption and tool calls within a latency budget. They test it with simulated callers and choose between open-weight and hosted, cascaded and speech-to-speech designs on measured quality, latency and cost. Photos are public-domain or synthetic; calls use synthetic voices and public speech corpora.
+Participants build and evaluate applications that see, listen and speak, with Arabic as the main case. For a fictional authority that runs heritage sites and trails (the case organisation) they extract grounded fields from visitor and ranger photos with vision-language models, benchmark open-weight speech recognisers on dialects and code-switched speech, test synthesised read-back, and assemble a bilingual voice booking line with turn-taking, interruption and tool calls within a latency budget. They test it with simulated callers and choose between open-weight and hosted, cascaded and speech-to-speech designs on measured quality, latency and cost. All data is synthetic: drawn photos, written transcripts and scripted calls, with no real voice or photo.
 
 ## Learning outcomes
 
