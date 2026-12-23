@@ -39,7 +39,7 @@ By the end, the participant can:
 ## Prerequisites
 
 - [Productivity](https://sdaiaacademy.github.io/productivity/)
-- Has written and run a short program in any language, or completed the guided pre-work on values, conditions and loops
+- Has written and run a short program in any language, or completed the guided pre-work on values, conditions, loops, dictionaries, functions and method calls
 
 ## Next courses
 
@@ -1794,7 +1794,6 @@ By the end, the participant can:
 
 - [AE-203 · Building Applications on Language Models](https://sdaiaacademy.github.io/en/courses/AE-203.md)
 - Writes typed Python and calls a web API that returns JSON
-- Runs a container and reads its logs
 
 ## Next courses
 
@@ -1868,6 +1867,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 ### Harness and loop
 
 - Tools, context, state and feedback as the harness
+- A write gate: each confirmation runs one exact call, once
 - Agent SDKs against an own loop
 - Verification inside the loop
 - Plan-and-execute against the reactive loop, and re-planning
