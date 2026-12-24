@@ -15,7 +15,7 @@
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-101/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-101/llms-full.txt
@@ -135,7 +135,7 @@ By the end, the participant can:
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-102/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-102/llms-full.txt
@@ -240,7 +240,7 @@ By the end, the participant can:
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-103/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-103/llms-full.txt
@@ -353,7 +353,7 @@ By the end, the participant can:
 - Level: Level 100 · Explain
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-104/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-104/llms-full.txt
@@ -468,7 +468,7 @@ By the end, the participant can:
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-105/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-105/llms-full.txt
@@ -572,7 +572,7 @@ By the end, the participant can:
 - Level: Level 100 · Explain
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: beginner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/fn-106/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-106/llms-full.txt
@@ -671,7 +671,7 @@ By the end, the participant can:
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-201/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-201/llms-full.txt
@@ -846,7 +846,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-202/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-202/llms-full.txt
@@ -1002,7 +1002,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-203/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-203/llms-full.txt
@@ -1163,7 +1163,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-204/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-204/llms-full.txt
@@ -1308,7 +1308,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-205/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-205/llms-full.txt
@@ -1475,7 +1475,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-206/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-206/llms-full.txt
@@ -1627,7 +1627,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-207/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-207/llms-full.txt
@@ -1767,7 +1767,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-302/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-302/llms-full.txt
@@ -1893,7 +1893,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-303/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-303/llms-full.txt
@@ -2027,7 +2027,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-304/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-304/llms-full.txt
@@ -2148,7 +2148,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-305/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-305/llms-full.txt
@@ -2270,7 +2270,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-306/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-306/llms-full.txt
@@ -2391,7 +2391,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-307/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-307/llms-full.txt
@@ -2512,7 +2512,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-308/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-308/llms-full.txt
@@ -2641,7 +2641,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-310/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-310/llms-full.txt
@@ -2773,7 +2773,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-311/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-311/llms-full.txt
@@ -2887,7 +2887,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-312/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-312/llms-full.txt
@@ -3005,7 +3005,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-401/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-401/llms-full.txt
@@ -3124,7 +3124,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-403/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-403/llms-full.txt
@@ -3248,7 +3248,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-402/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-402/llms-full.txt
@@ -3371,7 +3371,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-406/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-406/llms-full.txt
@@ -3496,7 +3496,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-407/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-407/llms-full.txt
@@ -3616,7 +3616,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ae-408/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-408/llms-full.txt
@@ -3736,7 +3736,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-201/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-201/llms-full.txt
@@ -3866,7 +3866,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-202/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-202/llms-full.txt
@@ -3987,7 +3987,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 200 · Apply
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-203/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-203/llms-full.txt
@@ -4117,7 +4117,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-205/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-205/llms-full.txt
@@ -4231,7 +4231,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-206/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-206/llms-full.txt
@@ -4347,7 +4347,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 200 · Apply
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-207/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-207/llms-full.txt
@@ -4457,7 +4457,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-301/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-301/llms-full.txt
@@ -4578,7 +4578,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-302/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-302/llms-full.txt
@@ -4693,7 +4693,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-303/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-303/llms-full.txt
@@ -4807,7 +4807,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-304/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-304/llms-full.txt
@@ -4921,7 +4921,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-305/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-305/llms-full.txt
@@ -5045,7 +5045,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-307/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-307/llms-full.txt
@@ -5167,7 +5167,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-308/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-308/llms-full.txt
@@ -5271,7 +5271,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-309/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-309/llms-full.txt
@@ -5394,7 +5394,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 21 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-310/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-310/llms-full.txt
@@ -5500,7 +5500,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: practitioner
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-311/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-311/llms-full.txt
@@ -5619,7 +5619,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 300 · Develop
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-306/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-306/llms-full.txt
@@ -5731,7 +5731,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-401/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-401/llms-full.txt
@@ -5841,7 +5841,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-403/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-403/llms-full.txt
@@ -5955,7 +5955,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-404/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-404/llms-full.txt
@@ -6071,7 +6071,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-405/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-405/llms-full.txt
@@ -6184,7 +6184,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 4 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 - Total hours: 26 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-406/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-406/llms-full.txt
@@ -6294,7 +6294,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Level: Level 400 · Evaluate
 - Format: Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
 - Total hours: 21 h
-- Audience: specialist
+- Audience: Practitioners
 - Status: Available
 - Open the course: https://sdaiaacademy.github.io/ds-407/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-407/llms-full.txt
