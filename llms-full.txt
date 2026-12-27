@@ -720,13 +720,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 77%
-- Core AI, Deep Learning & Generative AI: 23%
+- Data, ML Foundations & Model Evaluation: 86%
+- Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 0%
+- MLOps, LLMOps, Deployment & Reliability: 2%
 - Architecture, Infrastructure, Performance & Scalability: 0%
 - Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- Business, Professional Practice & Collaboration: 12%
 
 ## Format and days
 
@@ -887,13 +887,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 15%
-- Core AI, Deep Learning & Generative AI: 77%
+- Data, ML Foundations & Model Evaluation: 11%
+- Core AI, Deep Learning & Generative AI: 75%
 - AI Software Engineering & Integration: 0%
 - MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 8%
-- Business, Professional Practice & Collaboration: 0%
+- Architecture, Infrastructure, Performance & Scalability: 6%
+- Responsible AI, Security & Governance: 4%
+- Business, Professional Practice & Collaboration: 4%
 
 ## Format and days
 
@@ -1048,13 +1048,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 12%
-- Core AI, Deep Learning & Generative AI: 15%
-- AI Software Engineering & Integration: 54%
-- MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 19%
-- Business, Professional Practice & Collaboration: 0%
+- Data, ML Foundations & Model Evaluation: 19%
+- Core AI, Deep Learning & Generative AI: 10%
+- AI Software Engineering & Integration: 50%
+- MLOps, LLMOps, Deployment & Reliability: 9%
+- Architecture, Infrastructure, Performance & Scalability: 2%
+- Responsible AI, Security & Governance: 8%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -1204,11 +1204,11 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Data, ML Foundations & Model Evaluation: 0%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 69%
-- MLOps, LLMOps, Deployment & Reliability: 8%
-- Architecture, Infrastructure, Performance & Scalability: 12%
-- Responsible AI, Security & Governance: 11%
-- Business, Professional Practice & Collaboration: 0%
+- AI Software Engineering & Integration: 52%
+- MLOps, LLMOps, Deployment & Reliability: 27%
+- Architecture, Infrastructure, Performance & Scalability: 6%
+- Responsible AI, Security & Governance: 9%
+- Business, Professional Practice & Collaboration: 6%
 
 ## Format and days
 
@@ -1349,12 +1349,12 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 0%
+- Data, ML Foundations & Model Evaluation: 2%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 77%
-- Architecture, Infrastructure, Performance & Scalability: 23%
-- Responsible AI, Security & Governance: 0%
+- AI Software Engineering & Integration: 6%
+- MLOps, LLMOps, Deployment & Reliability: 75%
+- Architecture, Infrastructure, Performance & Scalability: 15%
+- Responsible AI, Security & Governance: 2%
 - Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
@@ -1511,13 +1511,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 15%
-- Core AI, Deep Learning & Generative AI: 0%
+- Data, ML Foundations & Model Evaluation: 9%
+- Core AI, Deep Learning & Generative AI: 2%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 23%
-- Architecture, Infrastructure, Performance & Scalability: 62%
+- MLOps, LLMOps, Deployment & Reliability: 2%
+- Architecture, Infrastructure, Performance & Scalability: 83%
 - Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- Business, Professional Practice & Collaboration: 4%
 
 ## Format and days
 
@@ -1671,8 +1671,8 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - AI Software Engineering & Integration: 0%
 - MLOps, LLMOps, Deployment & Reliability: 0%
 - Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 71%
-- Business, Professional Practice & Collaboration: 29%
+- Responsible AI, Security & Governance: 86%
+- Business, Professional Practice & Collaboration: 14%
 
 ## Format and days
 
@@ -1804,13 +1804,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 8%
+- Data, ML Foundations & Model Evaluation: 4%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 62%
-- MLOps, LLMOps, Deployment & Reliability: 15%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 15%
-- Business, Professional Practice & Collaboration: 0%
+- AI Software Engineering & Integration: 79%
+- MLOps, LLMOps, Deployment & Reliability: 2%
+- Architecture, Infrastructure, Performance & Scalability: 2%
+- Responsible AI, Security & Governance: 9%
+- Business, Professional Practice & Collaboration: 4%
 
 ## Format and days
 
@@ -1934,13 +1934,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 54%
+- Data, ML Foundations & Model Evaluation: 90%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 31%
+- MLOps, LLMOps, Deployment & Reliability: 8%
 - Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 8%
-- Business, Professional Practice & Collaboration: 7%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2060,13 +2060,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 23%
-- Core AI, Deep Learning & Generative AI: 31%
-- AI Software Engineering & Integration: 46%
+- Data, ML Foundations & Model Evaluation: 11%
+- Core AI, Deep Learning & Generative AI: 2%
+- AI Software Engineering & Integration: 73%
 - MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- Architecture, Infrastructure, Performance & Scalability: 6%
+- Responsible AI, Security & Governance: 4%
+- Business, Professional Practice & Collaboration: 4%
 
 ## Format and days
 
@@ -2187,13 +2187,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 0%
+- Data, ML Foundations & Model Evaluation: 10%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 84%
-- Architecture, Infrastructure, Performance & Scalability: 8%
-- Responsible AI, Security & Governance: 8%
-- Business, Professional Practice & Collaboration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 86%
+- Architecture, Infrastructure, Performance & Scalability: 0%
+- Responsible AI, Security & Governance: 2%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2304,13 +2304,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 54%
+- Data, ML Foundations & Model Evaluation: 67%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 23%
-- Responsible AI, Security & Governance: 23%
-- Business, Professional Practice & Collaboration: 0%
+- AI Software Engineering & Integration: 8%
+- MLOps, LLMOps, Deployment & Reliability: 8%
+- Architecture, Infrastructure, Performance & Scalability: 15%
+- Responsible AI, Security & Governance: 0%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2431,10 +2431,10 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Data, ML Foundations & Model Evaluation: 0%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 23%
-- Architecture, Infrastructure, Performance & Scalability: 77%
-- Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 8%
+- Architecture, Infrastructure, Performance & Scalability: 88%
+- Responsible AI, Security & Governance: 2%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2551,11 +2551,11 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Data, ML Foundations & Model Evaluation: 0%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 15%
+- AI Software Engineering & Integration: 2%
 - MLOps, LLMOps, Deployment & Reliability: 0%
 - Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 85%
-- Business, Professional Practice & Collaboration: 0%
+- Responsible AI, Security & Governance: 96%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2681,13 +2681,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 23%
-- Core AI, Deep Learning & Generative AI: 54%
+- Data, ML Foundations & Model Evaluation: 27%
+- Core AI, Deep Learning & Generative AI: 52%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 15%
+- MLOps, LLMOps, Deployment & Reliability: 2%
+- Architecture, Infrastructure, Performance & Scalability: 9%
 - Responsible AI, Security & Governance: 8%
-- Business, Professional Practice & Collaboration: 0%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -2809,13 +2809,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 0%
+- Data, ML Foundations & Model Evaluation: 9%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 29%
-- MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
+- AI Software Engineering & Integration: 5%
+- MLOps, LLMOps, Deployment & Reliability: 7%
+- Architecture, Infrastructure, Performance & Scalability: 5%
 - Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 71%
+- Business, Professional Practice & Collaboration: 74%
 
 ## Format and days
 
@@ -2924,13 +2924,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 0%
+- Data, ML Foundations & Model Evaluation: 7%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 43%
-- Architecture, Infrastructure, Performance & Scalability: 38%
-- Responsible AI, Security & Governance: 10%
-- Business, Professional Practice & Collaboration: 9%
+- MLOps, LLMOps, Deployment & Reliability: 2%
+- Architecture, Infrastructure, Performance & Scalability: 79%
+- Responsible AI, Security & Governance: 2%
+- Business, Professional Practice & Collaboration: 10%
 
 ## Format and days
 
@@ -3039,13 +3039,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 8%
+- Data, ML Foundations & Model Evaluation: 6%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 15%
-- Architecture, Infrastructure, Performance & Scalability: 77%
+- MLOps, LLMOps, Deployment & Reliability: 0%
+- Architecture, Infrastructure, Performance & Scalability: 92%
 - Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -3162,13 +3162,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 0%
+- Data, ML Foundations & Model Evaluation: 2%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 0%
-- MLOps, LLMOps, Deployment & Reliability: 77%
+- MLOps, LLMOps, Deployment & Reliability: 71%
 - Architecture, Infrastructure, Performance & Scalability: 8%
-- Responsible AI, Security & Governance: 15%
-- Business, Professional Practice & Collaboration: 0%
+- Responsible AI, Security & Governance: 10%
+- Business, Professional Practice & Collaboration: 9%
 
 ## Format and days
 
@@ -3284,12 +3284,12 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 16%
+- Data, ML Foundations & Model Evaluation: 0%
 - Core AI, Deep Learning & Generative AI: 0%
-- AI Software Engineering & Integration: 15%
-- MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 31%
-- Responsible AI, Security & Governance: 15%
+- AI Software Engineering & Integration: 0%
+- MLOps, LLMOps, Deployment & Reliability: 11%
+- Architecture, Infrastructure, Performance & Scalability: 56%
+- Responsible AI, Security & Governance: 10%
 - Business, Professional Practice & Collaboration: 23%
 
 ## Format and days
@@ -3403,13 +3403,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 23%
-- Core AI, Deep Learning & Generative AI: 77%
+- Data, ML Foundations & Model Evaluation: 25%
+- Core AI, Deep Learning & Generative AI: 59%
 - AI Software Engineering & Integration: 0%
 - MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 0%
+- Architecture, Infrastructure, Performance & Scalability: 10%
+- Responsible AI, Security & Governance: 4%
+- Business, Professional Practice & Collaboration: 2%
 
 ## Format and days
 
@@ -3533,8 +3533,8 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - AI Software Engineering & Integration: 0%
 - MLOps, LLMOps, Deployment & Reliability: 0%
 - Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 77%
-- Business, Professional Practice & Collaboration: 23%
+- Responsible AI, Security & Governance: 94%
+- Business, Professional Practice & Collaboration: 6%
 
 ## Format and days
 
@@ -3649,12 +3649,12 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 8%
-- Core AI, Deep Learning & Generative AI: 69%
-- AI Software Engineering & Integration: 23%
+- Data, ML Foundations & Model Evaluation: 33%
+- Core AI, Deep Learning & Generative AI: 25%
+- AI Software Engineering & Integration: 25%
 - MLOps, LLMOps, Deployment & Reliability: 0%
-- Architecture, Infrastructure, Performance & Scalability: 0%
-- Responsible AI, Security & Governance: 0%
+- Architecture, Infrastructure, Performance & Scalability: 9%
+- Responsible AI, Security & Governance: 8%
 - Business, Professional Practice & Collaboration: 0%
 
 ## Format and days
@@ -3778,13 +3778,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 69%
-- Data Acquisition, Preparation & Quality: 0%
-- Machine Learning & Modelling: 16%
-- Experimentation, Causal Inference & Validation: 15%
-- Insight, Visualization & Communication: 0%
+- Statistics & Mathematical Foundations: 86%
+- Data Acquisition, Preparation & Quality: 2%
+- Machine Learning & Modelling: 0%
+- Experimentation, Causal Inference & Validation: 2%
+- Insight, Visualization & Communication: 6%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -3904,13 +3904,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 85%
+- Statistics & Mathematical Foundations: 11%
+- Data Acquisition, Preparation & Quality: 77%
 - Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 15%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Insight, Visualization & Communication: 2%
+- Responsible, Ethical & Data Governance: 6%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -4027,13 +4027,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 15%
-- Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 85%
+- Statistics & Mathematical Foundations: 25%
+- Data Acquisition, Preparation & Quality: 6%
+- Machine Learning & Modelling: 6%
+- Experimentation, Causal Inference & Validation: 2%
+- Insight, Visualization & Communication: 55%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 6%
 
 ## Format and days
 
@@ -4154,13 +4154,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 19%
+- Statistics & Mathematical Foundations: 17%
 - Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 71%
+- Experimentation, Causal Inference & Validation: 78%
 - Insight, Visualization & Communication: 0%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 10%
+- Professional Practice, Collaboration & Domain Knowledge: 5%
 
 ## Format and days
 
@@ -4270,12 +4270,12 @@ By the end, the participant can:
 The share of this course's hours spent on each of the seven Data Science domains.
 
 - Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 19%
+- Data Acquisition, Preparation & Quality: 5%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 29%
-- Responsible, Ethical & Data Governance: 9%
-- Professional Practice, Collaboration & Domain Knowledge: 43%
+- Experimentation, Causal Inference & Validation: 26%
+- Insight, Visualization & Communication: 7%
+- Responsible, Ethical & Data Governance: 17%
+- Professional Practice, Collaboration & Domain Knowledge: 45%
 
 ## Format and days
 
@@ -4383,12 +4383,12 @@ By the end, the participant can:
 The share of this course's hours spent on each of the seven Data Science domains.
 
 - Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 0%
+- Data Acquisition, Preparation & Quality: 10%
 - Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 0%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 57%
-- Professional Practice, Collaboration & Domain Knowledge: 43%
+- Responsible, Ethical & Data Governance: 90%
+- Professional Practice, Collaboration & Domain Knowledge: 0%
 
 ## Format and days
 
@@ -4493,13 +4493,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 54%
+- Statistics & Mathematical Foundations: 21%
 - Data Acquisition, Preparation & Quality: 0%
-- Machine Learning & Modelling: 38%
-- Experimentation, Causal Inference & Validation: 8%
-- Insight, Visualization & Communication: 0%
+- Machine Learning & Modelling: 67%
+- Experimentation, Causal Inference & Validation: 0%
+- Insight, Visualization & Communication: 8%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -4614,13 +4614,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 15%
+- Statistics & Mathematical Foundations: 23%
 - Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 69%
-- Insight, Visualization & Communication: 8%
+- Experimentation, Causal Inference & Validation: 63%
+- Insight, Visualization & Communication: 10%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 8%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -4729,13 +4729,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 23%
+- Statistics & Mathematical Foundations: 0%
 - Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 61%
-- Insight, Visualization & Communication: 8%
+- Experimentation, Causal Inference & Validation: 94%
+- Insight, Visualization & Communication: 4%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 8%
+- Professional Practice, Collaboration & Domain Knowledge: 2%
 
 ## Format and days
 
@@ -4841,13 +4841,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 23%
+- Statistics & Mathematical Foundations: 0%
 - Data Acquisition, Preparation & Quality: 0%
-- Machine Learning & Modelling: 54%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 23%
+- Machine Learning & Modelling: 67%
+- Experimentation, Causal Inference & Validation: 15%
+- Insight, Visualization & Communication: 12%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 6%
 
 ## Format and days
 
@@ -4957,13 +4957,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 8%
+- Statistics & Mathematical Foundations: 6%
 - Data Acquisition, Preparation & Quality: 0%
-- Machine Learning & Modelling: 46%
-- Experimentation, Causal Inference & Validation: 23%
+- Machine Learning & Modelling: 31%
+- Experimentation, Causal Inference & Validation: 44%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 23%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Responsible, Ethical & Data Governance: 11%
+- Professional Practice, Collaboration & Domain Knowledge: 8%
 
 ## Format and days
 
@@ -5084,10 +5084,10 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Statistics & Mathematical Foundations: 0%
 - Data Acquisition, Preparation & Quality: 31%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 61%
-- Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 8%
+- Experimentation, Causal Inference & Validation: 17%
+- Insight, Visualization & Communication: 40%
+- Responsible, Ethical & Data Governance: 2%
+- Professional Practice, Collaboration & Domain Knowledge: 10%
 
 ## Format and days
 
@@ -5203,9 +5203,9 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 71%
+- Insight, Visualization & Communication: 79%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 29%
+- Professional Practice, Collaboration & Domain Knowledge: 21%
 
 ## Format and days
 
@@ -5307,13 +5307,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 15%
-- Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
+- Statistics & Mathematical Foundations: 4%
+- Data Acquisition, Preparation & Quality: 2%
+- Machine Learning & Modelling: 2%
+- Experimentation, Causal Inference & Validation: 2%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 85%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Responsible, Ethical & Data Governance: 81%
+- Professional Practice, Collaboration & Domain Knowledge: 9%
 
 ## Format and days
 
@@ -5432,12 +5432,12 @@ By the end, the participant can:
 The share of this course's hours spent on each of the seven Data Science domains.
 
 - Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 0%
+- Data Acquisition, Preparation & Quality: 7%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 19%
+- Experimentation, Causal Inference & Validation: 38%
+- Insight, Visualization & Communication: 7%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 81%
+- Professional Practice, Collaboration & Domain Knowledge: 48%
 
 ## Format and days
 
@@ -5540,13 +5540,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 85%
+- Statistics & Mathematical Foundations: 2%
+- Data Acquisition, Preparation & Quality: 94%
 - Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 0%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 15%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Responsible, Ethical & Data Governance: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -5653,13 +5653,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 54%
-- Machine Learning & Modelling: 31%
-- Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 8%
-- Professional Practice, Collaboration & Domain Knowledge: 7%
+- Statistics & Mathematical Foundations: 2%
+- Data Acquisition, Preparation & Quality: 27%
+- Machine Learning & Modelling: 36%
+- Experimentation, Causal Inference & Validation: 25%
+- Insight, Visualization & Communication: 2%
+- Responsible, Ethical & Data Governance: 6%
+- Professional Practice, Collaboration & Domain Knowledge: 2%
 
 ## Format and days
 
@@ -5762,13 +5762,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 69%
-- Data Acquisition, Preparation & Quality: 8%
-- Machine Learning & Modelling: 8%
-- Experimentation, Causal Inference & Validation: 15%
+- Statistics & Mathematical Foundations: 42%
+- Data Acquisition, Preparation & Quality: 0%
+- Machine Learning & Modelling: 38%
+- Experimentation, Causal Inference & Validation: 10%
 - Insight, Visualization & Communication: 0%
 - Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Professional Practice, Collaboration & Domain Knowledge: 10%
 
 ## Format and days
 
@@ -5877,13 +5877,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 23%
+- Statistics & Mathematical Foundations: 35%
 - Data Acquisition, Preparation & Quality: 0%
-- Machine Learning & Modelling: 8%
+- Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 38%
-- Insight, Visualization & Communication: 12%
-- Responsible, Ethical & Data Governance: 19%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Insight, Visualization & Communication: 13%
+- Responsible, Ethical & Data Governance: 12%
+- Professional Practice, Collaboration & Domain Knowledge: 2%
 
 ## Format and days
 
@@ -5988,13 +5988,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 16%
-- Machine Learning & Modelling: 69%
-- Experimentation, Causal Inference & Validation: 0%
+- Statistics & Mathematical Foundations: 6%
+- Data Acquisition, Preparation & Quality: 2%
+- Machine Learning & Modelling: 56%
+- Experimentation, Causal Inference & Validation: 25%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 15%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Responsible, Ethical & Data Governance: 4%
+- Professional Practice, Collaboration & Domain Knowledge: 7%
 
 ## Format and days
 
@@ -6102,13 +6102,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 77%
+- Statistics & Mathematical Foundations: 2%
+- Data Acquisition, Preparation & Quality: 50%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 0%
+- Experimentation, Causal Inference & Validation: 6%
 - Insight, Visualization & Communication: 0%
-- Responsible, Ethical & Data Governance: 23%
-- Professional Practice, Collaboration & Domain Knowledge: 0%
+- Responsible, Ethical & Data Governance: 38%
+- Professional Practice, Collaboration & Domain Knowledge: 4%
 
 ## Format and days
 
@@ -6216,13 +6216,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven Data Science domains.
 
-- Statistics & Mathematical Foundations: 0%
-- Data Acquisition, Preparation & Quality: 8%
+- Statistics & Mathematical Foundations: 2%
+- Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
-- Experimentation, Causal Inference & Validation: 23%
-- Insight, Visualization & Communication: 38%
-- Responsible, Ethical & Data Governance: 0%
-- Professional Practice, Collaboration & Domain Knowledge: 31%
+- Experimentation, Causal Inference & Validation: 64%
+- Insight, Visualization & Communication: 15%
+- Responsible, Ethical & Data Governance: 2%
+- Professional Practice, Collaboration & Domain Knowledge: 17%
 
 ## Format and days
 
@@ -6331,9 +6331,9 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Data Acquisition, Preparation & Quality: 0%
 - Machine Learning & Modelling: 0%
 - Experimentation, Causal Inference & Validation: 0%
-- Insight, Visualization & Communication: 29%
-- Responsible, Ethical & Data Governance: 9%
-- Professional Practice, Collaboration & Domain Knowledge: 62%
+- Insight, Visualization & Communication: 7%
+- Responsible, Ethical & Data Governance: 7%
+- Professional Practice, Collaboration & Domain Knowledge: 86%
 
 ## Format and days
 
