@@ -108,6 +108,10 @@
           "en": "Minimum viable decisions"
         },
         {
+          "ar": "الاختبار الرجعي (Backtest) لنظام مقترح على أعمال سابقة",
+          "en": "Backtest of a proposed system on past work"
+        },
+        {
           "ar": "تقدير القيمة",
           "en": "The value case"
         },
@@ -136,13 +140,13 @@
   "badge": {
     "code": "AE",
     "domains": {
-      "AE1": 9,
+      "AE1": 12,
       "AE2": 0,
       "AE3": 5,
       "AE4": 7,
       "AE5": 5,
       "AE6": 0,
-      "AE7": 74
+      "AE7": 71
     }
   },
   "prerequisites": [

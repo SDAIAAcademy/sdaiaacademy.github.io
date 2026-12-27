@@ -144,8 +144,12 @@
           "en": "State graphs with checkpoints"
         },
         {
-          "ar": "تعدد الوكلاء وتفويض المهام بينهم",
-          "en": "Several agents and delegation between them"
+          "ar": "تعدد الوكلاء والتفويض إلى وكيل فرعي (Subagent)",
+          "en": "Several agents and delegation to a subagent"
+        },
+        {
+          "ar": "الاختيار بين الأداة والمهارة وخادم بروتوكول سياق النموذج والوكيل الفرعي والنص البرمجي (Script)",
+          "en": "Choice between a tool, a skill, a Model Context Protocol server, a subagent and a script"
         },
         {
           "ar": "تأمين الوكلاء",

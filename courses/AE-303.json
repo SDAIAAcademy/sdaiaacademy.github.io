@@ -120,6 +120,10 @@
           "en": "Consistency over repeated trials"
         },
         {
+          "ar": "اختبار الوكيل في محادثة مع مستخدم محاكى (Simulated User)",
+          "en": "Agent tests in conversation with a simulated user"
+        },
+        {
           "ar": "المقارنة بين إعدادين",
           "en": "Comparison of two configurations"
         },
@@ -140,8 +144,8 @@
       },
       "items": [
         {
-          "ar": "المجموعات المرجعية (Golden Sets) وإصداراتها",
-          "en": "Golden sets and their versions"
+          "ar": "المجموعات المرجعية (Golden Sets) وإصداراتها، وتوسيعها بحالات مولَّدة يراجعها إنسان",
+          "en": "Golden sets and their versions, extended with generated cases that a person checks"
         },
         {
           "ar": "بوابة اختبار الانحدار (Regression Testing) في التكامل المستمر (Continuous Integration)",

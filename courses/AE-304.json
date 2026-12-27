@@ -80,8 +80,8 @@
       },
       "items": [
         {
-          "ar": "تحليل المستندات",
-          "en": "Document parsing"
+          "ar": "تحليل المستندات وفهرسة الرسوم البيانية وصور الصفحات",
+          "en": "Document parsing, and indexing of charts and page images"
         },
         {
           "ar": "التقطيع بحسب البنية",
@@ -122,6 +122,10 @@
         {
           "ar": "الشبكات المعرفية (Knowledge Graphs) للحقائق المترابطة",
           "en": "Knowledge graphs for linked facts"
+        },
+        {
+          "ar": "الصفحات المجمَّعة (Compiled Pages) والتحقق منها بالرجوع إلى مصادرها",
+          "en": "Compiled pages, checked against their sources"
         }
       ]
     },

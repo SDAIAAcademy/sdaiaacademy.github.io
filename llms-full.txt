@@ -1891,6 +1891,8 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Checkpoints and interrupts
 - Approval at risk thresholds, and approval prompts nobody reads
 - When several agents pay
+- Subagents, and one script that calls the tools
+- Choosing between a tool, a skill, a Model Context Protocol server, a subagent and code by tokens, latency and upkeep
 
 ### Securing and shipping
 
@@ -2016,6 +2018,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Grading transcript and outcome
 - Consistency over repeated trials
+- Agent tests in conversation with a simulated user, and their limits
 - Groundedness and citation checks
 - Arabic test sets
 
@@ -2028,6 +2031,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 ### Evaluation in delivery
 
 - Golden sets and leakage
+- Golden sets grown with generated cases that a person has checked
 - Regression gates
 - Online monitoring and review queues
 - Privacy of traces
@@ -2138,6 +2142,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Parsing right-to-left text and tables
 - Small specialised parsing models against general vision models
+- Choosing how to index charts and page images
 - Chunking by structure
 - Effective dates and deduplication
 
@@ -2147,6 +2152,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Iterative search and query decomposition
 - Assembling the context: position effects, strongest passages first, weak and duplicate passages out
 - Knowledge graphs for multi-hop questions
+- Compiled pages checked against their sources, and when plain search is better
 
 ### Structured data, access and trust
 
@@ -2831,13 +2837,13 @@ By the end, the participant can:
 
 The share of this course's hours spent on each of the seven AI Engineering domains.
 
-- Data, ML Foundations & Model Evaluation: 9%
+- Data, ML Foundations & Model Evaluation: 12%
 - Core AI, Deep Learning & Generative AI: 0%
 - AI Software Engineering & Integration: 5%
 - MLOps, LLMOps, Deployment & Reliability: 7%
 - Architecture, Infrastructure, Performance & Scalability: 5%
 - Responsible AI, Security & Governance: 0%
-- Business, Professional Practice & Collaboration: 74%
+- Business, Professional Practice & Collaboration: 71%
 
 ## Format and days
 
@@ -2884,6 +2890,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 
 - Riskiest assumption first
 - Reversible and irreversible choices
+- Backtesting a proposed system on past work, using only what was known then
 - Decision records
 
 ### Value and communication
