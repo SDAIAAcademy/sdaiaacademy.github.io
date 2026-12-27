@@ -1880,7 +1880,7 @@ Agentic Systems Engineering: Loops, Context and Harnesses
 ### اليوم 4: Graph and Production
 
 - State graphs with checkpoints
-- Several agents and agent-to-agent delegation
+- Several agents, code, and ways to add a capability
 - Securing agents
 - Production
 
@@ -2006,13 +2006,13 @@ Evaluation-Driven Development for Language Model Applications
 ### اليوم 3: Agents and comparisons
 
 - Grading a transcript and an outcome
-- Consistency over repeated trials
+- Consistency and simulated users
 - Is B better than A
 - Slices and the production mix
 
 ### اليوم 4: Gate the release
 
-- Golden sets, versions and leakage
+- Golden sets, leakage and generated cases
 - A regression gate in continuous integration
 - From offline suites to online monitoring
 - A/B tests when offline gains do not transfer
@@ -2137,7 +2137,7 @@ Retrieval and Knowledge Engineering for Language Model Systems
 - Search as tools for an agent
 - Multi-step questions
 - Assembling the context
-- Knowledge graphs for linked facts
+- Graphs and compiled pages
 
 ### اليوم 4: Structured data and diagnosis
 
