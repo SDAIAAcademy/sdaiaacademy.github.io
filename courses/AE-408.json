@@ -1,0 +1,202 @@
+{
+  "id": "AE-408",
+  "title": {
+    "ar": "هندسة الأنظمة متعددة الصيغ وأنظمة الكلام",
+    "en": "Multimodal and Speech Systems Engineering"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة الأنظمة متعددة الصيغ (Multimodal Systems) وأنظمة الكلام، يناسب المهندسين ممن يجيدون بناء تطبيقات النماذج اللغوية (Language Models) وتكييف النماذج وتقييمها، يركز على استخراج البيانات من الصور، والتعرُّف على الكلام (Speech Recognition) باللهجات العربية، والوكلاء الصوتيين (Voice Agents) وتقييمهم، ليمكّنك من بناء نظام صوتي أو بصري ثنائي اللغة وقياس جودته وتأخيره (Latency) وتكلفته.",
+    "en": "A training program in multimodal and speech systems engineering. It suits engineers who can build language model applications, and adapt and evaluate models. It focuses on extracting data from images, speech recognition for Arabic dialects, and voice agents and their evaluation. It enables you to build a bilingual voice or vision system and measure its quality, latency and cost."
+  },
+  "objectives": [
+    {
+      "ar": "تنفيذ تطبيقات للصور تعيد حقولًا مهيكلة متحققًا من صحتها",
+      "en": "Implement image applications that return validated structured fields"
+    },
+    {
+      "ar": "تقييم أنظمة التعرُّف على الكلام على اللهجات العربية والتناوب اللغوي (Code-Switching)",
+      "en": "Evaluate speech recognizers on Arabic dialects and code-switching"
+    },
+    {
+      "ar": "بناء وكيل صوتي ثنائي اللغة يدير تبادل الأدوار والمقاطعة ضمن ميزانية للتأخير",
+      "en": "Build a bilingual voice agent that handles turn-taking and interruption within a latency budget"
+    },
+    {
+      "ar": "تشخيص أخطاء مدخلات الصور والصوت، مثل اختلاق أشياء والتعليمات المخفية",
+      "en": "Diagnose image and audio input failures, such as invented objects and hidden instructions"
+    },
+    {
+      "ar": "تصميم مجموعة اختبار متعددة الصيغ وتقييم متكامل بمتصلين محاكَين",
+      "en": "Design a multimodal test set and an end-to-end evaluation with simulated callers"
+    },
+    {
+      "ar": "الاختيار بين تصاميم الأنظمة الصوتية بحسب الجودة والتأخير والتكلفة لكل مكالمة",
+      "en": "Choose between voice system designs on quality, latency and cost per call"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الرؤية",
+        "en": "Seeing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "آلية عمل نموذج الرؤية اللغوي (Vision-Language Model)",
+          "en": "How a vision-language model works"
+        },
+        {
+          "ar": "الاستخراج المهيكل من الصور",
+          "en": "Structured extraction from photos"
+        },
+        {
+          "ar": "تأسيس الإجابات (Grounding) على الصورة",
+          "en": "Grounding answers in the image"
+        },
+        {
+          "ar": "النص العربي والتعليمات المخفية",
+          "en": "Arabic text and hidden instructions"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاستماع",
+        "en": "Listening"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "من الموجة الصوتية إلى النص",
+          "en": "From waveform to text"
+        },
+        {
+          "ar": "أثر التسوية (Normalization) في معدل الخطأ",
+          "en": "The effect of normalization on the error rate"
+        },
+        {
+          "ar": "اللهجات والتناوب اللغوي",
+          "en": "Dialects and code-switching"
+        },
+        {
+          "ar": "المعالجة التدفقية (Streaming) والصمت",
+          "en": "Streaming and silence"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الكلام",
+        "en": "Speaking"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "توليد الكلام (Speech Synthesis) والقراءة المؤكِّدة",
+          "en": "Speech synthesis and read-back"
+        },
+        {
+          "ar": "التصميم المتسلسل مقابل الكلام إلى كلام",
+          "en": "Cascaded versus speech-to-speech designs"
+        },
+        {
+          "ar": "تبادل الأدوار والمقاطعة",
+          "en": "Turn-taking and interruption"
+        },
+        {
+          "ar": "استدعاءات الأدوات أثناء الكلام",
+          "en": "Tool calls during speech"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التقييم والاختيار",
+        "en": "Evaluating and Choosing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مجموعات الاختبار متعددة الصيغ",
+          "en": "Multimodal test sets"
+        },
+        {
+          "ar": "المتصلون المحاكَون",
+          "en": "Simulated callers"
+        },
+        {
+          "ar": "الاختيار بحسب الجودة والتأخير والتكلفة",
+          "en": "Choice by quality, latency and cost"
+        },
+        {
+          "ar": "الصوت والوجوه والموافقة",
+          "en": "Voice, faces and consent"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء خدمة حجز صوتية وخدمة بلاغات بالصور أو نظام مماثل وتقييمه، مع مناقشته مباشرة.",
+        "en": "A project to build and evaluate a voice booking and photo-reporting service or a similar system, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 33,
+      "AE2": 25,
+      "AE3": 25,
+      "AE4": 0,
+      "AE5": 9,
+      "AE6": 8,
+      "AE7": 0
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "ضبط النماذج ضبطًا دقيقًا وتقييمها مقارنةً بنموذجها الأساسي",
+      "en": "Fine-tuning models and evaluating them against their base"
+    },
+    {
+      "ar": "تقييم تطبيقات النماذج اللغوية",
+      "en": "Evaluating language model applications"
+    },
+    {
+      "ar": "حساب الإحكام (Precision) والاستدعاء (Recall) ومعدل خطأ مع نطاق ثقة",
+      "en": "Computing precision, recall and an error rate with a confidence interval"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

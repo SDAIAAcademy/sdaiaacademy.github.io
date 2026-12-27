@@ -1,0 +1,210 @@
+{
+  "id": "AE-203",
+  "title": {
+    "ar": "بناء التطبيقات القائمة على النماذج اللغوية",
+    "en": "Building Applications on Language Models"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في بناء التطبيقات القائمة على النماذج اللغوية (Language Models)، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون البرمجة بلغة بايثون ويعرفون أساسيات النماذج اللغوية، يركز على المخرجات المهيكلة (Structured Outputs) واستدعاء الأدوات (Tool Calling)، والإجابات المؤسَّسة على المصادر (Grounded Answers)، والتقييم، ليمكّنك من بناء خدمة مساعد ثنائية اللغة تعمل مع أي نموذج لغوي، مع اختباراتها، ويؤهلك لبرنامج هندسة البرمجيات والتكامل لخدمات الذكاء الاصطناعي.",
+    "en": "A training program in building applications on language models. It suits graduates, early-career developers and software engineers who program in Python and know the basics of language models. It focuses on structured outputs and tool calling, grounded answers, and evaluation. It enables you to build a tested bilingual assistant service that works with any language model, and qualifies you for the Software Engineering and Integration for AI Services program."
+  },
+  "objectives": [
+    {
+      "ar": "مقارنة واجهات برمجة تطبيقات النماذج (Model APIs) وتحديد ما يتغير عند الانتقال إلى مقدم خدمة آخر",
+      "en": "Compare model APIs and identify what changes when switching to another provider"
+    },
+    {
+      "ar": "استخراج بيانات مهيكلة من النصوص الحرة مع التحقق من صحتها وإعادة محاولة محدودة ومسار احتياطي",
+      "en": "Extract structured data from free text with validation, bounded retries and a fallback path"
+    },
+    {
+      "ar": "تنفيذ استدعاء الأدوات مع التحقق من الوسائط ومعالجة أخطاء الأدوات",
+      "en": "Implement tool calling with argument checks and tool error handling"
+    },
+    {
+      "ar": "بناء إجابات مؤسَّسة على مصادر مسترجعة، مع الإحالة إليها والامتناع عن الإجابة (Abstention) حين لا تحتويها",
+      "en": "Build answers grounded in retrieved sources, citing them and abstaining when they hold no answer"
+    },
+    {
+      "ar": "إعداد مجموعة تقييم (Evaluation Set) وقياس المساعد بفحوصات برمجية ونموذج مصحِّح (Model Grader)",
+      "en": "Prepare an evaluation set and measure the assistant with code-based checks and a model grader"
+    },
+    {
+      "ar": "اختيار الأمثلة داخل الأمر (Prompt) بمجموعة التقييم",
+      "en": "Choose the examples in a prompt with the evaluation set"
+    },
+    {
+      "ar": "بناء خدمة مختبرة تجمع الاستخراج المهيكل واستدعاء الأدوات والإجابات المؤسَّسة على المصادر",
+      "en": "Build a tested service that combines structured extraction, tool calling and grounded answers"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "استدعاء النماذج",
+        "en": "Calling Models"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الوحدات (Tokens) ونافذة السياق (Context Window) والتكلفة",
+          "en": "Tokens, context window and cost"
+        },
+        {
+          "ar": "أشكال واجهات برمجة تطبيقات النماذج وعميل واحد لها",
+          "en": "Model API shapes and one client for them"
+        },
+        {
+          "ar": "قوالب الأوامر ذات الإصدارات واختباراتها",
+          "en": "Versioned prompt templates and their tests"
+        },
+        {
+          "ar": "مهلة الانتظار (Timeout) وإعادة المحاولة والنموذج الاحتياطي",
+          "en": "Timeouts, retries and a fallback model"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المخرجات المهيكلة واستدعاء الأدوات",
+        "en": "Structured Outputs and Tool Calling"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مخططات البيانات لمخرجات النموذج باستخدام مخطط JSON (JSON Schema)",
+          "en": "Schemas for model output with JSON Schema"
+        },
+        {
+          "ar": "التحقق من المخرجات وإعادة المحاولة والتحويل إلى المراجعة البشرية عند الفشل",
+          "en": "Output validation, retries and handover to human review on failure"
+        },
+        {
+          "ar": "مخططات الأدوات وأخطاء الأدوات",
+          "en": "Tool schemas and tool errors"
+        },
+        {
+          "ar": "الاختيار بين مسار العمل (Workflow) والوكيل (Agent)",
+          "en": "The choice between a workflow and an agent"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المحادثات والإجابات المؤسَّسة على المصادر",
+        "en": "Conversations and Grounded Answers"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "سجل المحادثة وتقليصه إلى ميزانية محددة",
+          "en": "Conversation history and trimming it to a budget"
+        },
+        {
+          "ar": "قياس البحث بالكلمات المفتاحية وبالمتجهات والبحث الهجين (Hybrid Search)",
+          "en": "Measuring keyword, vector and hybrid search"
+        },
+        {
+          "ar": "إجابات بإحالات متحقق منها",
+          "en": "Answers with checked citations"
+        },
+        {
+          "ar": "الامتناع عن الإجابة حين لا تحتويها المصادر",
+          "en": "Abstention when the sources hold no answer"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التقييم وإطلاق الخدمة",
+        "en": "Evaluation and Service Release"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مجموعة تقييم صغيرة بفحوصات برمجية",
+          "en": "A small evaluation set with code-based checks"
+        },
+        {
+          "ar": "نموذج مصحِّح يُتحقق منه مقابل التسميات (Labels)",
+          "en": "A model grader checked against labels"
+        },
+        {
+          "ar": "أمثلة الأوامر المختارة بمجموعة التقييم",
+          "en": "Prompt examples chosen with the evaluation set"
+        },
+        {
+          "ar": "واجهة برمجة تطبيقات ويب للمساعد مع اختباراتها",
+          "en": "A web API for the assistant, with its tests"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء خدمة مساعد مختبرة وقياسها بمجموعة تقييم، مع مناقشتها مباشرة.",
+        "en": "A project to build a tested assistant service and measure it with an evaluation set, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 19,
+      "AE2": 10,
+      "AE3": 50,
+      "AE4": 9,
+      "AE5": 2,
+      "AE6": 8,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "استخدام سطر الأوامر وGit",
+      "en": "Using the command line and Git"
+    },
+    {
+      "ar": "أساسيات عمل تعلم الآلة والنماذج اللغوية",
+      "en": "The basics of how machine learning and language models work"
+    },
+    {
+      "ar": "استدعاء واجهة برمجة تطبيقات ويب من بايثون والتعامل مع JSON",
+      "en": "Calling a web API from Python and handling JSON"
+    },
+    {
+      "ar": "كتابة اختبارات الوحدة (Unit Tests) وتشغيلها",
+      "en": "Writing and running unit tests"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

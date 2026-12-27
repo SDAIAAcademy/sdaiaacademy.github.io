@@ -1,0 +1,170 @@
+{
+  "id": "DS-207",
+  "title": {
+    "ar": "الممارسة المسؤولة للبيانات في العمل التحليلي",
+    "en": "Responsible Data Practice in Analytical Work"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الممارسة المسؤولة للبيانات في العمل التحليلي، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يعرفون أساسيات حماية البيانات الشخصية وحساب المعدلات ونطاقات الثقة (Confidence Intervals)، يركز على حقوق الأفراد في بيانات التحليل، والنشر الآمن وقياس التحيز (Bias)، والتحيز في الاستخدام وتقويم الأثر، ليمكّنك من إعداد ملف ممارسة مسؤولة لتحليل بيانات حساسة.",
+    "en": "A training program in responsible data practice in analytical work. It suits graduates, early-career analysts and analysts moving into data science who know the basics of personal data protection and compute rates and confidence intervals. It focuses on people's rights in analysis data, safe release and measuring bias, and bias in use and impact assessment. It enables you to prepare a responsible-practice pack for an analysis of sensitive data."
+  },
+  "objectives": [
+    {
+      "ar": "تقليص مستخرج للتحليل إلى ما يحتاج إليه غرضه وتمييز الاستخدام الثانوي (Secondary Use)",
+      "en": "Cut an analysis extract to what its purpose needs, and recognize a secondary use"
+    },
+    {
+      "ar": "تنفيذ طلبات الوصول والتصحيح وسحب الموافقة والإتلاف على مستخرج وكل نسخه",
+      "en": "Carry out access, correction, consent-withdrawal and destruction requests on an extract and all its copies"
+    },
+    {
+      "ar": "تطبيق التجميع وحجب الخلايا الصغيرة (Small-Cell Suppression) على جداول النتائج",
+      "en": "Apply aggregation and small-cell suppression to results tables"
+    },
+    {
+      "ar": "قياس مواضع دخول التحيز إلى مجموعة بيانات قبل التدريب",
+      "en": "Measure where bias enters a dataset before training"
+    },
+    {
+      "ar": "كشف التسمية بالوكالة (Proxy Label) وحلقة التغذية الراجعة (Feedback Loop) وتحيز الأتمتة (Automation Bias)",
+      "en": "Detect a proxy label, a feedback loop and automation bias"
+    },
+    {
+      "ar": "إعداد تقويم الأثر على الخصوصية (Privacy Impact Assessment) لتحليل بيانات حساسة",
+      "en": "Prepare a privacy impact assessment for an analysis of sensitive data"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "البيانات الشخصية في مجموعة بيانات",
+        "en": "Personal Data in a Dataset"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الغرض وتقليل البيانات والاستخدام الثانوي",
+          "en": "Purpose, minimization and secondary use"
+        },
+        {
+          "ar": "حقوق الأفراد في البيانات المبدَّلة هويتها (Pseudonymized)",
+          "en": "People's rights in pseudonymized data"
+        },
+        {
+          "ar": "آثار سحب الموافقة",
+          "en": "Effects of consent withdrawal"
+        },
+        {
+          "ar": "الإتلاف أو الاحتفاظ",
+          "en": "Destruction or retention"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مخرجات آمنة وبيانات منصفة",
+        "en": "Safe Outputs and Fair Data"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النشر المجمّع والخلايا الصغيرة",
+          "en": "Aggregate release and small cells"
+        },
+        {
+          "ar": "مواضع دخول التحيز",
+          "en": "Where bias enters"
+        },
+        {
+          "ar": "قياس التحيز قبل التدريب",
+          "en": "Measuring bias before training"
+        },
+        {
+          "ar": "تسمية نوع التحيز",
+          "en": "Naming the bias"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التحيز في الاستخدام وتقويم الأثر",
+        "en": "Bias in Use and Impact Assessment"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التسميات بالوكالة",
+          "en": "Proxy labels"
+        },
+        {
+          "ar": "حلقات التغذية الراجعة",
+          "en": "Feedback loops"
+        },
+        {
+          "ar": "تحيز الأتمتة والمراجعة البشرية",
+          "en": "Automation bias and human review"
+        },
+        {
+          "ar": "تقويم الأثر للبيانات الحساسة",
+          "en": "Impact assessment for sensitive data"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف ممارسة مسؤولة لتحليل واحد، مع مناقشته بعد تغيير إحدى حقائقه.",
+        "en": "A project to prepare a responsible-practice pack for one analysis, with a defense after one fact changes."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 10,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 0,
+      "DS6": 90,
+      "DS7": 0
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات الممارسة المسؤولة للبيانات وحماية البيانات الشخصية",
+      "en": "The basics of responsible data practice and personal data protection"
+    },
+    {
+      "ar": "حساب المعدلات ونطاق الثقة لنسبة بلغة SQL أو بأطر البيانات (Dataframes)",
+      "en": "Computing rates and a confidence interval for a proportion with SQL or dataframes"
+    },
+    {
+      "ar": "كتابة تقرير تحليلي قصير لقارئ غير مختص",
+      "en": "Writing a short analytical report for a non-specialist reader"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

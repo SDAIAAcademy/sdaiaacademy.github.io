@@ -1,0 +1,206 @@
+{
+  "id": "AE-201",
+  "title": {
+    "ar": "أسس تعلم الآلة وتقييم النماذج",
+    "en": "Machine Learning Foundations and Model Evaluation"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في أسس تعلم الآلة (Machine Learning) وتقييم النماذج، يناسب الخريجين والمطورين والمحللين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون البرمجة بلغة بايثون ويعرفون أساسيات عمل تعلم الآلة، يركز على إعداد الخصائص (Features) وخطوط الأساس (Baselines)، ومخططات التحقق وكشف التسرُّب، والمعايرة (Calibration) وتحليل الأخطاء، ليمكّنك من بناء نموذج تنبؤ واختيار حد قراره والدفاع عن تقييمه، ويؤهلك لبرنامج أساسيات التعلّم العميق والذكاء الاصطناعي التوليدي.",
+    "en": "A training program in machine learning foundations and model evaluation. It suits graduates, early-career developers and analysts, and software engineers who program in Python and know the basics of how machine learning works. It focuses on preparing features and baselines, validation schemes and leakage detection, and calibration and error analysis. It enables you to build a prediction model, choose its decision threshold and defend its evaluation, and qualifies you for the Deep Learning and Generative AI Fundamentals program."
+  },
+  "objectives": [
+    {
+      "ar": "تحديد نوع المهمة ومخطط التحقق اللذين تتطلبهما كل مشكلة تنبؤ",
+      "en": "Identify the task type and validation scheme that each prediction problem requires"
+    },
+    {
+      "ar": "إعداد سير عمل (Pipeline) واحد للخصائص يُستخدم في التدريب والتشغيل",
+      "en": "Prepare one feature pipeline used in both training and serving"
+    },
+    {
+      "ar": "بناء خط أساس ونموذج خطي ونموذج أشجار معززة (Boosted Trees) ومقارنتها على التقسيمات نفسها",
+      "en": "Build a baseline, a linear model and a boosted-tree model, and compare them on the same splits"
+    },
+    {
+      "ar": "كشف تسرُّب الهدف (Target Leakage) وتلوث بيانات التدريب ببيانات الاختبار وإزالتهما",
+      "en": "Detect and remove target leakage and train-test contamination"
+    },
+    {
+      "ar": "حساب مقاييس الترتيب والمعايرة واختيار حد القرار بحسب تكلفة الأخطاء",
+      "en": "Compute ranking and calibration metrics and choose a decision threshold from the cost of errors"
+    },
+    {
+      "ar": "تحليل الأخطاء بحسب الشرائح (Slices) واختبار إصلاح واحد لأسوأ شريحة",
+      "en": "Analyze errors by slice and test one fix for the worst slice"
+    },
+    {
+      "ar": "تقييم تفوق نموذج منافس على النموذج المعتمد بمقارنة مزدوجة (Paired Comparison) ونطاق ثقة",
+      "en": "Evaluate whether a challenger beats the current model with a paired comparison and a confidence interval"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الصياغة والإعداد",
+        "en": "Framing and Preparation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "صياغة القرار ثم المهمة",
+          "en": "Framing the decision, then the task"
+        },
+        {
+          "ar": "خطوط الأساس قبل النماذج",
+          "en": "Baselines before models"
+        },
+        {
+          "ar": "الخصائص داخل سير عمل",
+          "en": "Features in a pipeline"
+        },
+        {
+          "ar": "الزمن والسجل السابق في الخصائص",
+          "en": "Time and history in features"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النماذج والتحقق",
+        "en": "Models and Validation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النماذج الخطية والضبط (Regularization)",
+          "en": "Linear models and regularization"
+        },
+        {
+          "ar": "الأشجار المعززة وضبط معاملاتها",
+          "en": "Boosted trees and their tuning"
+        },
+        {
+          "ar": "أثر مخطط التحقق في الدرجة",
+          "en": "The effect of the validation scheme on the score"
+        },
+        {
+          "ar": "البحث عن التسرُّب",
+          "en": "The search for leakage"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المقاييس والأخطاء والتسميات (Labels)",
+        "en": "Metrics, Errors and Labels"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مقاييس تناسب القرار",
+          "en": "Metrics that match the decision"
+        },
+        {
+          "ar": "المعايرة وحدود القرار",
+          "en": "Calibration and thresholds"
+        },
+        {
+          "ar": "الأخطاء بحسب الشرائح",
+          "en": "Errors by slice"
+        },
+        {
+          "ar": "موثوقية التسميات",
+          "en": "Reliability of labels"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المقارنة والاعتماد والإبلاغ",
+        "en": "Comparison, Adoption and Reporting"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مقارنة النموذج المنافس بالنموذج المعتمد",
+          "en": "Comparison of the challenger with the current model"
+        },
+        {
+          "ar": "النماذج المنافسة الآلية والمُدرَّبة سابقًا (Pretrained)",
+          "en": "Automated and pretrained challengers"
+        },
+        {
+          "ar": "النموذجان المعتمد والمنافس أثناء الاستخدام",
+          "en": "The current and challenger models in use"
+        },
+        {
+          "ar": "إعادة الإنتاج وبطاقة النموذج (Model Card)",
+          "en": "Reproduction and the model card"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء نموذج تنبؤ على بيانات جدولية وتقييمه، مع مناقشته مباشرة.",
+        "en": "A project to build and evaluate a prediction model on tabular data, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 86,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 2,
+      "AE5": 0,
+      "AE6": 0,
+      "AE7": 12
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "أساسيات الجبر الخطي والتفاضل والاحتمال",
+      "en": "The basics of linear algebra, calculus and probability"
+    },
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and group-by queries"
+    },
+    {
+      "ar": "أساسيات عمل تعلم الآلة والنماذج اللغوية",
+      "en": "The basics of how machine learning and language models work"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

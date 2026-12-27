@@ -22,6 +22,7 @@ Python for Data and AI Work
 - افتح المقرر: https://sdaiaacademy.github.io/fn-101/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-101/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-101/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-101.json)
 
 ## الوصف
 
@@ -144,6 +145,7 @@ Command Line, Git and Reproducible Projects
 - افتح المقرر: https://sdaiaacademy.github.io/fn-102/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-102/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-102/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-102.json)
 
 ## الوصف
 
@@ -251,6 +253,7 @@ Mathematics for Machine Learning: Vectors, Gradients and Probability
 - افتح المقرر: https://sdaiaacademy.github.io/fn-103/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-103/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-103/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-103.json)
 
 ## الوصف
 
@@ -366,6 +369,7 @@ SQL and Data Wrangling
 - افتح المقرر: https://sdaiaacademy.github.io/fn-104/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-104/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-104/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-104.json)
 
 ## الوصف
 
@@ -483,6 +487,7 @@ How Machine Learning and Language Models Work
 - افتح المقرر: https://sdaiaacademy.github.io/fn-105/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-105/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-105/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-105.json)
 
 ## الوصف
 
@@ -589,6 +594,7 @@ Responsible Data and AI Practice in the Kingdom
 - افتح المقرر: https://sdaiaacademy.github.io/fn-106/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/fn-106/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/fn-106/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/FN-106.json)
 
 ## الوصف
 
@@ -690,6 +696,7 @@ Machine Learning Foundations and Model Evaluation
 - افتح المقرر: https://sdaiaacademy.github.io/ae-201/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-201/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-201/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-201.json)
 
 ## الوصف
 
@@ -867,6 +874,7 @@ Deep Learning and Generative AI Fundamentals
 - افتح المقرر: https://sdaiaacademy.github.io/ae-202/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-202/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-202/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-202.json)
 
 ## الوصف
 
@@ -1025,6 +1033,7 @@ Building Applications on Language Models
 - افتح المقرر: https://sdaiaacademy.github.io/ae-203/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-203/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-203/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-203.json)
 
 ## الوصف
 
@@ -1188,6 +1197,7 @@ Software Engineering and Integration for AI Services
 - افتح المقرر: https://sdaiaacademy.github.io/ae-204/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-204/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-204/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-204.json)
 
 ## الوصف
 
@@ -1335,6 +1345,7 @@ Deploying AI Services: Containers, Serving and Monitoring
 - افتح المقرر: https://sdaiaacademy.github.io/ae-205/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-205/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-205/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-205.json)
 
 ## الوصف
 
@@ -1504,6 +1515,7 @@ Machine Learning Systems on One Machine
 - افتح المقرر: https://sdaiaacademy.github.io/ae-206/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-206/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-206/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-206.json)
 
 ## الوصف
 
@@ -1658,6 +1670,7 @@ Responsible and Secure AI Engineering Practice
 - افتح المقرر: https://sdaiaacademy.github.io/ae-207/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-207/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-207/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-207.json)
 
 ## الوصف
 
@@ -1800,6 +1813,7 @@ Agentic Systems Engineering: Loops, Context and Harnesses
 - افتح المقرر: https://sdaiaacademy.github.io/ae-302/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-302/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-302/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-302.json)
 
 ## الوصف
 
@@ -1928,6 +1942,7 @@ Evaluation-Driven Development for Language Model Applications
 - افتح المقرر: https://sdaiaacademy.github.io/ae-303/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-303/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-303/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-303.json)
 
 ## الوصف
 
@@ -2064,6 +2079,7 @@ Retrieval and Knowledge Engineering for Language Model Systems
 - افتح المقرر: https://sdaiaacademy.github.io/ae-304/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-304/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-304/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-304.json)
 
 ## الوصف
 
@@ -2187,6 +2203,7 @@ Operating Machine Learning and Language Model Systems
 - افتح المقرر: https://sdaiaacademy.github.io/ae-305/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-305/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-305/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-305.json)
 
 ## الوصف
 
@@ -2311,6 +2328,7 @@ Modern Data Engineering
 - افتح المقرر: https://sdaiaacademy.github.io/ae-306/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-306/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-306/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-306.json)
 
 ## الوصف
 
@@ -2434,6 +2452,7 @@ Container Orchestration and Cloud Infrastructure for AI Workloads
 - افتح المقرر: https://sdaiaacademy.github.io/ae-307/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-307/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-307/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-307.json)
 
 ## الوصف
 
@@ -2557,6 +2576,7 @@ Securing Language Model and Agent Applications
 - افتح المقرر: https://sdaiaacademy.github.io/ae-308/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-308/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-308/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-308.json)
 
 ## الوصف
 
@@ -2688,6 +2708,7 @@ Model Adaptation: Fine-Tuning, Distillation and Small Models
 - افتح المقرر: https://sdaiaacademy.github.io/ae-310/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-310/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-310/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-310.json)
 
 ## الوصف
 
@@ -2822,6 +2843,7 @@ Shaping the Build: Product Sense and Delivery Practice
 - افتح المقرر: https://sdaiaacademy.github.io/ae-311/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-311/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-311/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-311.json)
 
 ## الوصف
 
@@ -2938,6 +2960,7 @@ AI Cost Engineering and Model Routing
 - افتح المقرر: https://sdaiaacademy.github.io/ae-312/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-312/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-312/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-312.json)
 
 ## الوصف
 
@@ -3058,6 +3081,7 @@ Inference Performance and Cost Engineering
 - افتح المقرر: https://sdaiaacademy.github.io/ae-401/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-401/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-401/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-401.json)
 
 ## الوصف
 
@@ -3179,6 +3203,7 @@ Reliability Engineering for AI Services
 - افتح المقرر: https://sdaiaacademy.github.io/ae-403/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-403/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-403/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-403.json)
 
 ## الوصف
 
@@ -3305,6 +3330,7 @@ AI Solution Architecture and Platform Design
 - افتح المقرر: https://sdaiaacademy.github.io/ae-402/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-402/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-402/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-402.json)
 
 ## الوصف
 
@@ -3430,6 +3456,7 @@ Post-Training Open Models on Domain Data
 - افتح المقرر: https://sdaiaacademy.github.io/ae-406/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-406/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-406/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-406.json)
 
 ## الوصف
 
@@ -3557,6 +3584,7 @@ AI Assurance, Red Teaming and Governance for Engineering Leads
 - افتح المقرر: https://sdaiaacademy.github.io/ae-407/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-407/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-407/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-407.json)
 
 ## الوصف
 
@@ -3679,6 +3707,7 @@ Multimodal and Speech Systems Engineering
 - افتح المقرر: https://sdaiaacademy.github.io/ae-408/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ae-408/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ae-408/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/AE-408.json)
 
 ## الوصف
 
@@ -3801,6 +3830,7 @@ Statistical Inference by Simulation
 - افتح المقرر: https://sdaiaacademy.github.io/ds-201/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-201/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-201/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-201.json)
 
 ## الوصف
 
@@ -3933,6 +3963,7 @@ Data Acquisition, Preparation and Quality
 - افتح المقرر: https://sdaiaacademy.github.io/ds-202/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-202/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-202/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-202.json)
 
 ## الوصف
 
@@ -4056,6 +4087,7 @@ Exploratory Analysis and Visualisation
 - افتح المقرر: https://sdaiaacademy.github.io/ds-203/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-203/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-203/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-203.json)
 
 ## الوصف
 
@@ -4188,6 +4220,7 @@ Designing and Reading Experiments
 - افتح المقرر: https://sdaiaacademy.github.io/ds-205/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-205/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-205/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-205.json)
 
 ## الوصف
 
@@ -4304,6 +4337,7 @@ Analysis with AI Assistants: Delegate, Verify, Reproduce
 - افتح المقرر: https://sdaiaacademy.github.io/ds-206/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-206/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-206/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-206.json)
 
 ## الوصف
 
@@ -4422,6 +4456,7 @@ Responsible Data Practice in Analytical Work
 - افتح المقرر: https://sdaiaacademy.github.io/ds-207/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-207/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-207/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-207.json)
 
 ## الوصف
 
@@ -4534,6 +4569,7 @@ Regression and Generalised Linear Modelling
 - افتح المقرر: https://sdaiaacademy.github.io/ds-301/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-301/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-301/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-301.json)
 
 ## الوصف
 
@@ -4657,6 +4693,7 @@ Online Experiments and A/B Testing
 - افتح المقرر: https://sdaiaacademy.github.io/ds-302/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-302/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-302/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-302.json)
 
 ## الوصف
 
@@ -4774,6 +4811,7 @@ Causal Inference from Observational Data
 - افتح المقرر: https://sdaiaacademy.github.io/ds-303/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-303/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-303/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-303.json)
 
 ## الوصف
 
@@ -4890,6 +4928,7 @@ Forecasting and Time Series
 - افتح المقرر: https://sdaiaacademy.github.io/ds-304/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-304/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-304/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-304.json)
 
 ## الوصف
 
@@ -5006,6 +5045,7 @@ Uncertainty, Interpretability and Model Validation
 - افتح المقرر: https://sdaiaacademy.github.io/ds-305/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-305/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-305/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-305.json)
 
 ## الوصف
 
@@ -5132,6 +5172,7 @@ Metrics, Semantic Models and Dashboards
 - افتح المقرر: https://sdaiaacademy.github.io/ds-307/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-307/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-307/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-307.json)
 
 ## الوصف
 
@@ -5256,6 +5297,7 @@ Data Storytelling and Decision Briefings
 - افتح المقرر: https://sdaiaacademy.github.io/ds-308/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-308/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-308/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-308.json)
 
 ## الوصف
 
@@ -5362,6 +5404,7 @@ Responsible Data Science: Privacy, Fairness and Documentation
 - افتح المقرر: https://sdaiaacademy.github.io/ds-309/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-309/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-309/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-309.json)
 
 ## الوصف
 
@@ -5487,6 +5530,7 @@ Problem Framing and Analytical Review
 - افتح المقرر: https://sdaiaacademy.github.io/ds-310/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-310/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-310/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-310.json)
 
 ## الوصف
 
@@ -5595,6 +5639,7 @@ Data Quality, Labelling and Pipelines for Analysis
 - افتح المقرر: https://sdaiaacademy.github.io/ds-311/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-311/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-311/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-311.json)
 
 ## الوصف
 
@@ -5716,6 +5761,7 @@ Text and Unstructured Data for Data Science
 - افتح المقرر: https://sdaiaacademy.github.io/ds-306/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-306/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-306/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-306.json)
 
 ## الوصف
 
@@ -5830,6 +5876,7 @@ Bayesian Modelling and Decisions under Uncertainty
 - افتح المقرر: https://sdaiaacademy.github.io/ds-401/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-401/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-401/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-401.json)
 
 ## الوصف
 
@@ -5942,6 +5989,7 @@ Evaluating AI Systems: Statistics, Release Criteria and Evaluation Programmes
 - افتح المقرر: https://sdaiaacademy.github.io/ds-403/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-403/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-403/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-403.json)
 
 ## الوصف
 
@@ -6058,6 +6106,7 @@ Advanced Modelling for Structured Data
 - افتح المقرر: https://sdaiaacademy.github.io/ds-404/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-404/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-404/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-404.json)
 
 ## الوصف
 
@@ -6176,6 +6225,7 @@ Data Preparation at Scale: Contracts, Synthetic Data and Privacy
 - افتح المقرر: https://sdaiaacademy.github.io/ds-405/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-405/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-405/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-405.json)
 
 ## الوصف
 
@@ -6291,6 +6341,7 @@ Measuring the Impact of Data and AI Programmes
 - افتح المقرر: https://sdaiaacademy.github.io/ds-406/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-406/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-406/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-406.json)
 
 ## الوصف
 
@@ -6403,6 +6454,7 @@ Leading Analytical Work: Review, Standards and Stakeholders
 - افتح المقرر: https://sdaiaacademy.github.io/ds-407/
 - المقرر كاملًا في ملف واحد: https://sdaiaacademy.github.io/ds-407/llms-full.txt
 - أسئلة للتدريب: https://sdaiaacademy.github.io/ds-407/practice.html
+- مدخل أذكى X: [JSON](https://sdaiaacademy.github.io/courses/DS-407.json)
 
 ## الوصف
 

@@ -1,0 +1,170 @@
+{
+  "id": "AE-207",
+  "title": {
+    "ar": "الممارسة المسؤولة والآمنة في هندسة الذكاء الاصطناعي",
+    "en": "Responsible and Secure AI Engineering Practice"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الممارسة المسؤولة والآمنة في هندسة الذكاء الاصطناعي، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون بناء تطبيقات على النماذج اللغوية (Language Models) ويعرفون أساسيات حماية البيانات الشخصية، يركز على واجبات حماية البيانات في الرموز البرمجية، ومخاطر تطبيقات النماذج اللغوية وضوابطها، والإنصاف (Fairness) والتوثيق، ليمكّنك من إعداد ملف استخدام مسؤول وأمن لتطبيق وعرض حدوده على أصحاب المصلحة.",
+    "en": "A training program in responsible and secure AI engineering practice. It suits graduates, early-career developers and software engineers who can build applications on language models and know the basics of personal data protection. It focuses on data protection duties in code, the risks and controls of language model applications, and fairness and documentation. It enables you to prepare a responsible-use and security pack for an application and present its limits to stakeholders."
+  },
+  "objectives": [
+    {
+      "ar": "شرح واجب حماية البيانات الشخصية في كل مرحلة من تطبيق قائم على نموذج لغوي",
+      "en": "Explain the personal data duty at each stage of a language model application"
+    },
+    {
+      "ar": "تنفيذ ضوابط البيانات الشخصية واختبارها، من الإخفاء (Masking) إلى الاحتفاظ والحذف",
+      "en": "Implement and test personal data controls, from masking to retention and deletion"
+    },
+    {
+      "ar": "اختبار تطبيق بحالات حقن الأوامر (Prompt Injection) وتسرُّب البيانات وتسجيل ما ينجح منها",
+      "en": "Test an application with prompt injection and data leakage cases, and record which succeed"
+    },
+    {
+      "ar": "تنفيذ ضوابط أساسية، مثل فصل المحتوى غير الموثوق والحد الأدنى من الصلاحيات (Least Privilege) والموافقة البشرية",
+      "en": "Implement basic controls, such as separating untrusted content, least privilege and human approval"
+    },
+    {
+      "ar": "تحليل مخاطر تطبيق، ومنها الإنصاف وتراخيص النماذج، وتوثيقها في سجل مخاطر",
+      "en": "Analyze an application's risks, including fairness and model licenses, and record them in a risk register"
+    },
+    {
+      "ar": "عرض شروط إطلاق تطبيق على أصحاب مصلحة غير تقنيين ببطاقة النظام (System Card)",
+      "en": "Present an application's release conditions to non-technical stakeholders with a system card"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "واجبات البيانات في الرموز البرمجية",
+        "en": "Data Duties in Code"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الواجبات بوصفها اختبارات وحالات إعادة الاعتماد",
+          "en": "Duties as tests, and cases for re-approval"
+        },
+        {
+          "ar": "الاستضافة ونقل البيانات والسجلات",
+          "en": "Hosting, data transfer and logs"
+        },
+        {
+          "ar": "التقليل والإخفاء وتبديل بيانات الهوية (Pseudonymization)",
+          "en": "Minimization, masking and pseudonymization"
+        },
+        {
+          "ar": "طلبات الحقوق والاحتفاظ والحذف",
+          "en": "Rights requests, retention and deletion"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مخاطر تطبيقات النماذج اللغوية",
+        "en": "Risks of Language Model Applications"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قائمة المخاطر القياسية",
+          "en": "A standard risk list"
+        },
+        {
+          "ar": "حقن الأوامر وتسرُّب البيانات",
+          "en": "Prompt injection and data leakage"
+        },
+        {
+          "ar": "الضوابط الأساسية",
+          "en": "Basic controls"
+        },
+        {
+          "ar": "تقدير المخاطر من أدلة الاختبار",
+          "en": "Risk scoring from test evidence"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإنصاف والتوثيق وأصحاب المصلحة",
+        "en": "Fairness, Documentation and Stakeholders"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "معايير الإنصاف والتسميات (Labels) المفقودة والإشراف",
+          "en": "Fairness criteria, missing labels and oversight"
+        },
+        {
+          "ar": "تراخيص النماذج وشروط مقدمي الخدمة",
+          "en": "Model licenses and provider terms"
+        },
+        {
+          "ar": "بطاقات الأنظمة",
+          "en": "System cards"
+        },
+        {
+          "ar": "إيصال الحدود إلى أصحاب المصلحة",
+          "en": "Communicating limits to stakeholders"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف استخدام مسؤول وأمن لتطبيق ذكاء اصطناعي، مع إحاطة لأصحاب المصلحة.",
+        "en": "A project to prepare a responsible-use and security pack for an AI application, with a stakeholder briefing."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 0,
+      "AE5": 0,
+      "AE6": 86,
+      "AE7": 14
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات الممارسة المسؤولة للبيانات وحماية البيانات الشخصية",
+      "en": "The basics of responsible data practice and personal data protection"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

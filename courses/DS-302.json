@@ -1,0 +1,198 @@
+{
+  "id": "DS-302",
+  "title": {
+    "ar": "التجارب عبر الإنترنت واختبارات أ/ب",
+    "en": "Online Experiments and A/B Testing"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في التجارب عبر الإنترنت واختبارات أ/ب (A/B Testing)، يناسب المحللين وعلماء البيانات ممن يجيدون تصميم التجارب وتحليلها، يركز على موثوقية التجارب ومقاييسها، وزيادة دقة التقدير، والمراقبة التتابعية (Sequential Monitoring) والتداخل (Interference)، ليمكّنك من تحليل تجربة على ميزة ذكاء اصطناعي وكتابة توصية بشأن إطلاقها.",
+    "en": "A training program in online experiments and A/B testing. It suits analysts and data scientists who can design and analyze experiments. It focuses on the reliability of experiments and their metrics, raising precision, and sequential monitoring and interference. It enables you to analyze an experiment on an AI feature and write a launch recommendation."
+  },
+  "objectives": [
+    {
+      "ar": "تطبيق التعديل بالانحدار (Regression Adjustment) ببيانات ما قبل التجربة وعرض الوفر في حجم العينة",
+      "en": "Apply regression adjustment with pre-experiment data, and report the sample-size saving"
+    },
+    {
+      "ar": "حساب نطاقات الثقة لمقاييس النسب بطريقة دلتا (Delta Method) وبوتستراب (Bootstrap)",
+      "en": "Compute confidence intervals for ratio metrics with the delta method and the bootstrap"
+    },
+    {
+      "ar": "تنفيذ اختبارات تتابعية وقياس معدلات إيجابياتها الكاذبة تحت المراقبة اليومية",
+      "en": "Implement sequential tests and measure their false-positive rates under daily monitoring"
+    },
+    {
+      "ar": "تصميم المقاييس والقوة الإحصائية (Statistical Power) وقاعدة القرار لإطلاق ميزة ذكاء اصطناعي",
+      "en": "Design the metrics, statistical power and decision rule for launching an AI feature"
+    },
+    {
+      "ar": "تشخيص التداخل في اختبار على منصة سوق وتصميم بديل بالتبديل الزمني (Switchback)",
+      "en": "Diagnose interference in a marketplace test and design a switchback alternative"
+    },
+    {
+      "ar": "مراجعة تقارير التجارب واتخاذ قرار بالإطلاق أو التكرار أو الإيقاف",
+      "en": "Review experiment write-ups and decide to launch, iterate or stop"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التجارب الموثوقة",
+        "en": "Trustworthy Experiments"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التخصيص والتعرض والتفعيل",
+          "en": "Assignment, exposure and triggering"
+        },
+        {
+          "ar": "عدم تطابق نسب العينة (Sample Ratio Mismatch) واختبارات أ/أ",
+          "en": "Sample ratio mismatch and A/A tests"
+        },
+        {
+          "ar": "مقاييس ميزات الذكاء الاصطناعي",
+          "en": "Metrics for AI features"
+        },
+        {
+          "ar": "حجم الاختبار للمقاييس ثقيلة الذيل (Heavy-Tailed)",
+          "en": "Test size for heavy-tailed metrics"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "دقة التقدير",
+        "en": "Precision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التباين والتوزيعات ثقيلة الذيل",
+          "en": "Variance and heavy tails"
+        },
+        {
+          "ar": "التعديل بالانحدار",
+          "en": "Regression adjustment"
+        },
+        {
+          "ar": "مقاييس النسب",
+          "en": "Ratio metrics"
+        },
+        {
+          "ar": "التقسيم الطبقي (Stratification)",
+          "en": "Stratification"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المراقبة والتداخل",
+        "en": "Monitoring and Interference"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التصاميم التتابعية الجماعية (Group Sequential Designs)",
+          "en": "Group sequential designs"
+        },
+        {
+          "ar": "الاختبارات الصالحة في كل وقت (Always-Valid Tests)",
+          "en": "Always-valid tests"
+        },
+        {
+          "ar": "التداخل في منصات السوق",
+          "en": "Interference in marketplaces"
+        },
+        {
+          "ar": "تصاميم التبديل الزمني",
+          "en": "Switchback designs"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "القرار والمراجعة",
+        "en": "Decision and Review"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اختبار ميزات الذكاء الاصطناعي",
+          "en": "Testing AI features"
+        },
+        {
+          "ar": "تعدد المقاييس والشرائح",
+          "en": "Many metrics and segments"
+        },
+        {
+          "ar": "كتابة التوصية",
+          "en": "Writing the recommendation"
+        },
+        {
+          "ar": "لجنة المراجعة",
+          "en": "The review board"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتصميم تجربة على ميزة ذكاء اصطناعي وتحليلها، مع مناقشته أمام لجنة مراجعة.",
+        "en": "A project to design and analyze an experiment on an AI feature, with a defense before a review board."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 23,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 63,
+      "DS5": 10,
+      "DS6": 0,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تصميم التجارب وتحليل نتائجها",
+      "en": "Designing experiments and analyzing their results"
+    },
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "كتابة استعلامات SQL بالربط ودوال النافذة (Window Functions) على سجلات الأحداث",
+      "en": "Writing SQL with joins and window functions over event logs"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

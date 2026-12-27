@@ -1,0 +1,162 @@
+{
+  "id": "FN-106",
+  "title": {
+    "ar": "الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة",
+    "en": "Responsible Data and AI Practice in the Kingdom"
+  },
+  "field": "data_management_governance",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن يعرفون أساسيات البرمجة بلغة بايثون وعمل النماذج اللغوية (Language Models)، يركز على حماية البيانات الشخصية، وتصنيف البيانات ومشاركتها، والأخلاقيات وإدارة المخاطر، ليمكّنك من توثيق بناء مسؤول لتطبيق ذكاء اصطناعي واختباره وفق الأنظمة والسياسات الوطنية، ويؤهلك لبرنامج الممارسة المسؤولة للبيانات في العمل التحليلي.",
+    "en": "A training program in responsible data and AI practice in the Kingdom. It suits graduates and career changers who know the basics of Python programming and how language models work. It focuses on personal data protection, data classification and sharing, and ethics and risk management. It enables you to document and test a responsible build of an AI application against national laws and policies, and qualifies you for the Responsible Data Practice in Analytical Work program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح التزامات نظام حماية البيانات الشخصية (PDPL) التي تحكم بناء تطبيق",
+      "en": "Explain the obligations of the Personal Data Protection Law (PDPL) that govern building an application"
+    },
+    {
+      "ar": "التمييز بين ما تحسمه سياسات تصنيف البيانات ومشاركتها والبيانات المفتوحة ومبادئ الذكاء الاصطناعي التوليدي",
+      "en": "Distinguish what the data classification, data sharing and open data policies and the generative AI guidelines each decide"
+    },
+    {
+      "ar": "تصنيف البيانات وفق المستويات الوطنية الأربعة وتحديد ما يجوز إرساله إلى نموذج خارجي",
+      "en": "Classify data under the four national levels and decide what may go to an external model"
+    },
+    {
+      "ar": "تطبيق تقليل البيانات (Data Minimization) وتبديل بيانات الهوية (Pseudonymization) واختبار إمكانية إعادة تحديد الهوية",
+      "en": "Apply data minimization and pseudonymization, and test whether people can be re-identified"
+    },
+    {
+      "ar": "إعداد تقييم للمخاطر وفق مراحل الإطار الوطني لإدارة المخاطر",
+      "en": "Prepare a risk assessment that follows the phases of the national risk framework"
+    },
+    {
+      "ar": "اختبار مساعد ذكي من حيث الإنصاف والشفافية والمراجعة البشرية وصياغة نص الإفصاح",
+      "en": "Test an AI assistant for fairness, transparency and human review, and draft its disclosure"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "البيانات الشخصية والنظام",
+        "en": "Personal Data and the Law"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مسارات تدفق البيانات الشخصية",
+          "en": "Personal data flows"
+        },
+        {
+          "ar": "الأساس النظامي وتقليل البيانات",
+          "en": "Lawful basis and minimization"
+        },
+        {
+          "ar": "تبديل بيانات الهوية وحدوده",
+          "en": "Pseudonymization and its limits"
+        },
+        {
+          "ar": "الحقوق والاحتفاظ وحوادث التسرب",
+          "en": "Rights, retention and breaches"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التصنيف والمشاركة والإرسال",
+        "en": "Classification, Sharing and Sending"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مستويات تصنيف البيانات",
+          "en": "Data classification levels"
+        },
+        {
+          "ar": "البيانات المسموح بإرسالها إلى نموذج خارجي",
+          "en": "Data that may reach an external model"
+        },
+        {
+          "ar": "مشاركة البيانات مع جهة أخرى",
+          "en": "Data sharing with another entity"
+        },
+        {
+          "ar": "تراخيص البيانات وتتبع المنشأ (Provenance)",
+          "en": "Data licenses and provenance"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الأخلاقيات والمخاطر في التطبيق",
+        "en": "Ethics and Risk in Practice"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تحويل المبادئ إلى اختبارات",
+          "en": "Turning principles into tests"
+        },
+        {
+          "ar": "اختبار المساعد",
+          "en": "Assistant testing"
+        },
+        {
+          "ar": "مستوى المخاطر وسجل المخاطر",
+          "en": "Risk tier and risk register"
+        },
+        {
+          "ar": "الإفصاح والمراجعة البشرية",
+          "en": "Disclosure and human review"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف بناء مسؤول لتطبيق ذكاء اصطناعي، يشمل السجلات والاختبارات والإفصاح، مع مناقشته.",
+        "en": "A project to prepare a responsible build pack for an AI application, with registers, tests and a disclosure, and a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "أساسيات عمل تعلم الآلة والنماذج اللغوية",
+      "en": "The basics of how machine learning and language models work"
+    },
+    {
+      "ar": "قراءة برنامج قصير يستدعي واجهة برمجة تطبيقات (API)",
+      "en": "Reading a short program that calls an API"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

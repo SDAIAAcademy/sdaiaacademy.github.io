@@ -1,0 +1,174 @@
+{
+  "id": "DS-206",
+  "title": {
+    "ar": "تحليل البيانات مع المساعدات الذكية: التفويض والتحقق وقابلية إعادة الإنتاج",
+    "en": "Analysis with AI Assistants: Delegate, Verify, Reproduce"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تحليل البيانات مع مساعدات الذكاء الاصطناعي، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يجيدون تحليل البيانات بلغة SQL وأطر البيانات (Dataframes) دون مساعدة، يركز على تفويض خطوات التحليل، والتحقق من النتائج، وقابلية إعادة الإنتاج (Reproducibility) والإفصاح، ليمكّنك من تسليم تحليل منجز بمساعدة الذكاء الاصطناعي يستطيع الآخرون تدقيقه وإعادة تشغيله.",
+    "en": "A training program in data analysis with AI assistants. It suits graduates, early-career analysts and analysts moving into data science who can analyze data with SQL and dataframes without assistance. It focuses on delegating analysis steps, verifying results, and reproducibility and disclosure. It enables you to deliver an AI-assisted analysis that others can audit and rerun."
+  },
+  "objectives": [
+    {
+      "ar": "تحديد خطوات التحليل المناسبة للتفويض وما يحتاج إلى حكم بشري",
+      "en": "Identify which analysis steps suit delegation and which need human judgment"
+    },
+    {
+      "ar": "إعداد موجز تفويض بالسؤال والبيانات والقيود وفحوص القبول",
+      "en": "Prepare a delegation brief with the question, data, constraints and acceptance checks"
+    },
+    {
+      "ar": "اختبار التحليلات بحالات معروفة النتائج وإعادة حساب الأرقام بطريقة أخرى",
+      "en": "Test analyses on cases with known results, and recompute the numbers another way"
+    },
+    {
+      "ar": "قياس التفاوت بين مرات التشغيل بتكرار الطلب نفسه",
+      "en": "Measure run-to-run variability by repeating the same request"
+    },
+    {
+      "ar": "توجيه كل جدول إلى مساعد معتمد يناسب سريته قبل خروج أي طلب",
+      "en": "Route each table to an approved assistant that suits its confidentiality before any request leaves"
+    },
+    {
+      "ar": "إعداد حزمة تحليل بسجلات التشغيل والمدخلات المجمّدة وملاحظات التحقق",
+      "en": "Prepare an analysis package with run logs, frozen inputs and verification notes"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التفويض",
+        "en": "Delegation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أخطاء المساعدات في التحليل",
+          "en": "Assistants' mistakes in analysis"
+        },
+        {
+          "ar": "المفاضلة بين التفويض والمساعدة والاحتفاظ",
+          "en": "Delegating, assisting or keeping a step"
+        },
+        {
+          "ar": "موجز التفويض",
+          "en": "The delegation brief"
+        },
+        {
+          "ar": "ملفات السياق للمشروع",
+          "en": "Context files for a project"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التحقق",
+        "en": "Verification"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "إعادة الحساب بطريقة أخرى",
+          "en": "Recomputing another way"
+        },
+        {
+          "ar": "عمليات الربط والتصفية والمقامات",
+          "en": "Joins, filters and denominators"
+        },
+        {
+          "ar": "الرسوم البيانية والنصوص",
+          "en": "Charts and words"
+        },
+        {
+          "ar": "تكرار السؤال",
+          "en": "Asking the question twice"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إعادة الإنتاج والإفصاح",
+        "en": "Reproduction and Disclosure"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المساعدات المعتمدة للبيانات السرية",
+          "en": "Approved assistants for confidential data"
+        },
+        {
+          "ar": "المدخلات المجمّدة وسجلات التشغيل",
+          "en": "Frozen inputs and run logs"
+        },
+        {
+          "ar": "إعادة التشغيل لدى محلل آخر",
+          "en": "A rerun by another analyst"
+        },
+        {
+          "ar": "الإفصاح عن المساعدة",
+          "en": "Disclosure of assistance"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإنجاز تحليل بمساعدة الذكاء الاصطناعي لسؤال جديد والتحقق منه وإعادة تشغيله لدى محلل آخر.",
+        "en": "A project to complete an AI-assisted analysis of a new question, verify it and have another analyst rerun it."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 5,
+      "DS3": 0,
+      "DS4": 26,
+      "DS5": 7,
+      "DS6": 17,
+      "DS7": 45
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and group-by queries"
+    },
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة للبيانات وحماية البيانات الشخصية",
+      "en": "The basics of responsible data practice and personal data protection"
+    },
+    {
+      "ar": "إنجاز تحليل كامل من الجدول الخام إلى الرسم البياني",
+      "en": "Completing a full analysis, from raw table to chart"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

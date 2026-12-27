@@ -1,0 +1,202 @@
+{
+  "id": "AE-204",
+  "title": {
+    "ar": "هندسة البرمجيات والتكامل لخدمات الذكاء الاصطناعي",
+    "en": "Software Engineering and Integration for AI Services"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة البرمجيات والتكامل لخدمات الذكاء الاصطناعي، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون بناء تطبيقات على النماذج اللغوية (Language Models) والعمل بأداة Git، يركز على اختبار الرموز البرمجية المولَّدة ومراجعتها، وعقود الواجهات والمهل وإعادة المحاولة، والعمل تحت الانقطاع والحمل، ليمكّنك من تقوية تكامل يعتمد على نموذج وتغيير خدمته العاملة بأمان.",
+    "en": "A training program in software engineering and integration for AI services. It suits graduates, early-career developers and software engineers who can build applications on language models and work with Git. It focuses on testing and reviewing generated code, interface contracts, deadlines and retries, and working through outages and load. It enables you to harden a model-backed integration and change its live service safely."
+  },
+  "objectives": [
+    {
+      "ar": "تحليل قاعدة رموز برمجية غير مألوفة لتحديد سبب اختبار فاشل",
+      "en": "Analyze an unfamiliar code base to locate the cause of a failing test"
+    },
+    {
+      "ar": "التحقق من تغييرات وكيل البرمجة (Coding Agent) باختبارات القبول والمراجعة والفحوص الأمنية",
+      "en": "Verify a coding agent's changes with acceptance tests, review and security scans"
+    },
+    {
+      "ar": "تنفيذ عقد HTTP لنقطة نهاية (Endpoint) تتحقق من مخرجات النموذج قبل كتابتها",
+      "en": "Implement the HTTP contract of an endpoint that validates model output before writing it"
+    },
+    {
+      "ar": "تنفيذ المهل النهائية وإعادة المحاولة مع التراجع الأسي (Exponential Backoff) وحساب الحمل الناتج عنها",
+      "en": "Implement deadlines and retries with exponential backoff, and calculate the load they add"
+    },
+    {
+      "ar": "اختيار آليات تُبقي الخدمة عاملة تحت الانقطاع والحمل وقياسها",
+      "en": "Choose and measure the mechanisms that keep a service working under outages and load"
+    },
+    {
+      "ar": "تغيير خدمة عاملة بأمان بالتكامل المستمر (Continuous Integration) وفحوص العقد والتراجع",
+      "en": "Change a live service safely with continuous integration, contract checks and rollback"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "القراءة والاختبار والمراجعة والتأمين",
+        "en": "Reading, Testing, Review and Security"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قراءة الرموز البرمجية يدويًا",
+          "en": "Reading code by hand"
+        },
+        {
+          "ar": "الاختبارات بوصفها العقد",
+          "en": "Tests as the contract"
+        },
+        {
+          "ar": "مراجعة الرموز البرمجية المولَّدة بحسب المخاطر",
+          "en": "Risk-based review of generated code"
+        },
+        {
+          "ar": "تأمين الرموز البرمجية المولَّدة",
+          "en": "Securing generated code"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العقود والمهل وإعادة المحاولة",
+        "en": "Contracts, Deadlines and Retries"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "عقود HTTP ودلالات رموز الحالة",
+          "en": "HTTP contracts and status semantics"
+        },
+        {
+          "ar": "التحقق من مخرجات النموذج قبل كتابتها",
+          "en": "Validation of model output before it is written"
+        },
+        {
+          "ar": "المهل النهائية ومهل الانتظار والإلغاء",
+          "en": "Deadlines, timeouts and cancellation"
+        },
+        {
+          "ar": "إعادة المحاولة وميزانياتها",
+          "en": "Retries and retry budgets"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الانقطاعات والحمل والإعدادات",
+        "en": "Outages, Load and Configuration"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قوائم الانتظار والمهام غير المتزامنة",
+          "en": "Queues and asynchronous jobs"
+        },
+        {
+          "ar": "المعالجة في حُزم وحدود معدل الاستخدام (Rate Limits)",
+          "en": "Batch endpoints and rate limits"
+        },
+        {
+          "ar": "التخزين المؤقت (Caching) والبث المتدفق (Streaming)",
+          "en": "Caching and streaming"
+        },
+        {
+          "ar": "الإعدادات والأسرار وقت التشغيل",
+          "en": "Configuration and secrets at run time"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تغيير خدمة عاملة بأمان",
+        "en": "Changing a Live Service Safely"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "فحوص العقد على النموذج المستضاف",
+          "en": "Contract checks against the hosted model"
+        },
+        {
+          "ar": "التكامل المستمر بوصفه بوابة",
+          "en": "Continuous integration as the gate"
+        },
+        {
+          "ar": "الترحيل خلف واجهة توجيه (Facade)",
+          "en": "Migration behind a facade"
+        },
+        {
+          "ar": "التراجع ثم التصحيح عند خطأ في الإنتاج",
+          "en": "Rollback, then debugging, for a production error"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتقوية تكامل واحد يعتمد على نموذج وقياسه قبل التغيير وبعده، مع مناقشته مباشرة.",
+        "en": "A project to harden one model-backed integration and measure it before and after, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 52,
+      "AE4": 27,
+      "AE5": 6,
+      "AE6": 9,
+      "AE7": 6
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "استخدام سطر الأوامر وGit",
+      "en": "Using the command line and Git"
+    },
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "كتابة الاختبارات بلغة بايثون وقراءتها",
+      "en": "Reading and writing Python tests"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

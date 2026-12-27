@@ -1,0 +1,198 @@
+{
+  "id": "AE-406",
+  "title": {
+    "ar": "التدريب اللاحق للنماذج المفتوحة على بيانات المجال",
+    "en": "Post-Training Open Models on Domain Data"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في التدريب اللاحق (Post-Training) للنماذج المفتوحة على بيانات المجال، يناسب المهندسين ممن يجيدون تكييف النماذج بالمُكيِّفات (Adapters) وتقييمها، يركز على إعداد خلطات البيانات، والضبط الموجَّه (Supervised Tuning) والتفضيلات والمكافآت، والتقطير (Distillation) وقرار الإطلاق، ليمكّنك من تدريب نموذج صغير على مهمة في مجال محدد واتخاذ قرار بشأن إطلاقه.",
+    "en": "A training program in post-training open models on domain data. It suits engineers who can adapt models with adapters and evaluate them. It focuses on preparing data mixtures, supervised tuning, preferences and rewards, and distillation and the release decision. It enables you to train a small model on a task in a specific domain and decide on its release."
+  },
+  "objectives": [
+    {
+      "ar": "تحديد الحاجة إلى التدريب اللاحق واختيار الأسلوب المناسب للمهمة",
+      "en": "Decide whether post-training is justified and which method fits the task"
+    },
+    {
+      "ar": "بناء خلطة بيانات متحقق منها من حيث الترخيص والتكرار والتسرُّب (Leakage)",
+      "en": "Build a data mixture checked for licenses, duplicates and leakage"
+    },
+    {
+      "ar": "تهيئة التدريب على نطاق واسع ضمن ميزانية محددة لذاكرة المسرِّع (Accelerator)",
+      "en": "Configure training at scale within a set accelerator memory budget"
+    },
+    {
+      "ar": "تدريب نموذج ببيانات التفضيل أو المكافآت القابلة للتحقق وتشخيص التحايل على المكافأة (Reward Hacking)",
+      "en": "Train a model with preference data or verifiable rewards, and diagnose reward hacking"
+    },
+    {
+      "ar": "بناء نموذج صغير بالتقطير يحقق هدفًا للتأخير (Latency) والتكلفة",
+      "en": "Build a small model by distillation that meets a latency and cost target"
+    },
+    {
+      "ar": "تقييم النموذج مقارنةً بنموذجه الأساسي في المهمة والسلامة واللهجات العربية واتخاذ قرار بشأن إطلاقه",
+      "en": "Evaluate the model against its base on the task, safety and Arabic dialects, and decide on its release"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "البيانات تحدد النتيجة",
+        "en": "Data Decides the Result"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المفاضلة بين التدريب اللاحق والأوامر والاسترجاع",
+          "en": "Post-training versus prompting and retrieval"
+        },
+        {
+          "ar": "خلطات البيانات لتجنب النسيان (Forgetting)",
+          "en": "Data mixtures against forgetting"
+        },
+        {
+          "ar": "البيانات المصطنعة (Synthetic Data): الصحة والتغطية",
+          "en": "Synthetic data: correctness and coverage"
+        },
+        {
+          "ar": "حساب الذاكرة والحوسبة",
+          "en": "Memory and compute accounting"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الضبط الموجَّه على نطاق واسع",
+        "en": "Supervised Tuning at Scale"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مواصلة التدريب على نصوص المجال",
+          "en": "Continued training on domain text"
+        },
+        {
+          "ar": "منحنيات التعلم (Learning Curves) وكمية البيانات",
+          "en": "Learning curves and the amount of data"
+        },
+        {
+          "ar": "السلامة بعد الضبط والإفراط في الرفض",
+          "en": "Safety after tuning and over-refusals"
+        },
+        {
+          "ar": "التوسع إلى عدة وحدات معالجة رسوميات (GPUs)",
+          "en": "Scaling out to several GPUs"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التفضيلات والمكافآت",
+        "en": "Preferences and Rewards"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "بيانات التفضيل من تعديلات الخبراء",
+          "en": "Preference data from expert edits"
+        },
+        {
+          "ar": "تحسين التفضيل المباشر (Direct Preference Optimization)",
+          "en": "Direct preference optimization"
+        },
+        {
+          "ar": "المكافآت القابلة للتحقق",
+          "en": "Verifiable rewards"
+        },
+        {
+          "ar": "التحايل على المكافأة",
+          "en": "Reward hacking"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التقطير وآثار التنفيذ (Traces) والقرار",
+        "en": "Distillation, Traces and the Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التقطير على مستوى الوحدة (Token)",
+          "en": "Token-level distillation"
+        },
+        {
+          "ar": "التدريب على آثار تنفيذ الوكلاء",
+          "en": "Training on agent traces"
+        },
+        {
+          "ar": "دمج مُكيِّفات المهام",
+          "en": "Merging of task adapters"
+        },
+        {
+          "ar": "قرار إطلاق النموذج",
+          "en": "The model release decision"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتدريب نموذج صغير لمهمة واحدة وتقييمه مقارنةً بنموذجه الأساسي، مع مناقشته مباشرة.",
+        "en": "A project to train a small model for one task and evaluate it against its base, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 25,
+      "AE2": 59,
+      "AE3": 0,
+      "AE4": 0,
+      "AE5": 10,
+      "AE6": 4,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "ضبط النماذج ضبطًا دقيقًا وتقييمها مقارنةً بنموذجها الأساسي",
+      "en": "Fine-tuning models and evaluating them against their base"
+    },
+    {
+      "ar": "تقييم تطبيقات النماذج اللغوية",
+      "en": "Evaluating language model applications"
+    },
+    {
+      "ar": "كتابة حلقة تدريب في إطار عمل للتعلُّم العميق (Deep Learning) وتصحيح أخطائها",
+      "en": "Writing and debugging a training loop in a deep learning framework"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "DS-407",
+  "title": {
+    "ar": "قيادة العمل التحليلي: المراجعة والمعايير وأصحاب المصلحة",
+    "en": "Leading Analytical Work: Review, Standards and Stakeholders"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في قيادة العمل التحليلي، يناسب علماء البيانات ممن يجيدون مراجعة التحليلات وصياغة مشكلاتها والعمل مع مساعدات الذكاء الاصطناعي، يركز على وضع معيار لضمان الجودة (Quality Assurance)، ومراجعة التحليلات وتطوير المحللين، والتفاوض مع رعاة التحليل، ليمكّنك من قيادة ضمان الجودة لتحليل عالي المخاطر من المعيار إلى الإجازة النهائية.",
+    "en": "A training program in leading analytical work. It suits data scientists who can review and frame analyses, and work with AI assistants. It focuses on setting a quality assurance standard, reviewing analyses and developing analysts, and negotiating with sponsors. It enables you to lead quality assurance for a high-risk analysis, from the standard to final sign-off."
+  },
+  "objectives": [
+    {
+      "ar": "تصميم معيار لضمان جودة العمل التحليلي يتناسب مع المخاطر",
+      "en": "Design a quality assurance standard for analytical work that is proportionate to risk"
+    },
+    {
+      "ar": "مراجعة تحليلات الآخرين وترتيب الملاحظات بحسب أثرها في القرار",
+      "en": "Review others' analyses and rank findings by their effect on the decision"
+    },
+    {
+      "ar": "تصميم قواعد للتحليل المنجز بمساعدة الذكاء الاصطناعي وتخطيط طاقة التحقق اللازمة لها",
+      "en": "Design rules for AI-assisted analysis and plan the verification capacity they need"
+    },
+    {
+      "ar": "إعداد تغذية راجعة وخطة تطوير لمحلل من نتائج المراجعة",
+      "en": "Prepare feedback and a development plan for an analyst from review findings"
+    },
+    {
+      "ar": "قيادة تفاوض مع راعي التحليل على النطاق والموعد النهائي وتوثيقه",
+      "en": "Lead a negotiation with a sponsor on scope and deadline, and record it"
+    },
+    {
+      "ar": "تحديد كيفية الاستجابة للضغط من أجل تغيير نتيجة أو حجبها",
+      "en": "Decide how to respond to pressure to change or suppress a finding"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "وضع المعيار",
+        "en": "Setting the Standard"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "ضمان يتناسب مع المخاطر",
+          "en": "Assurance proportionate to risk"
+        },
+        {
+          "ar": "أتمتة الخطوات اليدوية المعرّضة للأخطاء",
+          "en": "Automation of error-prone manual steps"
+        },
+        {
+          "ar": "قابلية إعادة الإنتاج (Reproducibility) قاعدةً للفريق",
+          "en": "Reproducibility as a team rule"
+        },
+        {
+          "ar": "قواعد التحليل بمساعدة الذكاء الاصطناعي",
+          "en": "Rules for AI-assisted analysis"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المراجعة والتطوير",
+        "en": "Review and Development"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "معايرة المراجعين (Reviewer Calibration)",
+          "en": "Reviewer calibration"
+        },
+        {
+          "ar": "طاقة التحقق للعمل المنجز بالمساعدات",
+          "en": "Verification capacity for assisted work"
+        },
+        {
+          "ar": "تغذية راجعة تبني المهارة",
+          "en": "Feedback that builds skill"
+        },
+        {
+          "ar": "طاقة المراجعة والإرشاد",
+          "en": "Review capacity and mentoring"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العمل مع رعاة التحليل",
+        "en": "Working with Sponsors"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النطاق والموعد النهائي",
+          "en": "Scope and deadline"
+        },
+        {
+          "ar": "التعريفات المتفق عليها والأساليب الجديدة",
+          "en": "Agreed definitions and new methods"
+        },
+        {
+          "ar": "الضغط على نتيجة",
+          "en": "Pressure on a finding"
+        },
+        {
+          "ar": "الإبلاغ عن الجودة وتصحيح الأخطاء",
+          "en": "Quality reporting and error correction"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف ضمان جودة لتحليل عالي المخاطر، مع إدارة اجتماع مراجعة.",
+        "en": "A project to prepare a quality assurance pack for a high-risk analysis and chair a review meeting."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 7,
+      "DS6": 7,
+      "DS7": 86
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "صياغة المشكلات التحليلية ومراجعة التحليلات",
+      "en": "Framing analytical problems and reviewing analyses"
+    },
+    {
+      "ar": "التحقق من التحليلات المنجزة بمساعدة الذكاء الاصطناعي",
+      "en": "Verifying AI-assisted analyses"
+    },
+    {
+      "ar": "تعريف المقاييس وبناء لوحات المعلومات",
+      "en": "Defining metrics and building dashboards"
+    },
+    {
+      "ar": "استخدام التحكم في الإصدارات (Version Control) للرموز البرمجية للتحليل",
+      "en": "Using version control for analysis code"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

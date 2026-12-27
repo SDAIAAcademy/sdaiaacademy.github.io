@@ -1,0 +1,202 @@
+{
+  "id": "AE-202",
+  "title": {
+    "ar": "أساسيات التعلّم العميق والذكاء الاصطناعي التوليدي",
+    "en": "Deep Learning and Generative AI Fundamentals"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في أساسيات التعلُّم العميق (Deep Learning) والذكاء الاصطناعي التوليدي (Generative AI)، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون تدريب نماذج تعلم الآلة وتقييمها، يركز على تدريب الشبكات العصبية (Neural Networks)، والتعلُّم المنقول (Transfer Learning)، والمحوِّلات (Transformers) والتضمينات (Embeddings) وتوليد النصوص، ليمكّنك من بناء نموذج صغير لحالة استخدام واحدة ومقارنته ببديل أبسط، ويؤهلك لبرنامج أنظمة تعلم الآلة على جهاز واحد.",
+    "en": "A training program in the fundamentals of deep learning and generative AI. It suits graduates, early-career developers and software engineers who can train and evaluate machine learning models. It focuses on training neural networks, transfer learning, and transformers, embeddings and text generation. It enables you to build a small model for one use case and compare it with a simpler alternative, and qualifies you for the Machine Learning Systems on One Machine program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح تحويل المحوِّل للوحدات (Tokens) المدخلة إلى احتمالات للوحدة التالية",
+      "en": "Explain how a transformer turns input tokens into next-token probabilities"
+    },
+    {
+      "ar": "تنفيذ حلقة تدريب (Training Loop) لشبكة صغيرة وتصحيح أخطائها",
+      "en": "Implement a training loop for a small network and debug it"
+    },
+    {
+      "ar": "تكييف نموذج صور مُدرَّب سابقًا (Pretrained) ببيانات قليلة وقياس التحسن",
+      "en": "Adapt a pretrained image model with little data and measure the improvement"
+    },
+    {
+      "ar": "بناء بحث دلالي (Semantic Search) ثنائي اللغة بتضمينات الجمل واختباره",
+      "en": "Build and test a bilingual semantic search with sentence embeddings"
+    },
+    {
+      "ar": "قياس أثر درجة العشوائية (Temperature) وأساليب أخذ العينات في مخرجات نموذج لغوي",
+      "en": "Measure how temperature and sampling methods change a language model's outputs"
+    },
+    {
+      "ar": "اختيار رأس المخرجات ودالة الخسارة (Loss Function) وحد القرار لكل نوع من الأهداف",
+      "en": "Choose the output head, loss function and decision threshold for each kind of target"
+    },
+    {
+      "ar": "تقييم عائلات النماذج من حيث الجودة والحجم والتأخير (Latency) والترخيص والتكلفة",
+      "en": "Evaluate model families on quality, size, latency, license and cost"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التينسرات (Tensors) والتدريب",
+        "en": "Tensors and Training"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التينسرات والأشكال والتدرجات",
+          "en": "Tensors, shapes and gradients"
+        },
+        {
+          "ar": "كتابة حلقة التدريب",
+          "en": "Writing the training loop"
+        },
+        {
+          "ar": "معدلات التعلم والحُزم والضبط (Regularization)",
+          "en": "Learning rates, batches and regularization"
+        },
+        {
+          "ar": "تشخيص إخفاق التدريب",
+          "en": "Diagnosis of failed training"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الرؤية والتعلُّم المنقول",
+        "en": "Vision and Transfer"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الترشيح (Convolution) وما يكتشفه",
+          "en": "Convolutions and what they detect"
+        },
+        {
+          "ar": "الشبكات الأساسية المُدرَّبة سابقًا",
+          "en": "Pretrained backbones"
+        },
+        {
+          "ar": "الضبط الدقيق (Fine-Tuning) ببيانات قليلة",
+          "en": "Fine-tuning with little data"
+        },
+        {
+          "ar": "تقييم نموذج عميق",
+          "en": "Evaluation of a deep model"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المحوِّلات والتضمينات",
+        "en": "Transformers and Embeddings"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الوحدات في النص العربي",
+          "en": "Tokens in Arabic text"
+        },
+        {
+          "ar": "آلية الانتباه (Attention) خطوة بخطوة",
+          "en": "Attention step by step"
+        },
+        {
+          "ar": "تضمينات الجمل",
+          "en": "Sentence embeddings"
+        },
+        {
+          "ar": "البحث متعدد اللغات وإخفاقاته",
+          "en": "Multilingual search and its failures"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوليد واختيار النموذج",
+        "en": "Generation and Model Choice"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "آليات أخذ العينات",
+          "en": "Sampling mechanics"
+        },
+        {
+          "ar": "النماذج الأساسية والمساعدات المبنية عليها",
+          "en": "Base models and the assistants built on them"
+        },
+        {
+          "ar": "رؤوس المخرجات ودوال الخسارة وحدود القرار",
+          "en": "Output heads, losses and thresholds"
+        },
+        {
+          "ar": "اختيار عائلة النماذج",
+          "en": "Choice of a model family"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء نموذج صغير لحالة استخدام واحدة وقياس أدائه، مع مناقشته مباشرة.",
+        "en": "A project to build a small model for one use case and measure its performance, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 11,
+      "AE2": 75,
+      "AE3": 0,
+      "AE4": 0,
+      "AE5": 6,
+      "AE6": 4,
+      "AE7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "أساسيات الجبر الخطي والتفاضل والاحتمال",
+      "en": "The basics of linear algebra, calculus and probability"
+    },
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

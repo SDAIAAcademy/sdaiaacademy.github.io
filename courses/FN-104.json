@@ -1,0 +1,182 @@
+{
+  "id": "FN-104",
+  "title": {
+    "ar": "لغة SQL ومعالجة البيانات وتجهيزها",
+    "en": "SQL and Data Wrangling"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في لغة SQL ومعالجة البيانات وتجهيزها، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن يجيدون كتابة دوال بلغة بايثون تقرأ الملفات، يركز على استعلامات SQL ودوال النافذة (Window Functions)، وتجهيز البيانات بأطر البيانات (Dataframes)، والتحقق من صحة البيانات (Data Validation)، ليمكّنك من إعداد جدول جاهز للتحليل من بيانات خام والإجابة به عن أسئلة تشغيلية.",
+    "en": "A training program in SQL and data wrangling. It suits graduates and career changers who can write Python functions that read files. It focuses on SQL queries and window functions, preparing data with dataframes, and data validation. It enables you to prepare an analysis-ready table from raw data and answer operational questions with it."
+  },
+  "objectives": [
+    {
+      "ar": "تحديد مستوى التفصيل (Grain) والمفاتيح في كل جدول وتوقع عدد صفوف الربط قبل تشغيله",
+      "en": "Identify each table's grain and keys, and predict a join's row count before running it"
+    },
+    {
+      "ar": "كتابة استعلامات SQL بالربط والتجميع ودوال النافذة تجيب عن أسئلة تشغيلية",
+      "en": "Write SQL queries with joins, grouping and window functions that answer operational questions"
+    },
+    {
+      "ar": "إعداد جدول جاهز للتحليل بمعالجة الأنواع والقيم المفقودة والتكرار والتواريخ",
+      "en": "Prepare an analysis-ready table by handling types, missing values, duplicates and dates"
+    },
+    {
+      "ar": "تطبيق تسوية النصوص العربية (Text Normalization) لمطابقة العملاء بين نظامين",
+      "en": "Apply Arabic text normalization to match customers between two systems"
+    },
+    {
+      "ar": "تهيئة فحوص للمخطط والجودة ترفض الحزمة المعيبة أو تعزلها مع بيان السبب",
+      "en": "Configure schema and quality checks that reject or quarantine a bad batch with a reason"
+    },
+    {
+      "ar": "مقارنة صيغ الملفات من حيث الحجم وسرعة القراءة والأنواع المحفوظة",
+      "en": "Compare file formats by size, read speed and types preserved"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الاستعلام بعناية",
+        "en": "Querying with Care"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مستوى التفصيل والمفاتيح وعلاقات التعدد (Cardinality)",
+          "en": "Grain, keys and cardinality"
+        },
+        {
+          "ar": "التصفية والقيم الفارغة",
+          "en": "Filters and null values"
+        },
+        {
+          "ar": "عمليات ربط دون تكرار العدّ",
+          "en": "Joins without double counting"
+        },
+        {
+          "ar": "التجميع وتعابير الجداول المشتركة (Common Table Expressions)",
+          "en": "Grouping and common table expressions"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "دوال النافذة والفحوص",
+        "en": "Window Functions and Checks"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الترتيب واختيار القيم العليا",
+          "en": "Ranking and top values"
+        },
+        {
+          "ar": "التغير عبر الزمن",
+          "en": "Change over time"
+        },
+        {
+          "ar": "تسلسلات الأحداث",
+          "en": "Sequences of events"
+        },
+        {
+          "ar": "اختبار الاستعلامات",
+          "en": "Query testing"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تجهيز البيانات بأطر البيانات",
+        "en": "Wrangling with Dataframes"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التحميل وتحديد الأنواع",
+          "en": "Loading and typing"
+        },
+        {
+          "ar": "القيم المفقودة والتكرار",
+          "en": "Missing values and duplicates"
+        },
+        {
+          "ar": "إعادة التشكيل والربط",
+          "en": "Reshaping and joining"
+        },
+        {
+          "ar": "النتيجة نفسها بمحركين",
+          "en": "The same result from two engines"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الصيغ والنصوص والتحقق من الصحة",
+        "en": "Formats, Text and Validation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اختيار صيغة الملف",
+          "en": "Choice of file format"
+        },
+        {
+          "ar": "الأسماء العربية بوصفها مفاتيح للمطابقة",
+          "en": "Arabic names as matching keys"
+        },
+        {
+          "ar": "التواريخ والمناطق الزمنية",
+          "en": "Dates and time zones"
+        },
+        {
+          "ar": "فحوص توقف الحزمة المعيبة",
+          "en": "Checks that stop a bad batch"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد مجموعة بيانات جاهزة للتحليل وتقرير تشغيلي من مستخرج جديد، مع إعادة التشغيل مباشرة.",
+        "en": "A project to prepare an analysis-ready dataset and an operations brief from a new extract, with a live rerun."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

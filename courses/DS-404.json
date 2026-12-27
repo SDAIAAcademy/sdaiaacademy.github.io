@@ -1,0 +1,202 @@
+{
+  "id": "DS-404",
+  "title": {
+    "ar": "النمذجة المتقدمة للبيانات المهيكلة",
+    "en": "Advanced Modeling for Structured Data"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في النمذجة المتقدمة للبيانات المهيكلة (Structured Data)، يناسب علماء البيانات ممن يجيدون بناء نماذج التنبؤ والتحقق من صحة النماذج، يركز على النماذج المُدرَّبة سابقًا (Pretrained Models) للجداول، والأشجار المعززة (Boosted Trees) والتجميع المكدَّس (Stacking)، وربط التنبؤ بالقرار والتعامل مع تغير التوزيع (Distribution Shift)، ليمكّنك من تقييم نموذج متقدم لبيانات جدولية واتخاذ قرار بشأن تبنيه.",
+    "en": "A training program in advanced modeling for structured data. It suits data scientists who can build forecasts and validate models. It focuses on pretrained models for tables, boosted trees and stacking, and linking forecasts to decisions and handling distribution shift. It enables you to evaluate an advanced model for tabular data and decide whether to adopt it."
+  },
+  "objectives": [
+    {
+      "ar": "تقييم نموذج جدولي مُدرَّب سابقًا مقارنةً بأشجار معززة مضبوطة عبر أحجام تدريب مختلفة",
+      "en": "Evaluate a pretrained tabular model against tuned boosted trees across training-set sizes"
+    },
+    {
+      "ar": "تقييم أثر إحصاءات الهدف (Target Statistics) والقيود الرتيبة (Monotone Constraints) واختيار دالة الخسارة",
+      "en": "Evaluate the effect of target statistics, monotone constraints and the choice of loss"
+    },
+    {
+      "ar": "بناء تجميع مكدَّس والحكم على ما إذا كان تحسنه يستحق تكلفته",
+      "en": "Build a stacked ensemble and judge whether its gain is worth the cost"
+    },
+    {
+      "ar": "بناء سير عمل (Pipeline) يتنبأ ثم يحسّن القرار، وتقييم التنبؤ بتكلفة القرار",
+      "en": "Build a predict-then-optimize pipeline, and score forecasts by decision cost"
+    },
+    {
+      "ar": "تشخيص تغير التوزيع بين التدريب والنشر والتحقق من النموذج في ظله",
+      "en": "Diagnose distribution shift between training and deployment, and validate a model under it"
+    },
+    {
+      "ar": "اتخاذ قرار بشأن تبني نموذج بالموازنة بين الدقة والتكلفة والترخيص وموطن البيانات",
+      "en": "Decide whether to adopt a model, weighing accuracy, cost, license and data residency"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "النماذج المُدرَّبة سابقًا للجداول",
+        "en": "Pretrained Models for Tables"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "خط أساس (Baseline) منصف ضمن ميزانية معلنة",
+          "en": "A fair baseline under a stated budget"
+        },
+        {
+          "ar": "التعلم السياقي (In-Context Learning) على الجداول",
+          "en": "In-context learning on tables"
+        },
+        {
+          "ar": "المقارنة بمنحنيات التعلم (Learning Curves)",
+          "en": "Comparison by learning curves"
+        },
+        {
+          "ar": "قراءة ادعاءات لوحات الصدارة (Leaderboards)",
+          "en": "Reading leaderboard claims"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "نماذج جدولية أقوى",
+        "en": "Stronger Tabular Models"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "إحصاءات الهدف دون تسرُّب (Leakage)",
+          "en": "Target statistics without leakage"
+        },
+        {
+          "ar": "القيود المعبِّرة عن معرفة المجال",
+          "en": "Constraints that encode domain knowledge"
+        },
+        {
+          "ar": "أثر دالة الخسارة في التقدير",
+          "en": "The effect of the loss on what is estimated"
+        },
+        {
+          "ar": "جدوى التجميع المكدَّس",
+          "en": "Whether stacking is worth its cost"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "من التنبؤ إلى القرار",
+        "en": "From Forecast to Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التكاليف غير المتماثلة",
+          "en": "Asymmetric costs"
+        },
+        {
+          "ar": "التحسين ضمن حدود السعة",
+          "en": "Optimization under capacity limits"
+        },
+        {
+          "ar": "التقييم بالندم (Regret)",
+          "en": "Scoring by regret"
+        },
+        {
+          "ar": "عدم اليقين في الخطة",
+          "en": "Uncertainty in the plan"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تغير التوزيع والتبني",
+        "en": "Shift and Adoption"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "كشف تغير التوزيع",
+          "en": "Detection of shift"
+        },
+        {
+          "ar": "التحقق في ظل تغير التوزيع",
+          "en": "Validation under shift"
+        },
+        {
+          "ar": "التصحيح لتغير التوزيع",
+          "en": "Correction for shift"
+        },
+        {
+          "ar": "شروط التبني",
+          "en": "Adoption conditions"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتقييم نماذج متقدمة لمهمة واحدة واتخاذ قرار بشأن تبنيها، مع مناقشته أمام مقيِّمين.",
+        "en": "A project to evaluate advanced models for one task and decide on adoption, with a defense before assessors."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 6,
+      "DS2": 2,
+      "DS3": 56,
+      "DS4": 25,
+      "DS5": 0,
+      "DS6": 4,
+      "DS7": 7
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء نماذج التنبؤ بالسلاسل الزمنية وتقييمها",
+      "en": "Building and evaluating time series forecasts"
+    },
+    {
+      "ar": "معايرة النماذج والتحقق من صحتها",
+      "en": "Calibrating and validating models"
+    },
+    {
+      "ar": "ضبط نماذج الأشجار المعززة بالتحقق التقاطعي (Cross-Validation)",
+      "en": "Tuning boosted-tree models with cross-validation"
+    },
+    {
+      "ar": "يفضل: صياغة برنامج خطي (Linear Program) بسيط",
+      "en": "Recommended: Formulating a simple linear program"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

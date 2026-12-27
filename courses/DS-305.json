@@ -1,0 +1,194 @@
+{
+  "id": "DS-305",
+  "title": {
+    "ar": "عدم اليقين وقابلية الشرح والتحقق من صحة النماذج",
+    "en": "Uncertainty, Interpretability and Model Validation"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في عدم اليقين وقابلية الشرح (Interpretability) والتحقق من صحة النماذج، يناسب المحللين وعلماء البيانات ممن يجيدون تدريب نماذج تعلم الآلة وبناء نماذج الانحدار (Regression)، يركز على معايرة الاحتمالات (Calibration)، والتنبؤ المطابق (Conformal Prediction)، وتفسير التنبؤات وتشخيص تقادم النماذج، ليمكّنك من التحقق من صحة نموذج أعده غيرك وتحديد مدى صلاحيته للاستخدام.",
+    "en": "A training program in uncertainty, interpretability and model validation. It suits analysts and data scientists who can train machine learning models and build regression models. It focuses on calibrating probabilities, conformal prediction, and explaining predictions and diagnosing model decay. It enables you to validate a model that someone else built and decide whether it is fit for use."
+  },
+  "objectives": [
+    {
+      "ar": "قياس معايرة نموذج وإعادة معايرته وعرض أثرها بحسب الفئات الفرعية",
+      "en": "Measure a model's calibration, recalibrate it and report the effect by subgroup"
+    },
+    {
+      "ar": "تنفيذ نطاقات التنبؤ المطابق واختبار تغطيتها (Coverage)",
+      "en": "Implement conformal prediction intervals and test their coverage"
+    },
+    {
+      "ar": "تطبيق أساليب تفسير النماذج، مثل قيم Shapley، واختبار استقرارها",
+      "en": "Apply model explanation methods, such as Shapley values, and test their stability"
+    },
+    {
+      "ar": "تشخيص تراجع أداء النموذج مع الزمن وتحديد وتيرة إعادة التدريب",
+      "en": "Diagnose why a model degrades over time, and set a retraining cadence"
+    },
+    {
+      "ar": "بناء بطاقة تقييم بالنقاط (Points Scorecard) ومقارنتها بنموذج معزز",
+      "en": "Build a points scorecard and compare it with a boosted model"
+    },
+    {
+      "ar": "تدقيق حزمة نموذج وتحديد مدى صلاحيتها للاستخدام",
+      "en": "Audit a model package and decide whether it is fit for use"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الوثوق بالاحتمالات",
+        "en": "Trust in the Probabilities"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "احتياجات القائم بالتحقق",
+          "en": "What a validator needs"
+        },
+        {
+          "ar": "قواعد التقييم السليمة (Proper Scores) وإعادة المعايرة",
+          "en": "Proper scores and recalibration"
+        },
+        {
+          "ar": "بطاقات التقييم حين يجب تقديم الأسباب",
+          "en": "Scorecards when reasons must be given"
+        },
+        {
+          "ar": "المعايرة بحسب الفئات الفرعية",
+          "en": "Calibration by subgroup"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النطاقات وصلاحية الأدلة",
+        "en": "Intervals and How Long Evidence Holds"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "نطاقات التنبؤ المطابق",
+          "en": "Conformal intervals"
+        },
+        {
+          "ar": "مجموعات التنبؤ (Prediction Sets)",
+          "en": "Prediction sets"
+        },
+        {
+          "ar": "التغطية بحسب الفئة",
+          "en": "Coverage by group"
+        },
+        {
+          "ar": "تقادم النموذج ووتيرة إعادة التدريب",
+          "en": "Model decay and retraining cadence"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "محركات التنبؤات",
+        "en": "What Drives the Predictions"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أهمية الخصائص بالتبديل (Permutation Importance)",
+          "en": "Permutation importance"
+        },
+        {
+          "ar": "مخططات الأثر",
+          "en": "Effect plots"
+        },
+        {
+          "ar": "قيم Shapley",
+          "en": "Shapley values"
+        },
+        {
+          "ar": "حالات تضليل التفسيرات",
+          "en": "When explanations mislead"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التحقق من الصحة والقرار",
+        "en": "Validation and Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التحقق بحسب الفئات الفرعية",
+          "en": "Subgroup validation"
+        },
+        {
+          "ar": "تشخيص تراجع الأداء",
+          "en": "Diagnosis of degradation"
+        },
+        {
+          "ar": "قائمة تحقق القائم بالتحقق",
+          "en": "The validator's checklist"
+        },
+        {
+          "ar": "قرار الصلاحية للاستخدام",
+          "en": "The fit-for-use decision"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع للتحقق المستقل من حزمة نموذج وتحديد مدى صلاحيتها، مع مناقشته أمام لجنة.",
+        "en": "A project to validate a model package independently and decide on its fitness, with a defense before a panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 6,
+      "DS2": 0,
+      "DS3": 31,
+      "DS4": 44,
+      "DS5": 0,
+      "DS6": 11,
+      "DS7": 8
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "بناء نماذج الانحدار وفحصها",
+      "en": "Building and checking regression models"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

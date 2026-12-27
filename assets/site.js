@@ -44,7 +44,7 @@
       var first = String((window.navigator.languages && window.navigator.languages[0]) || window.navigator.language || "").toLowerCase();
       saved = first.indexOf("ar") === 0 ? "ar" : "en";
     }
-    window.location.replace(saved + "/index.html");
+    window.location.replace((root.getAttribute("data-redirect") || "{lang}/index.html").replace("{lang}", saved));
     return;
   }
   if (root.lang === "en" || root.lang === "ar") {

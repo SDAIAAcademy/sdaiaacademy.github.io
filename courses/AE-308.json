@@ -1,0 +1,198 @@
+{
+  "id": "AE-308",
+  "title": {
+    "ar": "تأمين تطبيقات النماذج اللغوية والوكلاء",
+    "en": "Securing Language Model and Agent Applications"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تأمين تطبيقات النماذج اللغوية (Language Models) والوكلاء (Agents)، يناسب المهندسين ممن يجيدون بناء الوكلاء ويعرفون أساسيات الممارسة الآمنة للذكاء الاصطناعي، يركز على نمذجة التهديدات (Threat Modeling)، والهجوم على التطبيقات واختبارها، والاحتواء وضوابط الحماية (Guardrails)، ليمكّنك من تحصين وكيل وتوثيق المخاطر المتبقية فيه بعد مهاجمته.",
+    "en": "A training program in securing language model and agent applications. It suits engineers who can build agents and know the basics of secure AI practice. It focuses on threat modeling, attacking and testing applications, and containment and guardrails. It enables you to harden an agent and document its residual risk after an attack."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد نموذج تهديدات بتدفقات البيانات وحدود الثقة (Trust Boundaries)",
+      "en": "Prepare a threat model with data flows and trust boundaries"
+    },
+    {
+      "ar": "اختبار التطبيق بهجمات الحقن والتسميم (Poisoning) بالعربية والإنجليزية على محاولات متكررة",
+      "en": "Test the application with injection and poisoning attacks in Arabic and English over repeated trials"
+    },
+    {
+      "ar": "تصميم احتواء للرموز البرمجية المولَّدة ببيئة معزولة (Sandbox) وقائمة مصرح بها للاتصال الصادر",
+      "en": "Design containment for generated code with a sandbox and an outbound allowlist"
+    },
+    {
+      "ar": "بناء صلاحيات مفوَّضة (Delegated Authorization) برموز وصول ضيقة النطاق وقصيرة العمر",
+      "en": "Build delegated authorization with narrow, short-lived access tokens"
+    },
+    {
+      "ar": "تهيئة ضوابط الحماية وقياس معدلات خطئها",
+      "en": "Configure guardrails and measure their error rates"
+    },
+    {
+      "ar": "الدفاع عن بيان للمخاطر المتبقية بعد هجوم فريق آخر",
+      "en": "Defend a residual-risk statement after an attack by another team"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "نمذجة التهديدات",
+        "en": "Modeling the Threats"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الحد من أثر النموذج المخدوع",
+          "en": "Limiting the effect of a fooled model"
+        },
+        {
+          "ar": "تدفقات البيانات وحدود الثقة",
+          "en": "Data flows and trust boundaries"
+        },
+        {
+          "ar": "قوائم المخاطر وميزانية الاختبار",
+          "en": "Risk lists and a test budget"
+        },
+        {
+          "ar": "التهديدات الموجهة إلى النموذج وبيانات تدريبه",
+          "en": "Threats to the model and its training data"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الهجوم",
+        "en": "Attack"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الحقن المباشر وغير المباشر",
+          "en": "Direct and indirect injection"
+        },
+        {
+          "ar": "مسارات تهريب البيانات (Exfiltration)",
+          "en": "Data exfiltration paths"
+        },
+        {
+          "ar": "تسميم الذاكرة والاسترجاع",
+          "en": "Memory and retrieval poisoning"
+        },
+        {
+          "ar": "الأدوات العدائية",
+          "en": "Hostile tools"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاحتواء",
+        "en": "Containment"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البيئات المعزولة للرموز البرمجية المولَّدة",
+          "en": "Sandboxes for generated code"
+        },
+        {
+          "ar": "قواعد الاتصال الصادر",
+          "en": "Outbound connection rules"
+        },
+        {
+          "ar": "الصلاحيات المفوَّضة",
+          "en": "Delegated authorization"
+        },
+        {
+          "ar": "الاستدعاءات ذات الصلاحيات والاستدعاءات المعزولة",
+          "en": "Privileged and quarantined calls"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحماية والموافقة والتحقق",
+        "en": "Guarding, Approval and Verification"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "ضوابط الحماية ومعدلات خطئها",
+          "en": "Guardrails and their error rates"
+        },
+        {
+          "ar": "التحقق من المخرجات ووسائط الأدوات",
+          "en": "Validation of outputs and tool arguments"
+        },
+        {
+          "ar": "موافقات بشرية قابلة للحكم",
+          "en": "Approvals that people can judge"
+        },
+        {
+          "ar": "سجلات التدقيق واختبارات الانحدار (Regression Tests)",
+          "en": "Audit logs and regression tests"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لمهاجمة وكيل فريق آخر وتحصين وكيل فريقك، مع مناقشته مباشرة.",
+        "en": "A project to attack another team's agent and harden one's own, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 2,
+      "AE4": 0,
+      "AE5": 0,
+      "AE6": 96,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء وكيل يستدعي الأدوات",
+      "en": "Building an agent that calls tools"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة والآمنة في هندسة الذكاء الاصطناعي",
+      "en": "The basics of responsible and secure AI engineering"
+    },
+    {
+      "ar": "تشغيل الحاويات (Containers) محليًا وتغيير إعدادات شبكتها",
+      "en": "Running containers locally and changing their network settings"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

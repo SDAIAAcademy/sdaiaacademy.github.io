@@ -1,0 +1,166 @@
+{
+  "id": "DS-205",
+  "title": {
+    "ar": "تصميم التجارب وقراءة نتائجها",
+    "en": "Designing and Reading Experiments"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تصميم التجارب وقراءة نتائجها، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يعرفون أساسيات الاستنتاج الإحصائي (Statistical Inference)، يركز على تصميم التجربة وتسجيلها المسبق (Pre-Registration)، وحجم العينة ومدة التشغيل، وقراءة النتائج ومراجعتها، ليمكّنك من تصميم تجربة وتحليلها والحكم على ما تدعمه من قرارات، ويؤهلك لبرنامج التجارب عبر الإنترنت واختبارات أ/ب.",
+    "en": "A training program in designing and reading experiments. It suits graduates, early-career analysts and analysts moving into data science who know the basics of statistical inference. It focuses on designing and pre-registering an experiment, sample size and run time, and reading and reviewing results. It enables you to design and analyze an experiment, and judge which decisions it supports, and qualifies you for the Online Experiments and A/B Testing program."
+  },
+  "objectives": [
+    {
+      "ar": "التمييز بين التجربة العشوائية (Randomized Experiment) وشبه التجربة (Quasi-Experiment) والمقارنة الرصدية وما يدعمه كل منها",
+      "en": "Distinguish a randomized experiment, a quasi-experiment and an observational comparison, and what each supports"
+    },
+    {
+      "ar": "صياغة تسجيل مسبق يحدد القرار والفرضية والمقاييس وقاعدة الإيقاف",
+      "en": "Draft a pre-registration that states the decision, hypothesis, metrics and stop rule"
+    },
+    {
+      "ar": "حساب حجم العينة ومدة التشغيل والتحقق منهما بالمحاكاة (Simulation)",
+      "en": "Compute the sample size and run time, and check them by simulation"
+    },
+    {
+      "ar": "تحليل تجربة مكتملة كما وُزِّعت وحداتها بنطاق ثقة وفحوص للوحدات المفقودة",
+      "en": "Analyze a completed experiment as assigned, with a confidence interval and checks for missing units"
+    },
+    {
+      "ar": "قياس النجاحات الزائفة الناتجة عن الاطلاع المبكر واختيار الوحدات المتطرفة",
+      "en": "Measure the false wins produced by early peeking and by choosing extreme units"
+    },
+    {
+      "ar": "مراجعة تجربة معروضة في تقرير والحكم على دعمها للقرار",
+      "en": "Review a reported experiment and judge whether it supports the decision"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التصميم",
+        "en": "Design"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الادعاءات التي تحتاج إلى تجربة",
+          "en": "Claims that need an experiment"
+        },
+        {
+          "ar": "القرار والفرضية والمقاييس",
+          "en": "Decision, hypothesis and metrics"
+        },
+        {
+          "ar": "اختيار وحدة التوزيع العشوائي (Randomization Unit)",
+          "en": "Choice of the randomization unit"
+        },
+        {
+          "ar": "التسجيل المسبق",
+          "en": "Pre-registration"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحجم والتشغيل",
+        "en": "Size and Run"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "القوة الإحصائية (Statistical Power) وهامش عدم الدونية (Non-Inferiority Margin)",
+          "en": "Statistical power and the non-inferiority margin"
+        },
+        {
+          "ar": "القوة الإحصائية بالمحاكاة",
+          "en": "Statistical power by simulation"
+        },
+        {
+          "ar": "التوزيع العشوائي العنقودي (Cluster Randomization)",
+          "en": "Cluster randomization"
+        },
+        {
+          "ar": "مدة التشغيل والموسمية",
+          "en": "Run time and seasonality"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "قراءة النتيجة",
+        "en": "Reading the Result"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الوحدات المفقودة والتحليل كما وُزِّعت",
+          "en": "Missing units and analysis as assigned"
+        },
+        {
+          "ar": "التقدير ونطاق الثقة والأثر",
+          "en": "Estimate, interval and effect"
+        },
+        {
+          "ar": "النجاحات الزائفة والارتداد نحو المتوسط (Regression to the Mean)",
+          "en": "False wins and regression to the mean"
+        },
+        {
+          "ar": "مراجعة نتيجة معروضة في تقرير",
+          "en": "Review of a reported result"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتصميم تجربة وتحليلها ومراجعة تقرير تجربة معيب، مع مناقشته.",
+        "en": "A project to design and analyze an experiment and review a flawed write-up, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 17,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 78,
+      "DS5": 0,
+      "DS6": 0,
+      "DS7": 5
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "كتابة حلقة محاكاة بلغة بايثون أو R",
+      "en": "Writing a simulation loop in Python or R"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "DS-301",
+  "title": {
+    "ar": "الانحدار والنماذج الخطية المُعمَّمة",
+    "en": "Regression and Generalized Linear Modeling"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الانحدار (Regression) والنماذج الخطية المُعمَّمة (Generalized Linear Models)، يناسب المحللين وعلماء البيانات ممن يعرفون الاستنتاج الإحصائي (Statistical Inference) والانحدار الخطي البسيط، يركز على بناء نماذج تجيب عن سؤال محدد، وفحصها وإصلاحها، والبيانات العنقودية (Clustered Data) ونماذج البقاء (Survival Models)، ليمكّنك من بناء نموذج انحدار لسؤال تخطيطي والدفاع عن اختياراته، ويؤهلك لبرنامج النمذجة البايزية واتخاذ القرارات في ظل عدم اليقين.",
+    "en": "A training program in regression and generalized linear modeling. It suits analysts and data scientists who know statistical inference and simple linear regression. It focuses on building models that answer a specific question, checking and repairing them, and clustered data and survival models. It enables you to build a regression model for a planning question and defend its choices, and qualifies you for the Bayesian Modeling and Decisions under Uncertainty program."
+  },
+  "objectives": [
+    {
+      "ar": "تنفيذ نماذج خطية بالتفاعلات (Interactions) والدوال الشريحية (Splines) وعرض آثارها الحدية (Marginal Effects)",
+      "en": "Implement linear models with interactions and splines, and report their marginal effects"
+    },
+    {
+      "ar": "تطبيق النماذج اللوجستية ونماذج العدّ (Count Models) ومنحنيات البقاء",
+      "en": "Apply logistic models, count models and survival curves"
+    },
+    {
+      "ar": "تشخيص سوء ملاءمة النموذج بالبواقي (Residuals) والمحاكاة وتصحيحه",
+      "en": "Diagnose a model's misfit with residuals and simulation, and correct it"
+    },
+    {
+      "ar": "تحليل البيانات المجمّعة بأخطاء معيارية عنقودية (Clustered Standard Errors)",
+      "en": "Analyze grouped data with clustered standard errors"
+    },
+    {
+      "ar": "تطبيق الانحدار مع الضبط (Penalized Regression) وقياس استقرار المتغيرات المختارة",
+      "en": "Apply penalized regression and measure the stability of the selected predictors"
+    },
+    {
+      "ar": "بناء نموذج انحدار لسؤال تخطيطي وتحديد هل استخدامه وصفي أو تنبؤي أو سببي",
+      "en": "Build a regression model for a planning question and state whether its use is descriptive, predictive or causal"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "نماذج خطية تجيب عن سؤال",
+        "en": "Linear Models That Answer a Question"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "السؤال الذي يجيب عنه الانحدار",
+          "en": "The question a regression answers"
+        },
+        {
+          "ar": "البدء ببيانات مولَّدة",
+          "en": "Starting with simulated data"
+        },
+        {
+          "ar": "التحويلات والدوال الشريحية",
+          "en": "Transformations and splines"
+        },
+        {
+          "ar": "التفاعلات والآثار الحدية",
+          "en": "Interactions and marginal effects"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النماذج الخطية المُعمَّمة",
+        "en": "Generalized Linear Models"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "دوال الربط (Link Functions) والعائلات الاحتمالية",
+          "en": "Link functions and families"
+        },
+        {
+          "ar": "قراءة النموذج اللوجستي",
+          "en": "Reading a logistic model"
+        },
+        {
+          "ar": "العدّ والتعرض (Exposure)",
+          "en": "Counts and exposure"
+        },
+        {
+          "ar": "فرط التشتت (Overdispersion)",
+          "en": "Overdispersion"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الفحص والإصلاح",
+        "en": "Checking and Repair"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قراءة البواقي",
+          "en": "Reading residuals"
+        },
+        {
+          "ar": "المشاهدات المؤثرة",
+          "en": "Influential observations"
+        },
+        {
+          "ar": "الفحوص القائمة على المحاكاة",
+          "en": "Simulation-based checks"
+        },
+        {
+          "ar": "الفصل التام (Separation) وبنية الأخطاء",
+          "en": "Separation and error structure"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العناقيد والأعمار وكثرة المتغيرات",
+        "en": "Clusters, Lifetimes and Many Predictors"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البيانات العنقودية",
+          "en": "Clustered data"
+        },
+        {
+          "ar": "الزمن حتى الحدث ومنحنيات البقاء",
+          "en": "Time to an event and survival curves"
+        },
+        {
+          "ar": "الانحدار مع الضبط",
+          "en": "Penalized regression"
+        },
+        {
+          "ar": "إعداد تقرير النموذج",
+          "en": "Model reporting"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء تحليل انحدار يجيب عن سؤال تخطيطي، مع مناقشته مباشرة.",
+        "en": "A project to build a regression analysis that answers a planning question, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 21,
+      "DS2": 0,
+      "DS3": 67,
+      "DS4": 0,
+      "DS5": 8,
+      "DS6": 0,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "ملاءمة انحدار خطي بسيط وقراءة معاملاته",
+      "en": "Fitting a simple linear regression and reading its coefficients"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

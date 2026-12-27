@@ -1,0 +1,186 @@
+{
+  "id": "FN-103",
+  "title": {
+    "ar": "الرياضيات لتعلم الآلة: المتجهات والتدرجات والاحتمال",
+    "en": "Mathematics for Machine Learning: Vectors, Gradients and Probability"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الرياضيات لتعلم الآلة، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن يعرفون أساسيات البرمجة بلغة بايثون ورياضيات المرحلة الثانوية، يركز على المتجهات (Vectors) والمصفوفات (Matrices)، والتدرجات (Gradients)، والاحتمال والمحاكاة (Simulation)، ليمكّنك من تنفيذ حسابات تعلم الآلة الأساسية برمجيًا والتحقق منها يدويًا، ويؤهلك لبرنامج كيف يعمل تعلم الآلة والنماذج اللغوية.",
+    "en": "A training program in mathematics for machine learning. It suits graduates and career changers who know the basics of Python programming and secondary-school mathematics. It focuses on vectors and matrices, gradients, and probability and simulation. It enables you to carry out the basic calculations of machine learning in code and check them by hand, and qualifies you for the How Machine Learning and Language Models Work program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح الضرب النقطي (Dot Product) والمعايير (Norms) وضرب المصفوفات بوصفها عمليات على البيانات",
+      "en": "Explain dot products, norms and matrix products as operations on data"
+    },
+    {
+      "ar": "حساب تشابه جيب التمام (Cosine Similarity) وملاءمة المربعات الصغرى (Least Squares) والمكونات الرئيسة (Principal Components) برمجيًا",
+      "en": "Compute cosine similarity, a least-squares fit and principal components in code"
+    },
+    {
+      "ar": "تتبع تمرير عكسي (Backward Pass) واحد يدويًا بقاعدة التسلسل (Chain Rule)",
+      "en": "Trace one backward pass by hand with the chain rule"
+    },
+    {
+      "ar": "تنفيذ النزول التدرجي (Gradient Descent) وتحديد مشكلات حجم الخطوة من منحنى الخسارة",
+      "en": "Implement gradient descent and identify step-size problems from the loss curve"
+    },
+    {
+      "ar": "حساب احتمال أن يدل إنذار على عطل حقيقي بقاعدة بايز (Bayes' Rule) وتأكيده بالمحاكاة",
+      "en": "Compute the probability that an alarm signals a real fault with Bayes' rule, and confirm it by simulation"
+    },
+    {
+      "ar": "تقدير قيمة متوقعة وخطأ مونت كارلو (Monte Carlo Error) بالمحاكاة",
+      "en": "Estimate an expected value and its Monte Carlo error by simulation"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "البيانات بوصفها متجهات",
+        "en": "Data as Vectors"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المتجهات والتشابه",
+          "en": "Vectors and similarity"
+        },
+        {
+          "ar": "المصفوفات بوصفها تحويلات",
+          "en": "Matrices as transformations"
+        },
+        {
+          "ar": "الحساب المتجهي مقارنةً بالحلقات",
+          "en": "Vectorized code versus loops"
+        },
+        {
+          "ar": "الرتبة (Rank) والمستشعرات الزائدة",
+          "en": "Rank and redundant sensors"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البنية والملاءمة",
+        "en": "Structure and Fit"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الإسقاط والمربعات الصغرى",
+          "en": "Projection and least squares"
+        },
+        {
+          "ar": "حالات اضطراب المربعات الصغرى",
+          "en": "Cases where least squares misbehaves"
+        },
+        {
+          "ar": "التغاير (Covariance) والمكونات الرئيسة",
+          "en": "Covariance and principal components"
+        },
+        {
+          "ar": "الجبر الخطي داخل النماذج اللغوية (Language Models)",
+          "en": "Linear algebra inside language models"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التدرجات",
+        "en": "Gradients"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المشتقات بوصفها ميولًا محلية",
+          "en": "Derivatives as local slopes"
+        },
+        {
+          "ar": "قاعدة التسلسل على مخطط حسابي",
+          "en": "The chain rule on a computational graph"
+        },
+        {
+          "ar": "النزول التدرجي",
+          "en": "Gradient descent"
+        },
+        {
+          "ar": "الجزاءات (Penalties) وأثرها",
+          "en": "Penalties and their effect"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاحتمال والمحاكاة",
+        "en": "Probability and Simulation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاحتمال الشرطي والمعدلات الأساسية",
+          "en": "Conditional probability and base rates"
+        },
+        {
+          "ar": "استقلال الأحداث والتوزيعات",
+          "en": "Independence and distributions"
+        },
+        {
+          "ar": "القيمة المتوقعة وخطأ مونت كارلو",
+          "en": "Expected value and Monte Carlo error"
+        },
+        {
+          "ar": "الاحتمال داخل النماذج",
+          "en": "Probability inside models"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتحليل بيانات مستشعرات بالمكونات الرئيسة والنزول التدرجي والمحاكاة، مع مناقشته شفهيًا.",
+        "en": "A project to analyze sensor data with principal components, gradient descent and simulation, with an oral defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "حل معادلة خطية وقراءة التمثيل البياني لدالة",
+      "en": "Solving a linear equation and reading the graph of a function"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "id": "DS-310",
+  "title": {
+    "ar": "صياغة المشكلات التحليلية ومراجعة التحليلات",
+    "en": "Problem Framing and Analytical Review"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في صياغة المشكلات التحليلية ومراجعة التحليلات، يناسب المحللين وعلماء البيانات ممن يجيدون تصميم التجارب والتحليل السببي (Causal Analysis) وتقييم النماذج، يركز على تحويل الطلب المبهم إلى سؤال، ومعرفة المجال وتخطيط التحليل، ومراجعة عمل الآخرين، ليمكّنك من صياغة مشكلة لأحد أصحاب المصلحة وخطة لتحليلها ومراجعة تحليل أعده غيرك.",
+    "en": "A training program in framing analytical problems and reviewing analyses. It suits analysts and data scientists who can design experiments, carry out causal analysis and evaluate models. It focuses on turning a vague request into a question, domain knowledge and analysis planning, and reviewing others' work. It enables you to frame a stakeholder's problem, plan its analysis and review an analysis by someone else."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد سؤال قرار يحدد المجتمع والمقياس وقاعدة القرار انطلاقًا من طلب مبهم",
+      "en": "Prepare a decision question from a vague request, with its population, metric and decision rule"
+    },
+    {
+      "ar": "تحليل صلاحية المقياس البديل (Proxy Metric) واقتراح مقياس حماية (Guardrail Metric) من التلاعب به",
+      "en": "Analyze whether a proxy metric is valid, and propose a guardrail metric against its gaming"
+    },
+    {
+      "ar": "رسم كيفية إنتاج البيانات من وثائق المجال ومقابلة مع خبير",
+      "en": "Map how data are produced from domain documents and an expert interview"
+    },
+    {
+      "ar": "تصميم خطة تحليل بالأسلوب ومهددات الصدق (Threats to Validity) والنتيجة التي تغيّر القرار",
+      "en": "Design an analysis plan with the method, threats to validity and the result that would change the decision"
+    },
+    {
+      "ar": "مراجعة تحليل لكشف الأخطاء في السؤال والبيانات والأسلوب والاستنتاج",
+      "en": "Review an analysis for errors in question, data, method and inference"
+    },
+    {
+      "ar": "تحديد نوع التحليل الذي يحتاج إليه الطلب أو عدم الحاجة إلى تحليل",
+      "en": "Decide which kind of analysis a request needs, or whether it needs none"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "من الطلب إلى السؤال",
+        "en": "From Request to Question"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفرق بين الطلب والسؤال",
+          "en": "Requests versus questions"
+        },
+        {
+          "ar": "أنواع الأسئلة",
+          "en": "Question types"
+        },
+        {
+          "ar": "مقابلة أصحاب المصلحة",
+          "en": "Stakeholder interviews"
+        },
+        {
+          "ar": "الجدوى والنطاق",
+          "en": "Feasibility and scope"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "معرفة المجال وتخطيط العمل",
+        "en": "Domain Knowledge and Work Planning"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "كيفية إنتاج البيانات",
+          "en": "How the data are made"
+        },
+        {
+          "ar": "المقاييس البديلة والنتيجة المهمة",
+          "en": "Proxies and the outcome that matters"
+        },
+        {
+          "ar": "خطط التحليل للأسئلة الرصدية",
+          "en": "Analysis plans for observational questions"
+        },
+        {
+          "ar": "مهددات الصدق",
+          "en": "Threats to validity"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مراجعة عمل الآخرين",
+        "en": "Reviewing Others' Work"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قائمة تحقق للمراجعة",
+          "en": "A review checklist"
+        },
+        {
+          "ar": "كشف العيوب المهمة",
+          "en": "Finding the flaws that matter"
+        },
+        {
+          "ar": "فخاخ البقاء (Survivorship) والاختيار (Selection)",
+          "en": "Survivorship and selection traps"
+        },
+        {
+          "ar": "ملاحظات مراجعة يُعمل بها",
+          "en": "Review notes people act on"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لصياغة مشكلة وخطة تحليل ومراجعة عمل زميل، مع عرضه على جهة راعية تغيّر أحد القيود.",
+        "en": "A project to frame a problem, plan its analysis and review a peer's work, presented to a sponsor who changes a constraint."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 7,
+      "DS3": 0,
+      "DS4": 38,
+      "DS5": 7,
+      "DS6": 0,
+      "DS7": 48
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تصميم التجارب وتحليل نتائجها",
+      "en": "Designing experiments and analyzing their results"
+    },
+    {
+      "ar": "تقدير الآثار السببية من البيانات الرصدية",
+      "en": "Estimating causal effects from observational data"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "قراءة دفتر (Notebook) بلغة بايثون أو R وإعادة تشغيله",
+      "en": "Reading and rerunning a notebook in Python or R"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

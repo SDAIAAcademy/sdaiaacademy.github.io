@@ -1,0 +1,198 @@
+{
+  "id": "AE-302",
+  "title": {
+    "ar": "هندسة الأنظمة التوكيلية: الحلقات والسياق وبيئات التشغيل",
+    "en": "Agentic Systems Engineering: Loops, Context and Harnesses"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة الأنظمة التوكيلية (Agentic Systems)، يناسب المطورين والمهندسين ممن يجيدون بناء تطبيقات على النماذج اللغوية (Language Models)، يركز على الأدوات وحلقة الوكيل (Agent Loop)، وهندسة السياق (Context Engineering)، وبيئة التشغيل (Harness) والإطلاق في الإنتاج، ليمكّنك من بناء وكيل مقيس الأداء ومُحكَم الاحتواء وإطلاقه خدمةً تُراقَب.",
+    "en": "A training program in engineering agentic systems. It suits developers and engineers who can build applications on language models. It focuses on tools and the agent loop, context engineering, and the harness and production release. It enables you to build a measured, contained agent and release it as a monitored service."
+  },
+  "objectives": [
+    {
+      "ar": "تنفيذ حلقة وكيل تستدعي الأدوات بميزانية للخطوات ومعايير إنجاز صريحة",
+      "en": "Implement a tool-calling agent loop with a step budget and explicit completion criteria"
+    },
+    {
+      "ar": "تصميم مجموعة أدوات الوكيل ومعالجة أخطائها وتقدير تكلفة تشغيله",
+      "en": "Design an agent's tool set and error handling, and estimate the cost of a run"
+    },
+    {
+      "ar": "تطبيق ضغط السياق (Compaction) والذاكرة عبر الجلسات وقياس أثرهما",
+      "en": "Apply context compaction and memory across sessions, and measure their effect"
+    },
+    {
+      "ar": "ربط الوكيل بمخزن مستندات عبر بروتوكول سياق النموذج (Model Context Protocol)",
+      "en": "Connect the agent to a document store through the Model Context Protocol"
+    },
+    {
+      "ar": "تصميم وكيل يخطط ثم ينفذ ومقارنته بالحلقة التفاعلية",
+      "en": "Design a plan-and-execute agent and compare it with the reactive loop"
+    },
+    {
+      "ar": "بناء وكيل على مخطط حالات (State Graph) بنقاط حفظ وبوابة موافقة بشرية",
+      "en": "Build an agent on a state graph with checkpoints and a human approval gate"
+    },
+    {
+      "ar": "احتواء الوكيل أمام حقن الأوامر (Prompt Injection) وإطلاقه خلف بوابة تقييم",
+      "en": "Contain the agent against prompt injection and release it behind an evaluation gate"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الأدوات وحلقة الوكيل",
+        "en": "Tools and the Agent Loop"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تصميم مجموعة الأدوات",
+          "en": "Tool set design"
+        },
+        {
+          "ar": "أخطاء الأدوات والتعافي منها",
+          "en": "Tool errors and recovery"
+        },
+        {
+          "ar": "نجاح التشغيل وتكلفته مع تراكم الخطوات",
+          "en": "Success and cost of a run as steps add up"
+        },
+        {
+          "ar": "حلقة الوكيل من الصفر",
+          "en": "The agent loop from scratch"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "هندسة السياق",
+        "en": "Context Engineering"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "السياق بوصفه ميزانية",
+          "en": "Context as a budget"
+        },
+        {
+          "ar": "الذاكرة عبر الجلسات",
+          "en": "Memory across sessions"
+        },
+        {
+          "ar": "المهارات وملفات السياق",
+          "en": "Skills and context files"
+        },
+        {
+          "ar": "بروتوكول سياق النموذج",
+          "en": "The Model Context Protocol"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بيئة التشغيل والحلقة",
+        "en": "Harness and Loop"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مكونات بيئة التشغيل",
+          "en": "Parts of a harness"
+        },
+        {
+          "ar": "أدوات تطوير الوكلاء والوكلاء المستضافون",
+          "en": "Agent development kits and hosted agents"
+        },
+        {
+          "ar": "الهندسة الحلقية (Loop Engineering)",
+          "en": "Loop engineering"
+        },
+        {
+          "ar": "التخطيط وإعادة التخطيط",
+          "en": "Planning and re-planning"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المخطط وبيئة الإنتاج",
+        "en": "Graph and Production"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مخططات الحالات بنقاط الحفظ",
+          "en": "State graphs with checkpoints"
+        },
+        {
+          "ar": "تعدد الوكلاء وتفويض المهام بينهم",
+          "en": "Several agents and delegation between them"
+        },
+        {
+          "ar": "تأمين الوكلاء",
+          "en": "Agent security"
+        },
+        {
+          "ar": "الإطلاق في بيئة الإنتاج",
+          "en": "Production release"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء وكيل بحثي على مستندات مصطنعة وقياسه في تشغيلات متكررة.",
+        "en": "A project to build a research agent over synthetic documents and measure it over repeated runs."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 4,
+      "AE2": 0,
+      "AE3": 79,
+      "AE4": 2,
+      "AE5": 2,
+      "AE6": 9,
+      "AE7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "كتابة برامج بايثون محددة الأنواع (Typed Python) تستدعي واجهات برمجة التطبيقات (APIs)",
+      "en": "Writing typed Python that calls APIs"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

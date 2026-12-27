@@ -1,0 +1,186 @@
+{
+  "id": "FN-101",
+  "title": {
+    "ar": "بايثون لأعمال البيانات والذكاء الاصطناعي",
+    "en": "Python for Data and AI Work"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في بايثون لأعمال البيانات والذكاء الاصطناعي، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن سبق لهم كتابة برنامج قصير بأي لغة برمجة، يركز على الدوال محددة الأنواع (Typed Functions) والمجموعات (Collections)، وقراءة الملفات ومعالجة الأخطاء، وتحويل الدفاتر (Notebooks) إلى أدوات، ليمكّنك من بناء أداة سطر أوامر (Command-Line Tool) تتحقق من صحة البيانات وتكتب تقريرًا عنها، ويؤهلك لبرنامج سطر الأوامر وGit والمشاريع القابلة لإعادة الإنتاج.",
+    "en": "A training program in Python for data and AI work. It suits graduates and career changers who have written a short program in any language. It focuses on typed functions and collections, reading files and handling errors, and turning notebooks into tools. It enables you to build a command-line tool that validates data and writes a report on it, and qualifies you for the Command Line, Git and Reproducible Projects program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح ما يطبعه برنامج قصير خطوة بخطوة",
+      "en": "Explain what a short program prints, step by step"
+    },
+    {
+      "ar": "الاختيار بين الدفتر والنص البرمجي (Script) والوحدة البرمجية (Module) لكل جزء من الرموز البرمجية",
+      "en": "Choose between a notebook, a script and a module for each piece of code"
+    },
+    {
+      "ar": "كتابة دوال محددة الأنواع تحمّل السجلات وتتحقق من صحتها وتجمّعها",
+      "en": "Write typed functions that load, validate and aggregate records"
+    },
+    {
+      "ar": "معالجة الاستثناءات (Exceptions) بحيث يُبلَّغ عن كل سجل معيب مع سببه",
+      "en": "Handle exceptions so that each bad record is reported with its reason"
+    },
+    {
+      "ar": "تصحيح الأخطاء (Debugging) بمنهجية قابلة للتكرار وإضافة اختبار انحدار (Regression Test)",
+      "en": "Debug code with a repeatable method and add a regression test"
+    },
+    {
+      "ar": "بناء أداة سطر أوامر بوسائط وتقرير مكتوب انطلاقًا من دفتر",
+      "en": "Build a command-line tool with arguments and a written report from a notebook"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "قراءة الرموز البرمجية والدوال",
+        "en": "Reading Code and Functions"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "القيم والأسماء والمراجع",
+          "en": "Values, names and references"
+        },
+        {
+          "ar": "دوال بعقود واضحة",
+          "en": "Functions with clear contracts"
+        },
+        {
+          "ar": "تلميحات الأنواع (Type Hints) ومدقق الأنواع",
+          "en": "Type hints and a type checker"
+        },
+        {
+          "ar": "مسائل بارسونز (Parsons Problems) لترتيب الرموز البرمجية",
+          "en": "Parsons problems for putting code in order"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المجموعات لأعمال البيانات",
+        "en": "Collections for Data Work"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "القواميس للعدّ والتجميع",
+          "en": "Dictionaries for counting and grouping"
+        },
+        {
+          "ar": "المجموعات الفريدة (Sets) واختبار الانتماء",
+          "en": "Sets and membership tests"
+        },
+        {
+          "ar": "تعابير الاستيعاب (Comprehensions) والمولدات (Generators)",
+          "en": "Comprehensions and generators"
+        },
+        {
+          "ar": "السجلات بوصفها أصناف بيانات (Data Classes)",
+          "en": "Records as data classes"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الملفات والنصوص والأخطاء",
+        "en": "Files, Text and Errors"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "ملفات CSV وأسطر جيسون (JSON Lines)",
+          "en": "CSV and JSON Lines files"
+        },
+        {
+          "ar": "ترميز الحروف (Character Encoding) وأخطاؤه مع أمثلة عربية",
+          "en": "Character encoding and its errors, with Arabic examples"
+        },
+        {
+          "ar": "الاستثناءات وتتبع الاستدعاءات (Tracebacks)",
+          "en": "Exceptions and tracebacks"
+        },
+        {
+          "ar": "منهجية لتصحيح الأخطاء",
+          "en": "A debugging method"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "من الدفتر إلى الأداة",
+        "en": "From Notebook to Tool"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الحالة المخفية في الدفاتر",
+          "en": "Hidden state in notebooks"
+        },
+        {
+          "ar": "النصوص البرمجية والوحدات البرمجية ونقطة الدخول",
+          "en": "Scripts, modules and an entry point"
+        },
+        {
+          "ar": "الاختبارات بوصفها شبكة أمان",
+          "en": "Tests as a safety net"
+        },
+        {
+          "ar": "التعلم مع مساعدات الذكاء الاصطناعي دون فقدان المهارة",
+          "en": "Learning with AI assistants without losing the skill"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء أداة سطر أوامر تتحقق من صحة مجموعة بيانات جديدة وتكتب تقريرًا عنها، مع عرضها مباشرة.",
+        "en": "A project to build a command-line tool that validates a new dataset and writes a report on it, with a live walkthrough."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "كتابة برنامج قصير بأي لغة برمجة وتشغيله",
+      "en": "Writing and running a short program in any language"
+    },
+    {
+      "ar": "يفضل: استخدام تطبيقات الذكاء الاصطناعي في المهام اليومية",
+      "en": "Recommended: Using AI applications in everyday tasks"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

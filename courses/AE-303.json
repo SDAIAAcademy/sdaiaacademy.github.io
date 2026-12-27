@@ -1,0 +1,206 @@
+{
+  "id": "AE-303",
+  "title": {
+    "ar": "التطوير المبني على التقييم لتطبيقات النماذج اللغوية",
+    "en": "Evaluation-Driven Development for Language Model Applications"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في التطوير المبني على التقييم لتطبيقات النماذج اللغوية (Language Models)، يناسب المهندسين ممن يجيدون بناء تطبيقات على النماذج اللغوية وتقييم نماذج تعلم الآلة، يركز على تحليل الإخفاقات، وبناء المقيِّمات (Evaluators) والتحقق منها، ومقارنة الإعدادات وبوابات الإطلاق، ليمكّنك من بناء حزمة تقييم وبوابة إطلاق لتطبيق قائم على نموذج لغوي.",
+    "en": "A training program in evaluation-driven development for language model applications. It suits engineers who can build applications on language models and evaluate machine learning models. It focuses on failure analysis, building and validating evaluators, and comparing configurations and release gates. It enables you to build an evaluation suite and a release gate for a language model application."
+  },
+  "objectives": [
+    {
+      "ar": "التمييز بين الفحوصات البرمجية والنموذج المصحِّح (Model Grader) والمراجعة البشرية وتحديد متى يناسب كل منها",
+      "en": "Distinguish code-based checks, model graders and human review, and state when each fits"
+    },
+    {
+      "ar": "تصنيف أنماط الفشل من آثار التنفيذ (Traces) مع أعدادها",
+      "en": "Classify failure modes from traces, with counts"
+    },
+    {
+      "ar": "تنفيذ مقيِّمات برمجية للبنية والتأسيس (Grounding) والسياسات",
+      "en": "Implement code-based evaluators for structure, grounding and policy rules"
+    },
+    {
+      "ar": "معايرة نموذج مصحِّح مقابل تسميات (Labels) البشر في كل فئة",
+      "en": "Calibrate a model grader against human labels in every category"
+    },
+    {
+      "ar": "تقييم وكيل (Agent) في مهام متعددة الخطوات على محاولات متكررة",
+      "en": "Evaluate an agent on multi-step tasks over repeated trials"
+    },
+    {
+      "ar": "اختيار أحد إعدادين بمقارنة مزدوجة (Paired Comparison) تشمل التكلفة والتأخير (Latency)",
+      "en": "Choose between two configurations with a paired comparison that includes cost and latency"
+    },
+    {
+      "ar": "بناء بوابة تمنع التغيير حين يسوء نمط فشل حرج، وتقييم اختبار أ/ب (A/B Test)",
+      "en": "Build a gate that blocks changes that worsen a critical failure mode, and evaluate an A/B test"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "رصد الإخفاقات",
+        "en": "Seeing the Failures"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التقييم بوصفه المواصفات",
+          "en": "Evaluation as the specification"
+        },
+        {
+          "ar": "آثار التنفيذ بوصفها المادة الخام",
+          "en": "Traces as the raw material"
+        },
+        {
+          "ar": "الترميز المفتوح (Open Coding)",
+          "en": "Open coding"
+        },
+        {
+          "ar": "تصنيف أنماط الفشل",
+          "en": "A failure taxonomy"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بناء أدوات القياس",
+        "en": "Building the Instruments"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفحوصات البرمجية",
+          "en": "Code-based checks"
+        },
+        {
+          "ar": "فحوصات التأسيس والاستشهاد",
+          "en": "Grounding and citation checks"
+        },
+        {
+          "ar": "النماذج المصحِّحة بمعايير ثنائية",
+          "en": "Model graders with binary criteria"
+        },
+        {
+          "ar": "صلاحية المصحِّح في كل فئة",
+          "en": "Validity of the grader in every category"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الوكلاء والمقارنات",
+        "en": "Agents and Comparisons"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تقييم سجل التفاعل والنتيجة",
+          "en": "Grading of the transcript and the outcome"
+        },
+        {
+          "ar": "الاتساق على محاولات متكررة",
+          "en": "Consistency over repeated trials"
+        },
+        {
+          "ar": "المقارنة بين إعدادين",
+          "en": "Comparison of two configurations"
+        },
+        {
+          "ar": "الشرائح (Slices) ومزيج الإنتاج",
+          "en": "Slices and the production mix"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بوابة الإطلاق",
+        "en": "The Release Gate"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المجموعات المرجعية (Golden Sets) وإصداراتها",
+          "en": "Golden sets and their versions"
+        },
+        {
+          "ar": "بوابة اختبار الانحدار (Regression Testing) في التكامل المستمر (Continuous Integration)",
+          "en": "A regression testing gate in continuous integration"
+        },
+        {
+          "ar": "المراقبة المباشرة بعد الإطلاق",
+          "en": "Online monitoring after release"
+        },
+        {
+          "ar": "اختبارات أ/ب",
+          "en": "A/B tests"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء حزمة تقييم وبوابة إطلاق لتطبيق مختار، مع مناقشته مباشرة.",
+        "en": "A project to build an evaluation suite and release gate for a chosen application, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 90,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 8,
+      "AE5": 0,
+      "AE6": 0,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "قراءة مصفوفة الدقة (Confusion Matrix) وحساب الإحكام (Precision) والاستدعاء (Recall)",
+      "en": "Reading a confusion matrix and computing precision and recall"
+    },
+    {
+      "ar": "تشغيل الاختبارات في التكامل المستمر",
+      "en": "Running tests in continuous integration"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

@@ -6,6 +6,7 @@
 
 - [مقررات مسارات التعلم في ملف واحد](https://sdaiaacademy.github.io/ar/llms-full.txt)
 - [مسارات التعلم](https://sdaiaacademy.github.io/ar/paths/index.md)
+- [بيانات المقررات الوصفية](https://sdaiaacademy.github.io/ar/metadata/index.html)
 
 ## ابدأ من هنا
 

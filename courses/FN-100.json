@@ -1,0 +1,190 @@
+{
+  "id": "FN-100",
+  "title": {
+    "ar": "رفع الإنتاجية بالذكاء الاصطناعي",
+    "en": "Boosting Productivity with AI"
+  },
+  "field": "ai",
+  "audience": "users",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "ar",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في رفع الإنتاجية بالذكاء الاصطناعي، يناسب موظفي القطاعين الحكومي والخاص وطلاب المرحلة الجامعية ممن يستخدمون تطبيقات الذكاء الاصطناعي أحيانًا، يركز على كتابة الأوامر (Prompts) والتحقق من الإجابات، والبحث والمساعدات المخصّصة، وتفويض المهام إلى الوكلاء (Agents) والبرمجة بالتوجيه (Vibe Coding)، ليمكّنك من إعادة تصميم مهمة متكررة في العمل أو الدراسة وقياس أثر ذلك، ويؤهلك لبرنامج بايثون لأعمال البيانات والذكاء الاصطناعي.",
+    "en": "A training program in boosting productivity with AI. It suits public and private sector employees and university students who sometimes use AI applications. It focuses on writing prompts and checking answers, research and custom assistants, and delegating tasks to agents and vibe coding. It enables you to redesign a recurring task in your work or studies and measure the effect, and qualifies you for the Python for Data and AI Work program."
+  },
+  "objectives": [
+    {
+      "ar": "تحديد المهام التي يفيد فيها الذكاء الاصطناعي والمهام التي يضرّ فيها، وقياس أثره",
+      "en": "Identify the tasks where AI helps and those where it harms, and measure its effect"
+    },
+    {
+      "ar": "معالجة البيانات قبل رفعها بما يوافق سياسة الجهة ونظام حماية البيانات الشخصية",
+      "en": "Treat data before uploading it, in line with your organization's policy and the Personal Data Protection Law"
+    },
+    {
+      "ar": "كتابة أوامر واضحة لها معيار قبول، وبناء سياق دائم ومكتبة أوامر",
+      "en": "Write clear prompts with an acceptance criterion, and build a standing context and a prompt library"
+    },
+    {
+      "ar": "إنجاز الكتابة والقراءة والتحليل والعروض بالعربية مع التحقق من كل رقم ومصدر",
+      "en": "Complete writing, reading, analysis and presentations in Arabic, checking every number and source"
+    },
+    {
+      "ar": "بناء دفتر معرفة ومساعد مخصّص واختبارهما بحالات حدّية",
+      "en": "Build a knowledge notebook and a custom assistant, and test them with edge cases"
+    },
+    {
+      "ar": "إعادة تصميم مسار عمل بتفويض وكيل ضمن حدود آمنة وبناء أداة صغيرة",
+      "en": "Redesign a workflow by delegating to an agent within safe limits and building a small tool"
+    },
+    {
+      "ar": "إعداد خطة تبنٍّ لثلاثين يومًا بمؤشرات قيمة",
+      "en": "Prepare a 30-day adoption plan with value indicators"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "أساسيات العمل مع الذكاء الاصطناعي",
+        "en": "Basics of Working with AI"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مواضع فائدة الذكاء الاصطناعي في العمل ومواضع ضرره",
+          "en": "Where AI helps and harms at work"
+        },
+        {
+          "ar": "حدود النماذج والاستخدام الآمن للبيانات",
+          "en": "Model limits and safe use of data"
+        },
+        {
+          "ar": "كتابة الأوامر بإطار RICE",
+          "en": "Prompt writing with the RICE framework"
+        },
+        {
+          "ar": "الحوار مع التطبيق والسياق الدائم",
+          "en": "Dialogue with the application and standing context"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإنتاجية في المهام اليومية",
+        "en": "Productivity in Everyday Tasks"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الكتابة والمراسلات بالعربية",
+          "en": "Writing and correspondence in Arabic"
+        },
+        {
+          "ar": "القراءة والتلخيص والاستخراج من المستندات",
+          "en": "Reading, summarizing and extracting from documents"
+        },
+        {
+          "ar": "البيانات والجداول",
+          "en": "Data and spreadsheets"
+        },
+        {
+          "ar": "العروض والصور",
+          "en": "Presentations and images"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البحث والمعرفة وإعادة تصميم العمل",
+        "en": "Research, Knowledge and Work Redesign"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البحث العميق (Deep Research) والتحقق من المصادر",
+          "en": "Deep research and source checking"
+        },
+        {
+          "ar": "الدفاتر والمشاريع المبنية على المصادر",
+          "en": "Notebooks and projects built on sources"
+        },
+        {
+          "ar": "المساعدات المخصّصة والمهارات",
+          "en": "Custom assistants and skills"
+        },
+        {
+          "ar": "تفكيك مسار العمل وإعادة تصميمه",
+          "en": "Breaking down and redesigning a workflow"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الوكلاء والبناء بالوصف والتبنّي",
+        "en": "Agents, Building by Description and Adoption"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الوكلاء والمهام المجدولة",
+          "en": "Agents and scheduled tasks"
+        },
+        {
+          "ar": "البرمجة بالتوجيه من الفكرة إلى المواصفات",
+          "en": "Vibe coding from idea to specification"
+        },
+        {
+          "ar": "بناء الأداة واختبارها ونشرها",
+          "en": "Building, testing and publishing the tool"
+        },
+        {
+          "ar": "التبنّي المسؤول وخطة الثلاثين يومًا",
+          "en": "Responsible adoption and the 30-day plan"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعادة تصميم مهمة متكررة في العمل أو الدراسة وقياس نتيجتها، مع عرض وتجربة حية.",
+        "en": "A project to redesign a recurring task in work or study and measure the result, with a presentation and a live demo."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "استخدام الحاسب والمتصفح في المهام اليومية",
+      "en": "Using a computer and a browser in everyday tasks"
+    },
+    {
+      "ar": "يفضل: استخدام تطبيق محادثة قائم على الذكاء الاصطناعي من قبل",
+      "en": "Recommended: Having used an AI chat application before"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

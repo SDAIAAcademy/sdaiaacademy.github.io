@@ -1,0 +1,170 @@
+{
+  "id": "AE-312",
+  "title": {
+    "ar": "هندسة تكلفة الذكاء الاصطناعي وتوجيه النماذج",
+    "en": "AI Cost Engineering and Model Routing"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة تكلفة الذكاء الاصطناعي وتوجيه النماذج (Model Routing)، يناسب المهندسين ممن يجيدون بناء تطبيقات على النماذج اللغوية (Language Models) ونشرها، يركز على حساب تكلفة الوحدات (Tokens) وإسنادها، والتوجيه والتخزين المؤقت (Caching)، والاستضافة وشراء السعة، ليمكّنك من إعداد مراجعة للتكلفة بخيارات توفير مقيسة.",
+    "en": "A training program in AI cost engineering and model routing. It suits engineers who can build and deploy applications on language models. It focuses on computing and attributing token cost, routing and caching, and hosting and buying capacity. It enables you to prepare a cost review with measured savings options."
+  },
+  "objectives": [
+    {
+      "ar": "حساب التكلفة لكل طلب ولكل جلسة من الوحدات وإعادة المحاولة وخطوات الوكيل (Agent)",
+      "en": "Compute cost per request and per session from tokens, retries and agent steps"
+    },
+    {
+      "ar": "تهيئة الإسناد (Attribution) والميزانيات والحدود لكل فريق على بوابة للنماذج",
+      "en": "Configure attribution, budgets and limits per team on a model gateway"
+    },
+    {
+      "ar": "تقييم فئات النماذج وسياسة التوجيه بالتكلفة لكل نتيجة ناجحة",
+      "en": "Evaluate model tiers and a routing policy by cost per successful outcome"
+    },
+    {
+      "ar": "قياس أثر التخزين المؤقت في التكلفة والتأخير (Latency) وصحة الإجابات",
+      "en": "Measure how caching changes cost, latency and answer correctness"
+    },
+    {
+      "ar": "الاختيار بين الواجهات المستضافة والاستضافة الذاتية (Self-Hosting) بنقطة التعادل ومعدل الاستخدام",
+      "en": "Choose between hosted APIs and self-hosting with break-even and utilization"
+    },
+    {
+      "ar": "تسليم مراجعة للتكلفة بثلاثة خيارات توفير إلى فرق الهندسة والمالية",
+      "en": "Deliver a cost review with three savings options to engineering and finance teams"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "مصادر التكلفة",
+        "en": "Where the Money Goes"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "نموذج تكلفة الوحدات",
+          "en": "The token cost model"
+        },
+        {
+          "ar": "الوكلاء وإعادة المحاولة والسياقات الطويلة",
+          "en": "Agents, retries and long contexts"
+        },
+        {
+          "ar": "الإسناد وعرض التكلفة على الفرق",
+          "en": "Attribution and showing teams their cost"
+        },
+        {
+          "ar": "الميزانيات والحدود",
+          "en": "Budgets and limits"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوجيه والتخزين المؤقت",
+        "en": "Routing and Caching"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تقييم الإعدادات على مهام الجهة",
+          "en": "Settings evaluated on the organization's tasks"
+        },
+        {
+          "ar": "التوجيه والنماذج المتسلسلة (Cascades)",
+          "en": "Routing and cascades"
+        },
+        {
+          "ar": "ترتيب الأوامر للتخزين المؤقت للبادئات (Prefix Caching)",
+          "en": "Prompt layout for prefix caching"
+        },
+        {
+          "ar": "التخزين المؤقت الدلالي (Semantic Caching) ومخاطره",
+          "en": "Semantic caching and its risks"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاستضافة وموقع التشغيل والشراء",
+        "en": "Hosting, Placement and Purchasing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اقتصاديات الاستضافة الذاتية",
+          "en": "The economics of self-hosting"
+        },
+        {
+          "ar": "المعالجة في حُزم مقابل التفاعلية",
+          "en": "Batch versus interactive processing"
+        },
+        {
+          "ar": "التكلفة لكل نتيجة ناجحة",
+          "en": "Cost per successful outcome"
+        },
+        {
+          "ar": "توزيع النماذج الصغيرة الكثيرة على السعة",
+          "en": "Placement of many small models"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد مراجعة تكلفة لحالة جديدة ومذكرة بثلاثة خيارات للتوفير، مع مناقشته.",
+        "en": "A project to prepare a cost review of a new case and a memo with three savings options, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 7,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 2,
+      "AE5": 79,
+      "AE6": 2,
+      "AE7": 10
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "نشر نموذج في خدمة مراقَبة",
+      "en": "Deploying a model as a monitored service"
+    },
+    {
+      "ar": "تجميع سجلات الاستخدام وربطها بلغة SQL أو بأطر البيانات (Dataframes)",
+      "en": "Grouping and joining usage logs with SQL or dataframes"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

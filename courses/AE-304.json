@@ -1,0 +1,202 @@
+{
+  "id": "AE-304",
+  "title": {
+    "ar": "هندسة الاسترجاع والمعرفة لأنظمة النماذج اللغوية",
+    "en": "Retrieval and Knowledge Engineering for Language Model Systems"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة الاسترجاع (Retrieval) والمعرفة لأنظمة النماذج اللغوية (Language Models)، يناسب المهندسين ممن يجيدون بناء تطبيقات على النماذج اللغوية ويعرفون أساسيات التعلُّم العميق (Deep Learning)، يركز على قياس البحث وتحسينه، وإعداد المستندات والصلاحيات، والبحث التوكيلي (Agentic Search) والبيانات المهيكلة، ليمكّنك من بناء طبقة استرجاع مقيسة تحترم صلاحيات الوصول.",
+    "en": "A training program in retrieval and knowledge engineering for language model systems. It suits engineers who can build applications on language models and know the basics of deep learning. It focuses on measuring and improving search, preparing documents and permissions, and agentic search and structured data. It enables you to build a measured retrieval layer that respects access permissions."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد مجموعة اختبار للاسترجاع وحساب مقاييس الترتيب لكل لغة",
+      "en": "Prepare a retrieval test set and compute ranking metrics for each language"
+    },
+    {
+      "ar": "مقارنة البحث المعجمي (Lexical) والكثيف (Dense) والهجين (Hybrid) مع إعادة الترتيب (Reranking) في الجودة والتأخير (Latency)",
+      "en": "Compare lexical, dense and hybrid search with reranking on quality and latency"
+    },
+    {
+      "ar": "تحليل أثر أدوات تحليل المستندات (Parsing) وطرق التقطيع (Chunking)",
+      "en": "Analyze the effect of parsing tools and chunking schemes"
+    },
+    {
+      "ar": "بناء استرجاع لا يعيد مستندًا محجوبًا عن صاحب الطلب أو قاعدة ملغاة",
+      "en": "Build retrieval that never returns a document the requester may not see or a superseded rule"
+    },
+    {
+      "ar": "تصميم مكوّن بحث توكيلي وتجميع السياق الذي يسلّمه إلى النموذج",
+      "en": "Design an agentic search component and assemble the context it hands to the model"
+    },
+    {
+      "ar": "تقييم تحويل النص إلى SQL مقارنة بطبقة دلالية (Semantic Layer) واختيار ما يُطلق منهما",
+      "en": "Evaluate text-to-SQL against a semantic layer and choose which to ship"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "القياس والبحث",
+        "en": "Measurement and Search"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "قياس الاسترجاع مستقلًا",
+          "en": "Measuring retrieval on its own"
+        },
+        {
+          "ar": "البحث المعجمي والنص العربي",
+          "en": "Lexical search and Arabic text"
+        },
+        {
+          "ar": "الاسترجاع الكثيف واختيار التضمينات (Embeddings)",
+          "en": "Dense retrieval and embedding choice"
+        },
+        {
+          "ar": "البحث الهجين وإعادة الترتيب",
+          "en": "Hybrid search and reranking"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إعداد المستندات",
+        "en": "Preparing the Documents"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تحليل المستندات",
+          "en": "Document parsing"
+        },
+        {
+          "ar": "التقطيع بحسب البنية",
+          "en": "Chunking by structure"
+        },
+        {
+          "ar": "التواريخ والإصدارات والتكرار",
+          "en": "Dates, versions and duplicates"
+        },
+        {
+          "ar": "الصلاحيات في الفهرس",
+          "en": "Permissions in the index"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البحث التوكيلي والمعرفة",
+        "en": "Agentic Search and Knowledge"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البحث بوصفه أدوات للوكيل",
+          "en": "Search as tools for an agent"
+        },
+        {
+          "ar": "الأسئلة متعددة الخطوات",
+          "en": "Multi-step questions"
+        },
+        {
+          "ar": "تجميع السياق",
+          "en": "Context assembly"
+        },
+        {
+          "ar": "الشبكات المعرفية (Knowledge Graphs) للحقائق المترابطة",
+          "en": "Knowledge graphs for linked facts"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البيانات المهيكلة والتشخيص",
+        "en": "Structured Data and Diagnosis"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الأسئلة على مستودع بيانات",
+          "en": "Questions over a data warehouse"
+        },
+        {
+          "ar": "الطبقات الدلالية واستعلامات SQL المتحقق منها",
+          "en": "Semantic layers and validated SQL"
+        },
+        {
+          "ar": "التكلفة والتأخير وحداثة البيانات",
+          "en": "Cost, latency and freshness"
+        },
+        {
+          "ar": "تشخيص الإخفاقات بحسب المكوّن",
+          "en": "Diagnosis of failures by component"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء طبقة استرجاع مقيسة لمساعد أو لمجموعة مستندات، مع مناقشته مباشرة.",
+        "en": "A project to build a measured retrieval layer for an assistant or a document collection, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 11,
+      "AE2": 2,
+      "AE3": 73,
+      "AE4": 0,
+      "AE5": 6,
+      "AE6": 4,
+      "AE7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "تدريب شبكة عصبية صغيرة وأساسيات المحوِّلات والتضمينات",
+      "en": "Training a small neural network, and the basics of transformers and embeddings"
+    },
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and aggregations"
+    },
+    {
+      "ar": "حساب الإحكام (Precision) والاستدعاء (Recall)",
+      "en": "Computing precision and recall"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

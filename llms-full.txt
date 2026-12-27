@@ -4,7 +4,7 @@
 
 ## Start here
 
-- [Productivity](https://sdaiaacademy.github.io/productivity/): 4 days and a capstone day, Available
+- [Boosting Productivity with AI](https://sdaiaacademy.github.io/productivity/): 4 days and a capstone day, Available
 
 ---
 
@@ -20,6 +20,7 @@
 - Open the course: https://sdaiaacademy.github.io/fn-101/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-101/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-101/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-101.json)
 
 ## Description
 
@@ -38,7 +39,7 @@ By the end, the participant can:
 
 ## Prerequisites
 
-- [Productivity](https://sdaiaacademy.github.io/productivity/)
+- [Boosting Productivity with AI](https://sdaiaacademy.github.io/productivity/)
 - Has written and run a short program in any language, or completed the guided pre-work on values, conditions, loops, dictionaries, functions and method calls
 
 ## Next courses
@@ -140,6 +141,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/fn-102/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-102/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-102/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-102.json)
 
 ## Description
 
@@ -245,6 +247,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/fn-103/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-103/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-103/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-103.json)
 
 ## Description
 
@@ -358,6 +361,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/fn-104/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-104/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-104/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-104.json)
 
 ## Description
 
@@ -473,6 +477,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/fn-105/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-105/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-105/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-105.json)
 
 ## Description
 
@@ -577,6 +582,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/fn-106/
 - The whole course in one file: https://sdaiaacademy.github.io/fn-106/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/fn-106/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/FN-106.json)
 
 ## Description
 
@@ -676,6 +682,7 @@ By the end, the participant can:
 - Open the course: https://sdaiaacademy.github.io/ae-201/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-201/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-201/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-201.json)
 
 ## Description
 
@@ -851,6 +858,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-202/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-202/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-202/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-202.json)
 
 ## Description
 
@@ -1007,6 +1015,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-203/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-203/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-203/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-203.json)
 
 ## Description
 
@@ -1168,6 +1177,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-204/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-204/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-204/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-204.json)
 
 ## Description
 
@@ -1313,6 +1323,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-205/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-205/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-205/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-205.json)
 
 ## Description
 
@@ -1480,6 +1491,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-206/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-206/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-206/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-206.json)
 
 ## Description
 
@@ -1632,6 +1644,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-207/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-207/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-207/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-207.json)
 
 ## Description
 
@@ -1772,6 +1785,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-302/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-302/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-302/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-302.json)
 
 ## Description
 
@@ -1898,6 +1912,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-303/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-303/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-303/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-303.json)
 
 ## Description
 
@@ -2032,6 +2047,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-304/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-304/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-304/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-304.json)
 
 ## Description
 
@@ -2153,6 +2169,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-305/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-305/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-305/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-305.json)
 
 ## Description
 
@@ -2275,6 +2292,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-306/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-306/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-306/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-306.json)
 
 ## Description
 
@@ -2396,6 +2414,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-307/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-307/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-307/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-307.json)
 
 ## Description
 
@@ -2517,6 +2536,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-308/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-308/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-308/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-308.json)
 
 ## Description
 
@@ -2646,6 +2666,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-310/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-310/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-310/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-310.json)
 
 ## Description
 
@@ -2778,6 +2799,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-311/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-311/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-311/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-311.json)
 
 ## Description
 
@@ -2892,6 +2914,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-312/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-312/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-312/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-312.json)
 
 ## Description
 
@@ -3010,6 +3033,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-401/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-401/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-401/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-401.json)
 
 ## Description
 
@@ -3129,6 +3153,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-403/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-403/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-403/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-403.json)
 
 ## Description
 
@@ -3253,6 +3278,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-402/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-402/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-402/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-402.json)
 
 ## Description
 
@@ -3376,6 +3402,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-406/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-406/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-406/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-406.json)
 
 ## Description
 
@@ -3501,6 +3528,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-407/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-407/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-407/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-407.json)
 
 ## Description
 
@@ -3621,6 +3649,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ae-408/
 - The whole course in one file: https://sdaiaacademy.github.io/ae-408/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ae-408/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/AE-408.json)
 
 ## Description
 
@@ -3741,6 +3770,7 @@ The share of this course's hours spent on each of the seven AI Engineering domai
 - Open the course: https://sdaiaacademy.github.io/ds-201/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-201/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-201/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-201.json)
 
 ## Description
 
@@ -3871,6 +3901,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-202/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-202/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-202/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-202.json)
 
 ## Description
 
@@ -3992,6 +4023,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-203/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-203/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-203/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-203.json)
 
 ## Description
 
@@ -4122,6 +4154,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-205/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-205/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-205/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-205.json)
 
 ## Description
 
@@ -4236,6 +4269,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-206/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-206/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-206/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-206.json)
 
 ## Description
 
@@ -4352,6 +4386,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-207/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-207/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-207/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-207.json)
 
 ## Description
 
@@ -4462,6 +4497,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-301/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-301/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-301/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-301.json)
 
 ## Description
 
@@ -4583,6 +4619,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-302/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-302/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-302/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-302.json)
 
 ## Description
 
@@ -4698,6 +4735,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-303/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-303/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-303/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-303.json)
 
 ## Description
 
@@ -4812,6 +4850,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-304/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-304/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-304/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-304.json)
 
 ## Description
 
@@ -4926,6 +4965,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-305/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-305/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-305/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-305.json)
 
 ## Description
 
@@ -5050,6 +5090,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-307/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-307/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-307/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-307.json)
 
 ## Description
 
@@ -5172,6 +5213,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-308/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-308/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-308/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-308.json)
 
 ## Description
 
@@ -5276,6 +5318,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-309/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-309/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-309/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-309.json)
 
 ## Description
 
@@ -5399,6 +5442,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-310/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-310/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-310/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-310.json)
 
 ## Description
 
@@ -5505,6 +5549,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-311/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-311/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-311/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-311.json)
 
 ## Description
 
@@ -5624,6 +5669,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-306/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-306/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-306/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-306.json)
 
 ## Description
 
@@ -5736,6 +5782,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-401/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-401/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-401/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-401.json)
 
 ## Description
 
@@ -5846,6 +5893,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-403/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-403/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-403/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-403.json)
 
 ## Description
 
@@ -5960,6 +6008,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-404/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-404/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-404/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-404.json)
 
 ## Description
 
@@ -6076,6 +6125,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-405/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-405/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-405/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-405.json)
 
 ## Description
 
@@ -6189,6 +6239,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-406/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-406/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-406/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-406.json)
 
 ## Description
 
@@ -6299,6 +6350,7 @@ The share of this course's hours spent on each of the seven Data Science domains
 - Open the course: https://sdaiaacademy.github.io/ds-407/
 - The whole course in one file: https://sdaiaacademy.github.io/ds-407/llms-full.txt
 - Practice questions: https://sdaiaacademy.github.io/ds-407/practice.html
+- AthkaX entry: [JSON](https://sdaiaacademy.github.io/courses/DS-407.json)
 
 ## Description
 

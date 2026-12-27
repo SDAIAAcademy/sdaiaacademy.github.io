@@ -1,0 +1,202 @@
+{
+  "id": "AE-306",
+  "title": {
+    "ar": "هندسة البيانات الحديثة",
+    "en": "Modern Data Engineering"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة البيانات الحديثة، يناسب المهندسين والمحللين ممن يجيدون كتابة استعلامات SQL والعمل بأطر البيانات (Dataframes) في بايثون، يركز على استيعاب البيانات وحفظ تاريخها، والنمذجة البُعدية (Dimensional Modeling) واختبارات الجودة، وصيغ الجداول المفتوحة (Open Table Formats) وبيانات التدريب، ليمكّنك من بناء سير عمل بيانات (Data Pipeline) مختبر يغذي التقارير والنماذج معًا.",
+    "en": "A training program in modern data engineering. It suits engineers and analysts who write SQL and work with Python dataframes. It focuses on ingesting data and keeping its history, dimensional modeling and quality tests, and open table formats and training data. It enables you to build a tested data pipeline that feeds both reports and models."
+  },
+  "objectives": [
+    {
+      "ar": "تحليل مستخلصات خام بلغة SQL بالربط بالقيمة السارية في تاريخ معين",
+      "en": "Analyze raw extracts in SQL with joins to the value valid on a given date"
+    },
+    {
+      "ar": "تنفيذ استيعاب تزايدي (Incremental Ingestion) من واجهة برمجة تطبيقات (API) وتغذية تغيرات",
+      "en": "Implement incremental ingestion from an API and a change feed"
+    },
+    {
+      "ar": "تصميم نموذج بُعدي وبناؤه تحويلاتٍ مختبَرة ذات إصدارات",
+      "en": "Design a dimensional model and build it as tested, versioned transformations"
+    },
+    {
+      "ar": "بناء سير عمل منسَّق بعقد بيانات (Data Contract) وبوابات جودة يتوقف بأمان عند العطل",
+      "en": "Build an orchestrated pipeline with a data contract and quality gates that fails safely"
+    },
+    {
+      "ar": "تصميم تنظيم الملفات والتقسيم (Partitioning) بما يناسب الاستعلامات الفعلية",
+      "en": "Design file layouts and partitioning for the queries that actually run"
+    },
+    {
+      "ar": "بناء مجموعات تدريب حسب نقطة زمنية (Point-in-Time) بتعريف واحد للتدريب والتشغيل",
+      "en": "Build point-in-time training sets with one definition for training and serving"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التخزين والاستعلام",
+        "en": "Storage and Querying"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أشكال منصات البيانات",
+          "en": "Shapes of data platforms"
+        },
+        {
+          "ar": "لغة SQL التحليلية على عقدة واحدة",
+          "en": "Analytical SQL on a single node"
+        },
+        {
+          "ar": "الربط حسب نقطة زمنية",
+          "en": "Point-in-time joins"
+        },
+        {
+          "ar": "تصميم التقسيم للاستعلامات",
+          "en": "Partition design for queries"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاستيعاب والحماية",
+        "en": "Ingestion and Protection"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاستيعاب من واجهات برمجة التطبيقات",
+          "en": "Ingestion from APIs"
+        },
+        {
+          "ar": "سير العمل التصريحي للاستيعاب",
+          "en": "Declarative ingestion pipelines"
+        },
+        {
+          "ar": "التقاط تغيرات البيانات (Change Data Capture) والسجل التاريخي",
+          "en": "Change data capture and history"
+        },
+        {
+          "ar": "التغييرات الصامتة لدى المصدر",
+          "en": "Silent upstream changes"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النمذجة والاختبار",
+        "en": "Modeling and Testing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النمذجة البُعدية",
+          "en": "Dimensional modeling"
+        },
+        {
+          "ar": "التحويلات بوصفها رموزًا برمجية",
+          "en": "Transformations as code"
+        },
+        {
+          "ar": "اختبارات جودة البيانات والعقود",
+          "en": "Data quality tests and contracts"
+        },
+        {
+          "ar": "التنسيق (Orchestration)",
+          "en": "Orchestration"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوسع وبيئة الإنتاج",
+        "en": "Scale and Production"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "صيغ الجداول المفتوحة",
+          "en": "Open table formats"
+        },
+        {
+          "ar": "المعالجة الموزعة عند الحاجة المثبتة بالقياس",
+          "en": "Distributed processing when measurement calls for it"
+        },
+        {
+          "ar": "أساسيات المعالجة التدفقية (Stream Processing)",
+          "en": "Stream processing fundamentals"
+        },
+        {
+          "ar": "سير عمل الخصائص (Features) للتدريب والتشغيل",
+          "en": "Feature pipelines for training and serving"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء سير عمل بيانات من المصادر الخام إلى جدول مفتوح، يتوقف عند العطل ويعيد المعالجة بعد الإصلاح.",
+        "en": "A project to build a data pipeline from raw sources to an open table that stops on a fault and reprocesses after the fix."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 67,
+      "AE2": 0,
+      "AE3": 8,
+      "AE4": 8,
+      "AE5": 15,
+      "AE6": 0,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "كتابة استعلامات SQL بالربط والتجميع ودوال النافذة (Window Functions)",
+      "en": "Writing SQL queries with joins, grouping and window functions"
+    },
+    {
+      "ar": "تصفية الجداول وربطها بأطر البيانات في بايثون",
+      "en": "Filtering and joining tables with Python dataframes"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "استخدام سطر الأوامر وGit",
+      "en": "Using the command line and Git"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

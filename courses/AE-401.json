@@ -1,0 +1,202 @@
+{
+  "id": "AE-401",
+  "title": {
+    "ar": "هندسة أداء الاستنتاج وتكلفته",
+    "en": "Inference Performance and Cost Engineering"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة أداء الاستنتاج (Inference) وتكلفته، يناسب المهندسين ممن يجيدون تشغيل النماذج على العناقيد وحساب تكلفتها، يركز على نمذجة التكلفة والإنتاجية الفعلية (Goodput)، والجدولة والتجميع داخل المحرك، والتجزيء الكمي (Quantization) والتوسع عبر النسخ، ليمكّنك من ضبط خدمة نموذج لتحقق أهداف التأخير (Latency) بأقل تكلفة لكل طلب ناجح.",
+    "en": "A training program in inference performance and cost engineering. It suits engineers who can run models on clusters and compute their cost. It focuses on modeling cost and goodput, scheduling and batching in the engine, and quantization and scaling across replicas. It enables you to tune a model service to meet its latency objectives at the lowest cost per successful request."
+  },
+  "objectives": [
+    {
+      "ar": "حساب تكلفة مرحلة معالجة الأمر (Prefill) وفك الترميز (Decode) والذاكرة، وتوقع المورد المقيِّد",
+      "en": "Compute prefill, decode and memory costs, and predict the binding resource"
+    },
+    {
+      "ar": "تقييم إعداد للخدمة بقياس الإنتاجية الفعلية على مستويات التزامن (Concurrency)",
+      "en": "Evaluate a serving configuration by measuring goodput over concurrency levels"
+    },
+    {
+      "ar": "تشخيص سبب إخفاق خدمة في تحقيق هدفها والتحقق من الإصلاح",
+      "en": "Diagnose why a service misses its objective, and confirm the fix"
+    },
+    {
+      "ar": "تحسين التجميع والقبول وخدمة المُكيِّفات (Adapters) مع الحفاظ على جودة المهام",
+      "en": "Optimize batching, admission and adapter serving while holding task quality"
+    },
+    {
+      "ar": "تقييم النسخ المجزأة كميًا وفك الترميز التخميني (Speculative Decoding) والمسرِّع (Accelerator) المناسب",
+      "en": "Evaluate quantized versions, speculative decoding and the right accelerator"
+    },
+    {
+      "ar": "تصميم بنية لخدمة النماذج تشمل التوجيه وعدد النسخ والدفاع عنها",
+      "en": "Design and defend a serving topology that covers routing and replica count"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "نمذجة التكلفة أولًا",
+        "en": "Modeling the Cost First"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفرق بين مرحلة معالجة الأمر وفك الترميز",
+          "en": "Prefill versus decode"
+        },
+        {
+          "ar": "حساب ذاكرة التخزين المؤقت للمفاتيح والقيم (Key-Value Cache)",
+          "en": "Key-value cache arithmetic"
+        },
+        {
+          "ar": "الإنتاجية الفعلية مقابل الهدف",
+          "en": "Goodput against an objective"
+        },
+        {
+          "ar": "المنحنيات بدلًا من الأرقام المنفردة",
+          "en": "Curves instead of single numbers"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الجدولة والمُكيِّفات داخل المحرك",
+        "en": "Scheduling and Adapters in the Engine"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التجميع المستمر (Continuous Batching) والتحكم في القبول",
+          "en": "Continuous batching and admission control"
+        },
+        {
+          "ar": "أثر الأوامر الطويلة في القصيرة",
+          "en": "The effect of long prompts on short ones"
+        },
+        {
+          "ar": "مُكيِّفات كثيرة على نموذج أساسي واحد",
+          "en": "Many adapters on one base model"
+        },
+        {
+          "ar": "المخرجات المهيكلة (Structured Outputs) في فك الترميز",
+          "en": "Structured outputs in decoding"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تكلفة أقل بالجودة نفسها",
+        "en": "Lower Cost at the Same Quality"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الأوزان المجزأة كميًا داخل المحرك",
+          "en": "Quantized weights in the engine"
+        },
+        {
+          "ar": "دقة الذاكرة المؤقتة والتزامن",
+          "en": "Cache precision and concurrency"
+        },
+        {
+          "ar": "فك الترميز التخميني",
+          "en": "Speculative decoding"
+        },
+        {
+          "ar": "اختيار المسرِّع المناسب للحِمل",
+          "en": "Choice of accelerator for the workload"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوسع عبر النسخ والبطاقات",
+        "en": "Scaling Across Replicas and Cards"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفصل بين مرحلة معالجة الأمر وفك الترميز",
+          "en": "Disaggregated prefill and decode"
+        },
+        {
+          "ar": "التوجيه عبر النسخ",
+          "en": "Routing across replicas"
+        },
+        {
+          "ar": "الاصطفاف وتأخير الذيل (Tail Latency)",
+          "en": "Queueing and tail latency"
+        },
+        {
+          "ar": "نموذج واحد على بطاقتين",
+          "en": "One model on two cards"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لضبط خدمة ضعيفة الأداء لتحقق أهدافها بأقل تكلفة، مع مناقشته مباشرة.",
+        "en": "A project to tune an under-performing service to meet its objectives at the lowest cost, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 6,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 0,
+      "AE5": 92,
+      "AE6": 0,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تشغيل أنظمة تعلم الآلة والنماذج اللغوية ومراقبتها",
+      "en": "Operating and monitoring machine learning and language model systems"
+    },
+    {
+      "ar": "تشغيل أحمال الذكاء الاصطناعي على عنقود مشترك",
+      "en": "Running AI workloads on a shared cluster"
+    },
+    {
+      "ar": "حساب تكلفة تطبيقات النماذج اللغوية وخفضها",
+      "en": "Computing and reducing the cost of language model applications"
+    },
+    {
+      "ar": "حساب المئينات وقراءة المدرج التكراري (Histogram) للتأخير",
+      "en": "Computing percentiles and reading a latency histogram"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

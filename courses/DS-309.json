@@ -1,0 +1,198 @@
+{
+  "id": "DS-309",
+  "title": {
+    "ar": "علم البيانات المسؤول: الخصوصية والإنصاف والتوثيق",
+    "en": "Responsible Data Science: Privacy, Fairness and Documentation"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في علم البيانات المسؤول، يناسب المحللين وعلماء البيانات ممن يجيدون تدريب المصنِّفات وتقييمها ويعرفون الممارسة المسؤولة للبيانات، يركز على كشف البيانات الشخصية وخطر الإفصاح، والنشر الآمن بالخصوصية التباينية (Differential Privacy)، وتدقيق الإنصاف (Fairness) والتوثيق، ليمكّنك من إعداد ملف إصدار لنموذج أو بيانات بأدلة على الخصوصية والإنصاف.",
+    "en": "A training program in responsible data science. It suits analysts and data scientists who can train and evaluate classifiers and know responsible data practice. It focuses on finding personal data and disclosure risk, safe release with differential privacy, and fairness audits and documentation. It enables you to prepare a release pack for a model or dataset with evidence on privacy and fairness."
+  },
+  "objectives": [
+    {
+      "ar": "كشف البيانات الشخصية في الجداول والنصوص الحرة واختيار ضابط الإصدار المناسب",
+      "en": "Find personal data in tables and free text, and choose a suitable release control"
+    },
+    {
+      "ar": "قياس خطر إعادة تحديد الهوية (Re-Identification) وخفضه مع تتبع المنفعة التحليلية",
+      "en": "Measure and reduce re-identification risk while tracking analytic utility"
+    },
+    {
+      "ar": "حساب أعداد محمية بالخصوصية التباينية واختبارها أمام هجمات الفروق (Differencing Attacks)",
+      "en": "Compute differentially private counts and test them against differencing attacks"
+    },
+    {
+      "ar": "إعداد نسخة اختبار مُخفاة البيانات (Masked) وقياس أداء مرشِّح المخرجات",
+      "en": "Prepare a masked test copy and measure the performance of an output filter"
+    },
+    {
+      "ar": "تدقيق نموذج فرز بمقاييس الإنصاف بحسب الفئات وتقييم أسلوبين للتخفيف",
+      "en": "Audit a screening model with fairness metrics by group, and evaluate two mitigations"
+    },
+    {
+      "ar": "بناء بطاقة مجموعة البيانات (Datasheet) وبيان الاستخدام المقصود ودرجات المخاطر",
+      "en": "Build a datasheet, an intended-use statement and risk scores"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تحديد البيانات الشخصية",
+        "en": "Finding the Personal Data"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "كشف البيانات الشخصية وصيغ المعرِّفات",
+          "en": "Finding personal data and identifier formats"
+        },
+        {
+          "ar": "ضوابط الإصدار: الضمان والتكلفة",
+          "en": "Release controls: guarantee and cost"
+        },
+        {
+          "ar": "هجمات الربط (Linkage Attacks)",
+          "en": "Linkage attacks"
+        },
+        {
+          "ar": "قياس خطر الإفصاح",
+          "en": "Measuring disclosure risk"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإصدار بمخاطر أقل",
+        "en": "Release with Less Risk"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التعميم والحجب",
+          "en": "Generalization and suppression"
+        },
+        {
+          "ar": "الخصوصية التباينية للأعداد",
+          "en": "Differential privacy for counts"
+        },
+        {
+          "ar": "هجمات الفروق على الحد الأدنى لحجم المجموعة",
+          "en": "Differencing attacks on minimum-group rules"
+        },
+        {
+          "ar": "الإخفاء مع حفظ الصيغة ومرشِّحات المخرجات",
+          "en": "Format-preserving masking and output filters"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تدقيق الإنصاف",
+        "en": "Fairness Audit"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مقاييس الإنصاف بحسب الفئات وتقاطعاتها",
+          "en": "Fairness metrics by group and intersection"
+        },
+        {
+          "ar": "معايير الإنصاف المتعارضة",
+          "en": "Conflicting fairness criteria"
+        },
+        {
+          "ar": "الإشراف بعد الإصدار",
+          "en": "Oversight after release"
+        },
+        {
+          "ar": "التخفيف وتكلفته",
+          "en": "Mitigation and its cost"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوثيق والتقييم",
+        "en": "Documentation and Assessment"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "بطاقات مجموعات البيانات",
+          "en": "Datasheets"
+        },
+        {
+          "ar": "الاستخدام المقصود والأداء بحسب الفئات",
+          "en": "Intended use and performance by group"
+        },
+        {
+          "ar": "درجات مخاطر معلَّلة بالأدلة",
+          "en": "Risk scores argued from evidence"
+        },
+        {
+          "ar": "الأدلة وراء ادعاء الإنصاف",
+          "en": "Evidence behind a fairness claim"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف إصدار لنموذج تخصيص، يشمل تدقيق الإنصاف وقياس المخاطر، مع مراجعته.",
+        "en": "A project to prepare a release pack for an allocation model, with a fairness audit and measured risk, and a review."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 4,
+      "DS2": 2,
+      "DS3": 2,
+      "DS4": 2,
+      "DS5": 0,
+      "DS6": 81,
+      "DS7": 9
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة للبيانات في التحليل",
+      "en": "The basics of responsible data practice in analysis"
+    },
+    {
+      "ar": "حساب معدلات الخطأ ونطاقات الثقة (Confidence Intervals) للنسب",
+      "en": "Computing error rates and confidence intervals for proportions"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

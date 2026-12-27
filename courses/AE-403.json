@@ -1,0 +1,206 @@
+{
+  "id": "AE-403",
+  "title": {
+    "ar": "هندسة الاعتمادية لخدمات الذكاء الاصطناعي",
+    "en": "Reliability Engineering for AI Services"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في هندسة الاعتمادية (Reliability Engineering) لخدمات الذكاء الاصطناعي، يناسب المهندسين ممن يجيدون تشغيل خدمات الذكاء الاصطناعي ومراقبتها وإطلاقها على مراحل، يركز على أهداف مستوى الخدمة (Service Level Objectives) وميزانيات الأخطاء (Error Budgets)، والسعة والأوضاع المخفَّضة (Degraded Modes)، والحوادث وسلامة الإطلاق، ليمكّنك من مراجعة جاهزية خدمة ذكاء اصطناعي للإنتاج وتحديد شروط إطلاقها.",
+    "en": "A training program in reliability engineering for AI services. It suits engineers who can operate AI services, monitor them and release them in stages. It focuses on service level objectives and error budgets, capacity and degraded modes, and incidents and release integrity. It enables you to review an AI service's readiness for production and set its launch conditions."
+  },
+  "objectives": [
+    {
+      "ar": "تصميم أهداف مستوى الخدمة للتوفر (Availability) والتأخير (Latency) وجودة الإجابات مع ميزانيات الأخطاء",
+      "en": "Design service level objectives for availability, latency and answer quality, with error budgets"
+    },
+    {
+      "ar": "تحديد السعة وحدود القبول التي تحفظ الأهداف عند فقدان منطقة توفر (Availability Zone)",
+      "en": "Decide the capacity and admission limits that keep the objectives when an availability zone is lost"
+    },
+    {
+      "ar": "تصميم أوضاع مخفَّضة لحالات الحمل الزائد وتعطل التبعيات (Dependencies)",
+      "en": "Design degraded modes for overload and dependency failure"
+    },
+    {
+      "ar": "قيادة تمرين محاكاة حادثة (Incident Drill) وكتابة مراجعة الحادثة دون لوم (Blameless Review)",
+      "en": "Lead an incident drill and write a blameless review"
+    },
+    {
+      "ar": "بناء بوابة إطلاق تتحقق من تواقيع النماذج وقائمة مكوناتها (Bill of Materials) وتراخيصها",
+      "en": "Build a release gate that verifies model signatures, bills of materials and licenses"
+    },
+    {
+      "ar": "مراجعة جاهزية خدمة ذكاء اصطناعي لفريق آخر وتحديد شروط إطلاقها",
+      "en": "Review the readiness of another team's AI service and set its launch conditions"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "أهداف مستوى الخدمة",
+        "en": "Service Level Objectives"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "طرق تعطل خدمات الذكاء الاصطناعي",
+          "en": "Ways AI services fail"
+        },
+        {
+          "ar": "مؤشرات التأخير وجودة الإجابات",
+          "en": "Indicators for latency and answer quality"
+        },
+        {
+          "ar": "الأهداف وميزانيات الأخطاء",
+          "en": "Objectives and error budgets"
+        },
+        {
+          "ar": "أهداف المهام متعددة الخطوات",
+          "en": "Objectives for multi-step tasks"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "السعة والأعطال",
+        "en": "Capacity and Failure"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "هامش السعة (Headroom) ونطاقات الفشل (Failure Domains)",
+          "en": "Headroom and failure domains"
+        },
+        {
+          "ar": "التحكم في القبول (Admission Control) وإسقاط الحمل (Load Shedding)",
+          "en": "Admission control and load shedding"
+        },
+        {
+          "ar": "الأوضاع المخفَّضة والنماذج الاحتياطية",
+          "en": "Degraded modes and fallback models"
+        },
+        {
+          "ar": "تجارب الفوضى (Chaos Experiments)",
+          "en": "Chaos experiments"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحوادث وسياسة الإطلاق",
+        "en": "Incidents and Release Policy"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اكتشاف التراجعات الصامتة",
+          "en": "Detection of silent regressions"
+        },
+        {
+          "ar": "أدوار الاستجابة للحادثة وسجلات القرارات",
+          "en": "Incident roles and decision logs"
+        },
+        {
+          "ar": "سياسة ميزانية الأخطاء للإطلاقات",
+          "en": "Error-budget policy for releases"
+        },
+        {
+          "ar": "التعلم من الحوادث",
+          "en": "Learning from incidents"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "سلامة الإطلاق والجاهزية",
+        "en": "Release Integrity and Readiness"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "سلسلة إمداد النماذج",
+          "en": "The model supply chain"
+        },
+        {
+          "ar": "توقيع ملفات النماذج والتحقق منها",
+          "en": "Signing and verifying model files"
+        },
+        {
+          "ar": "قوائم المكونات وسياسة القبول",
+          "en": "Bills of materials and admission policy"
+        },
+        {
+          "ar": "مراجعات الجاهزية للإنتاج",
+          "en": "Production readiness reviews"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لمراجعة جاهزية خدمة ذكاء اصطناعي للإنتاج، مع مناقشة القرار أمام لجنة.",
+        "en": "A project to review an AI service's readiness for production, with a defense of the decision before a panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 2,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 71,
+      "AE5": 8,
+      "AE6": 10,
+      "AE7": 9
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تشغيل أنظمة تعلم الآلة والنماذج اللغوية (Language Models) ومراقبتها",
+      "en": "Operating and monitoring machine learning and language model systems"
+    },
+    {
+      "ar": "تشغيل الحاويات (Containers) على عنقود",
+      "en": "Running containers on a cluster"
+    },
+    {
+      "ar": "كتابة قواعد التنبيه على مقاييس الخدمة",
+      "en": "Writing alerting rules on service metrics"
+    },
+    {
+      "ar": "إطلاق خدمة على مراحل، مثل الإطلاق المحدود التجريبي (Canary Release)",
+      "en": "Releasing a service in stages, such as a canary release"
+    },
+    {
+      "ar": "تحديد حجم خدمة النماذج انطلاقًا من اختبار الحمل",
+      "en": "Sizing a model-serving deployment from a load test"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

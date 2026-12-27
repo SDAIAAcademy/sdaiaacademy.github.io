@@ -1,0 +1,158 @@
+{
+  "id": "FN-102",
+  "title": {
+    "ar": "سطر الأوامر وGit والمشاريع القابلة لإعادة الإنتاج",
+    "en": "Command Line, Git and Reproducible Projects"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في سطر الأوامر وGit والمشاريع القابلة لإعادة الإنتاج، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن يعرفون أساسيات البرمجة بلغة بايثون، يركز على العمل في سطر الأوامر، والتعاون بالفروع (Branches) وطلبات الدمج (Pull Requests)، والاختبارات والتكامل المستمر (Continuous Integration)، ليمكّنك من نشر مشروع يعيد الآخرون إنتاج نتائجه من ملف README.",
+    "en": "A training program in the command line, Git and reproducible projects. It suits graduates and career changers who know the basics of Python programming. It focuses on working in the command line, collaborating with branches and pull requests, and tests and continuous integration. It enables you to publish a project whose results others can reproduce from its README."
+  },
+  "objectives": [
+    {
+      "ar": "شرح ما يسجله الإيداع (Commit) والفرع والدمج وطلب الدمج، وطريقة التراجع الآمن عن كل منها",
+      "en": "Explain what commits, branches, merges and pull requests record, and how to undo each safely"
+    },
+    {
+      "ar": "تحديد مواضع تسرب الأسرار والبيانات الشخصية والملفات الكبيرة إلى المشروع",
+      "en": "Identify where secrets, personal data and large files leak into a project"
+    },
+    {
+      "ar": "فحص الملفات وتلخيصها بسلاسل أوامر الصدفة (Shell Pipelines) دون كتابة برنامج",
+      "en": "Inspect and summarize files with shell pipelines, without writing a program"
+    },
+    {
+      "ar": "دمج التغييرات بالفروع وتعليقات المراجعة وحل تعارضات الدمج",
+      "en": "Integrate changes with branches and review comments, and resolve merge conflicts"
+    },
+    {
+      "ar": "تهيئة بيئة مشروع بملف تثبيت الإصدارات (Lock File) تُنشأ بالصورة نفسها على أي جهاز",
+      "en": "Configure a project environment with a lock file that installs identically on any machine"
+    },
+    {
+      "ar": "كتابة اختبارات تعمل ضمن التكامل المستمر وملف README يعرض النتائج المقيسة",
+      "en": "Write tests that run in continuous integration and a README that reports measured results"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الصدفة والسجل",
+        "en": "Shell and History"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العمل في الصدفة",
+          "en": "Working in the shell"
+        },
+        {
+          "ar": "سلاسل الأوامر على النصوص",
+          "en": "Pipelines over text"
+        },
+        {
+          "ar": "الإيداعات الأولى",
+          "en": "First commits"
+        },
+        {
+          "ar": "قراءة السجل والتراجع عن التغييرات",
+          "en": "Reading history and undoing changes"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التعاون وتثبيت البيئة",
+        "en": "Collaboration and Locked Environments"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفروع وطلبات الدمج",
+          "en": "Branches and pull requests"
+        },
+        {
+          "ar": "تعارضات الدمج",
+          "en": "Merge conflicts"
+        },
+        {
+          "ar": "البيئات وملفات تثبيت الإصدارات",
+          "en": "Environments and lock files"
+        },
+        {
+          "ar": "الأسرار والملفات الكبيرة",
+          "en": "Secrets and large files"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاختبار والأتمتة وعرض النتائج",
+        "en": "Testing, Automation and Reporting"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اختبارات العمليات الحسابية",
+          "en": "Tests for calculations"
+        },
+        {
+          "ar": "التكامل المستمر",
+          "en": "Continuous integration"
+        },
+        {
+          "ar": "ملف README يعرض النتائج",
+          "en": "A README that reports results"
+        },
+        {
+          "ar": "إعادة الإنتاج من ملف README",
+          "en": "Reproduction from a README"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لنشر مستودع صغير قابل لإعادة الإنتاج باختباراته، مع مناقشته مباشرة.",
+        "en": "A project to publish a small reproducible repository with its tests, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "تشغيل برنامج بلغة بايثون من سطر الأوامر",
+      "en": "Running a Python script from the command line"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

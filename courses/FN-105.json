@@ -1,0 +1,162 @@
+{
+  "id": "FN-105",
+  "title": {
+    "ar": "كيف يعمل تعلم الآلة والنماذج اللغوية",
+    "en": "How Machine Learning and Language Models Work"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "introductory",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في آلية عمل تعلم الآلة (Machine Learning) والنماذج اللغوية (Language Models)، يناسب الخريجين والراغبين في تغيير مسارهم المهني ممن يعرفون أساسيات البرمجة بلغة بايثون والرياضيات لتعلم الآلة، يركز على تدريب النماذج وتقييمها، وتسرُّب البيانات (Data Leakage)، وتوليد النصوص وحدود النماذج اللغوية، ليمكّنك من مقارنة نماذج تعلم الآلة وتحديد حدود ما يُدّعى عنها، ويؤهلك لبرنامج الممارسة المسؤولة للبيانات والذكاء الاصطناعي في المملكة.",
+    "en": "A training program in how machine learning and language models work. It suits graduates and career changers who know the basics of Python programming and mathematics for machine learning. It focuses on training and evaluating models, data leakage, and text generation and the limits of language models. It enables you to compare machine learning models and identify the limits of claims about them, and qualifies you for the Responsible Data and AI Practice in the Kingdom program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح كيفية تعلم النموذج من الأمثلة بتقليل دالة الخسارة (Loss Function)",
+      "en": "Explain how a model learns from examples by reducing a loss function"
+    },
+    {
+      "ar": "مقارنة خط أساس (Baseline) بنموذجين باستخدام التقسيم إلى تدريب وتحقق واختبار والتحقق التقاطعي (Cross-Validation)",
+      "en": "Compare a baseline with two models using a train, validation and test split and cross-validation"
+    },
+    {
+      "ar": "تحديد تسرُّب الهدف وتسرُّب التكرار والتسرُّب الزمني وشرح كيف يضخّم كل منها الدرجة",
+      "en": "Identify target, duplicate and temporal leakage and explain how each inflates a score"
+    },
+    {
+      "ar": "حساب الإحكام (Precision) والاستدعاء (Recall) واختيار عتبة تناسب تكلفة الأخطاء",
+      "en": "Compute precision and recall and choose a threshold that suits the cost of errors"
+    },
+    {
+      "ar": "وصف تقسيم النموذج اللغوي للنص إلى وحدات (Tokens) وتنبئه بالوحدة التالية",
+      "en": "Describe how a language model splits text into tokens and predicts the next one"
+    },
+    {
+      "ar": "تحديد حدود ادعاء عن نموذج، مثل اختلاق المعلومات وتلوث الاختبارات المرجعية (Benchmark Contamination)",
+      "en": "Identify the limits of a claim about a model, such as fabrication and benchmark contamination"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "النماذج من الأمثلة",
+        "en": "Models from Examples"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التعلم خطوة بخطوة يدويًا",
+          "en": "Learning step by step by hand"
+        },
+        {
+          "ar": "التدريب والاختبار",
+          "en": "Training and testing"
+        },
+        {
+          "ar": "فرط التخصيص (Overfitting)",
+          "en": "Overfitting"
+        },
+        {
+          "ar": "العتبات وتكلفة الأخطاء",
+          "en": "Thresholds and the cost of errors"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التقييم والتسرُّب",
+        "en": "Evaluation and Leakage"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التحقق التقاطعي",
+          "en": "Cross-validation"
+        },
+        {
+          "ar": "أثر التسرُّب في الدرجة",
+          "en": "The effect of leakage on a score"
+        },
+        {
+          "ar": "الخطأ حسب الفئات الفرعية",
+          "en": "Error by subgroup"
+        },
+        {
+          "ar": "الوحدات والتنبؤ بالوحدة التالية",
+          "en": "Tokens and next-token prediction"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النماذج اللغوية وحدودها",
+        "en": "Language Models and Their Limits"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أخذ العينات (Sampling) وتباين المخرجات",
+          "en": "Sampling and variability of outputs"
+        },
+        {
+          "ar": "نافذة السياق (Context Window) واسترجاع المعلومات منها",
+          "en": "The context window and recall from it"
+        },
+        {
+          "ar": "اختلاق المعلومات وتأسيس الإجابات (Grounding) على المصادر",
+          "en": "Fabrication and grounding answers in sources"
+        },
+        {
+          "ar": "قراءة أدلة الذكاء الاصطناعي",
+          "en": "Reading AI evidence"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد تقرير نمذجة على بيانات جديدة وبيان بسلوك نموذج لغوي، مع مناقشته.",
+        "en": "A project to prepare a modeling report on new data and a behavior sheet for a language model, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "none",
+    "domains": {}
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "أساسيات الجبر الخطي والتفاضل والاحتمال",
+      "en": "The basics of linear algebra, calculus and probability"
+    },
+    {
+      "ar": "تحميل جدول في إطار بيانات (Dataframe) وحساب نسبة منه",
+      "en": "Loading a table into a dataframe and computing a proportion"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

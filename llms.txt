@@ -6,14 +6,15 @@ SDAIA Academy publishes this catalog of courses in data and artificial intellige
 
 - [The courses of the learning paths in one file](https://sdaiaacademy.github.io/llms-full.txt)
 - [Learning paths](https://sdaiaacademy.github.io/en/paths/index.md)
+- [Course metadata](https://sdaiaacademy.github.io/en/metadata/index.html)
 
 ## Start here
 
-- [Productivity](https://sdaiaacademy.github.io/productivity/): 4 days and a capstone day, Available
+- [Boosting Productivity with AI](https://sdaiaacademy.github.io/productivity/): 4 days and a capstone day, Available
 
 ## Foundations
 
-- [FN-101 · Python for Data and AI Work](https://sdaiaacademy.github.io/en/courses/FN-101.md): Level 100 · Explain, 26 h, Available; Needs: Productivity
+- [FN-101 · Python for Data and AI Work](https://sdaiaacademy.github.io/en/courses/FN-101.md): Level 100 · Explain, 26 h, Available; Needs: Boosting Productivity with AI
 - [FN-102 · Command Line, Git and Reproducible Projects](https://sdaiaacademy.github.io/en/courses/FN-102.md): Level 100 · Explain, 21 h, Available; Needs: FN-101
 - [FN-103 · Mathematics for Machine Learning: Vectors, Gradients and Probability](https://sdaiaacademy.github.io/en/courses/FN-103.md): Level 100 · Explain, 26 h, Available; Needs: FN-101
 - [FN-104 · SQL and Data Wrangling](https://sdaiaacademy.github.io/en/courses/FN-104.md): Level 100 · Explain, 26 h, Available; Needs: FN-101

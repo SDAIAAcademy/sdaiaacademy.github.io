@@ -1,0 +1,202 @@
+{
+  "id": "AE-305",
+  "title": {
+    "ar": "تشغيل أنظمة تعلّم الآلة والنماذج اللغوية",
+    "en": "Operating Machine Learning and Language Model Systems"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تشغيل أنظمة تعلم الآلة (Machine Learning) والنماذج اللغوية (Language Models)، يناسب المهندسين ممن يجيدون نشر خدمات الذكاء الاصطناعي وبناء الوكلاء (Agents)، يركز على إدارة الإصدارات وبوابات الاعتماد (Promotion Gates)، والتسليم وقابلية الرصد (Observability)، وتشغيل الوكلاء والتعامل مع الحوادث، ليمكّنك من إطلاق تغييرات النماذج والوكلاء ومراقبتها والتراجع عنها عند الحاجة.",
+    "en": "A training program in operating machine learning and language model systems. It suits engineers who can deploy AI services and build agents. It focuses on versioning and promotion gates, delivery and observability, and operating agents and handling incidents. It enables you to release changes to models and agents, monitor them and roll them back when needed."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد ملف وصف الإطلاق (Release Manifest) يجمع البيانات والنموذج والأوامر والأدوات في وحدة واحدة",
+      "en": "Prepare a release manifest that joins data, model, prompts and tools in one unit"
+    },
+    {
+      "ar": "بناء سير عمل (Pipeline) لإعادة التدريب ببوابة تقارن النموذج المنافس بالنموذج المعتمد",
+      "en": "Build a retraining pipeline with a gate that compares the challenger with the current model"
+    },
+    {
+      "ar": "إطلاق تغييرات النماذج اللغوية عبر بوابة تقييم وإطلاق محدود تجريبي (Canary Release)",
+      "en": "Release language model changes through an evaluation gate and a canary release"
+    },
+    {
+      "ar": "تهيئة آثار التنفيذ (Traces) ومراقبات الانحراف (Drift) وحدود التنبيه بحسب التكلفة",
+      "en": "Configure traces, drift monitors and cost-based alert thresholds"
+    },
+    {
+      "ar": "تشخيص حادثة وكيل بإعادة تشغيل آثار التنفيذ وإصلاح سببها",
+      "en": "Diagnose an agent incident by replaying traces, and fix its cause"
+    },
+    {
+      "ar": "تفسير تغير مقياس الجودة بعد إطلاق واتخاذ قرار بالإبقاء عليه أو التراجع عنه",
+      "en": "Explain a change in a quality metric after a release, and decide whether to keep the release"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "إدارة الإصدارات والبناء",
+        "en": "Versioning and Building"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العناصر التي تغيّر السلوك",
+          "en": "Elements that change behavior"
+        },
+        {
+          "ar": "سجلات النماذج والسلالة (Lineage)",
+          "en": "Registries and lineage"
+        },
+        {
+          "ar": "سير العمل مع التحقق",
+          "en": "Pipelines with validation"
+        },
+        {
+          "ar": "بوابات الاعتماد",
+          "en": "Promotion gates"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التسليم",
+        "en": "Delivery"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التسليم المستمر (Continuous Delivery) للنماذج",
+          "en": "Continuous delivery for models"
+        },
+        {
+          "ar": "إصدارات النماذج اللغوية",
+          "en": "Language model releases"
+        },
+        {
+          "ar": "إحصاءات قرار الإطلاق المحدود التجريبي",
+          "en": "The statistics of a canary decision"
+        },
+        {
+          "ar": "التمييز بين تحول مزيج الطلبات وتغير النموذج",
+          "en": "Request mix shift versus model change"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "قابلية الرصد",
+        "en": "Observability"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "آثار تنفيذ تحدد الإصدار",
+          "en": "Traces that name the release"
+        },
+        {
+          "ar": "الانحراف والتسميات (Labels) المتأخرة",
+          "en": "Drift and delayed labels"
+        },
+        {
+          "ar": "التنبيهات المفيدة",
+          "en": "Useful alerts"
+        },
+        {
+          "ar": "سياسات إعادة التدريب والتحديث",
+          "en": "Retraining and refresh policies"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تشغيل الوكلاء",
+        "en": "Operating Agents"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الوكيل بوصفه حزمة متكاملة",
+          "en": "The agent as a bundle"
+        },
+        {
+          "ar": "التنفيذ القابل للاستئناف (Durable Execution) وإعادة المحاولة الآمنة",
+          "en": "Durable execution and safe retries"
+        },
+        {
+          "ar": "إعادة إنتاج الحوادث",
+          "en": "Reproduction of incidents"
+        },
+        {
+          "ar": "الميزانيات والبوابات والإيقاف الفوري",
+          "en": "Budgets, gateways and kill switches"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإدارة أسبوع إطلاق محاكى فيه أعطال متعددة، مع مناقشة القرارات مباشرة.",
+        "en": "A project to run a simulated release week with several faults, with a live defense of the decisions."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 10,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 86,
+      "AE5": 0,
+      "AE6": 2,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "نشر نموذج في خدمة مراقَبة",
+      "en": "Deploying a model as a monitored service"
+    },
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "بناء وكيل يستدعي الأدوات",
+      "en": "Building an agent that calls tools"
+    },
+    {
+      "ar": "قراءة تقرير تقييم فيه نسب اجتياز ونطاقات ثقة (Confidence Intervals)",
+      "en": "Reading an evaluation report with pass rates and confidence intervals"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "DS-401",
+  "title": {
+    "ar": "النمذجة البايزية واتخاذ القرارات في ظل عدم اليقين",
+    "en": "Bayesian Modeling and Decisions under Uncertainty"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في النمذجة البايزية (Bayesian Modeling) واتخاذ القرارات في ظل عدم اليقين، يناسب علماء البيانات ممن يجيدون بناء النماذج الخطية المُعمَّمة (Generalized Linear Models)، يركز على التوزيعات السابقة (Priors) واللاحقة (Posteriors)، والنماذج الهرمية (Hierarchical Models)، وفحص النماذج والخسارة المتوقعة (Expected Loss)، ليمكّنك من بناء نموذج بايزي واتخاذ قرار مبني على الخسارة المتوقعة.",
+    "en": "A training program in Bayesian modeling and decisions under uncertainty. It suits data scientists who can build generalized linear models. It focuses on priors and posteriors, hierarchical models, and model checking and expected loss. It enables you to build a Bayesian model and make a decision based on expected loss."
+  },
+  "objectives": [
+    {
+      "ar": "تنفيذ مسار عمل بايزي من محاكاة التوزيعات السابقة إلى تشخيص الحساب",
+      "en": "Implement a Bayesian workflow from prior simulation to computation diagnosis"
+    },
+    {
+      "ar": "تصميم نموذج هرمي لمناطق متفاوتة البيانات والدفاع عن درجة التجميع (Pooling) فيه",
+      "en": "Design a hierarchical model for districts with unequal data, and defend its pooling"
+    },
+    {
+      "ar": "تقييم نماذج متنافسة بالفحوص التنبؤية اللاحقة (Posterior Predictive Checks) والتحقق التقاطعي (Cross-Validation)",
+      "en": "Evaluate competing models with posterior predictive checks and cross-validation"
+    },
+    {
+      "ar": "تشخيص خطأ في تنفيذ نموذج باسترداد المعلَّمات (Parameter Recovery)",
+      "en": "Diagnose an error in a model implementation by parameter recovery"
+    },
+    {
+      "ar": "اختيار الخطة ذات الخسارة المتوقعة الأقل وتقدير قيمة المعلومات الإضافية",
+      "en": "Choose the plan with the lowest expected loss, and estimate the value of further information"
+    },
+    {
+      "ar": "مراجعة تحليل بايزي أعده محلل آخر",
+      "en": "Review another analyst's Bayesian analysis"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "من التوزيعات السابقة إلى اللاحقة",
+        "en": "From Priors to Posteriors"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النماذج المولِّدة للبيانات",
+          "en": "Models that generate data"
+        },
+        {
+          "ar": "توزيعات سابقة يمكن الدفاع عنها",
+          "en": "Priors that can be defended"
+        },
+        {
+          "ar": "الملاءمة بخوارزمية مونت كارلو الهاملتونية (Hamiltonian Monte Carlo)",
+          "en": "Fitting with Hamiltonian Monte Carlo"
+        },
+        {
+          "ar": "قراءة نتائج الحساب",
+          "en": "Reading the computation"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التجميع عبر المناطق",
+        "en": "Pooling Across Districts"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "انعدام التجميع والتجميع الجزئي والتجميع الكامل",
+          "en": "No, partial and complete pooling"
+        },
+        {
+          "ar": "المتغيرات المفسرة على مستوى المجموعة",
+          "en": "Group-level predictors"
+        },
+        {
+          "ar": "النماذج غير المتمركزة (Non-Centered Models)",
+          "en": "Non-centered models"
+        },
+        {
+          "ar": "نقص الإبلاغ بوصفه خطأ قياس",
+          "en": "Under-reporting as measurement error"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "كفاية النموذج",
+        "en": "Whether the Model Is Good Enough"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفحوص التنبؤية اللاحقة",
+          "en": "Posterior predictive checks"
+        },
+        {
+          "ar": "المقارنة بحسب الدقة التنبؤية",
+          "en": "Comparison by predictive accuracy"
+        },
+        {
+          "ar": "صحة الرموز البرمجية",
+          "en": "Correctness of the code"
+        },
+        {
+          "ar": "أثر التوزيعات السابقة",
+          "en": "The influence of the priors"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "القرارات البايزية",
+        "en": "Bayesian Decisions"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الخسارة المتوقعة وقرار بايز (Bayes Action)",
+          "en": "Expected loss and the Bayes action"
+        },
+        {
+          "ar": "الترتيب ولعنة المُحسِّن (Optimizer's Curse)",
+          "en": "Rankings and the optimizer's curse"
+        },
+        {
+          "ar": "قيمة المعلومات",
+          "en": "The value of information"
+        },
+        {
+          "ar": "مراجعة تحليل بايزي",
+          "en": "Review of a Bayesian analysis"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء نموذج بايزي ومذكرة قرار، مع مناقشة شفهية ومراجعة نموذج زميل.",
+        "en": "A project to build a Bayesian model and a decision memo, with an oral defense and a review of a peer's model."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 42,
+      "DS2": 0,
+      "DS3": 38,
+      "DS4": 10,
+      "DS5": 0,
+      "DS6": 0,
+      "DS7": 10
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء نماذج الانحدار وفحصها",
+      "en": "Building and checking regression models"
+    },
+    {
+      "ar": "المحاكاة من التوزيعات الاحتمالية وحساب دالة الإمكان (Likelihood)",
+      "en": "Simulating from probability distributions and computing a likelihood"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

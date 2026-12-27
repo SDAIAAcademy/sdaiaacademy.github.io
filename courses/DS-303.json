@@ -1,0 +1,194 @@
+{
+  "id": "DS-303",
+  "title": {
+    "ar": "الاستنتاج السببي من البيانات الرصدية",
+    "en": "Causal Inference from Observational Data"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الاستنتاج السببي (Causal Inference) من البيانات الرصدية (Observational Data)، يناسب المحللين وعلماء البيانات ممن يجيدون نمذجة الانحدار (Regression) ويعرفون تصميم التجارب، يركز على المخططات السببية (Causal Graphs)، والمطابقة (Matching) والترجيح (Weighting)، والفرق في الفروق (Difference-in-Differences) وانقطاع الانحدار (Regression Discontinuity)، ليمكّنك من تقدير أثر سببي من بيانات رصدية وبيان حساسيته للعوامل الخفية.",
+    "en": "A training program in causal inference from observational data. It suits analysts and data scientists who can build regression models and know how experiments are designed. It focuses on causal graphs, matching and weighting, and difference-in-differences and regression discontinuity. It enables you to estimate a causal effect from observational data and state its sensitivity to hidden factors."
+  },
+  "objectives": [
+    {
+      "ar": "صياغة مخطط سببي وتحديد المتغيرات التي ينبغي ضبطها",
+      "en": "Draft a causal graph and identify which variables to adjust for"
+    },
+    {
+      "ar": "تطبيق المطابقة بدرجة الميل (Propensity Score) والترجيح مع فحص التوازن (Balance)",
+      "en": "Apply propensity score matching and weighting, with balance checks"
+    },
+    {
+      "ar": "تطبيق الفرق في الفروق بمقدِّر يلائم التبني المتدرج (Staggered Adoption)",
+      "en": "Apply difference-in-differences with an estimator suited to staggered adoption"
+    },
+    {
+      "ar": "تنفيذ المجموعة الضابطة المصطنعة (Synthetic Control) وانقطاع الانحدار مع تشخيص كل منهما",
+      "en": "Implement synthetic control and regression discontinuity, each with its diagnostic"
+    },
+    {
+      "ar": "تقييم حساسية التقدير للإرباك (Confounding) غير المقيس",
+      "en": "Evaluate an estimate's sensitivity to unmeasured confounding"
+    },
+    {
+      "ar": "الدفاع عن استراتيجية تحديد لسؤال سببي مقارنةً ببديلين",
+      "en": "Defend an identification strategy for a causal question against two alternatives"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الأسئلة والمخططات",
+        "en": "Questions and Graphs"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "من السؤال إلى الكمية المستهدفة بالتقدير (Estimand)",
+          "en": "From a question to an estimand"
+        },
+        {
+          "ar": "المخططات السببية",
+          "en": "Causal graphs"
+        },
+        {
+          "ar": "المتغيرات التي ينبغي ضبطها",
+          "en": "Variables to adjust for"
+        },
+        {
+          "ar": "أسباب إخفاق المقارنات الساذجة",
+          "en": "Why naive comparisons fail"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاختيار على أساس المتغيرات المرصودة",
+        "en": "Selection on Observables"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "درجات الميل",
+          "en": "Propensity scores"
+        },
+        {
+          "ar": "المطابقة",
+          "en": "Matching"
+        },
+        {
+          "ar": "الترجيح",
+          "en": "Weighting"
+        },
+        {
+          "ar": "الجمع بين نموذج الناتج ونموذج المعالجة",
+          "en": "Combined outcome and treatment models"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البيانات الطولية والتوقيت",
+        "en": "Panels and Timing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الفرق في الفروق",
+          "en": "Difference-in-differences"
+        },
+        {
+          "ar": "دراسات الحدث (Event Studies)",
+          "en": "Event studies"
+        },
+        {
+          "ar": "التبني المتدرج",
+          "en": "Staggered adoption"
+        },
+        {
+          "ar": "المجموعة الضابطة المصطنعة",
+          "en": "Synthetic control"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العتبات والمصداقية",
+        "en": "Thresholds and Credibility"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "انقطاع الانحدار",
+          "en": "Regression discontinuity"
+        },
+        {
+          "ar": "فحص الانقطاع",
+          "en": "Checks on a discontinuity"
+        },
+        {
+          "ar": "الحساسية للإرباك الخفي",
+          "en": "Sensitivity to hidden confounding"
+        },
+        {
+          "ar": "اختيار التصميم",
+          "en": "Choice of a design"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإجراء تحليل رصدي باستراتيجيتين وتحليل للحساسية، مع مناقشته مباشرة.",
+        "en": "A project to carry out an observational analysis with two strategies and a sensitivity analysis, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 94,
+      "DS5": 4,
+      "DS6": 0,
+      "DS7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء نماذج الانحدار وفحصها",
+      "en": "Building and checking regression models"
+    },
+    {
+      "ar": "تصميم التجارب وتحليل نتائجها",
+      "en": "Designing experiments and analyzing their results"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "AE-310",
+  "title": {
+    "ar": "تكييف النماذج: الضبط الدقيق والتقطير والنماذج الصغيرة",
+    "en": "Model Adaptation: Fine-Tuning, Distillation and Small Models"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تكييف النماذج (Model Adaptation)، يناسب المهندسين ممن يجيدون تدريب الشبكات العصبية (Neural Networks) وبناء تطبيقات النماذج اللغوية (Language Models) ونشرها، يركز على تحديد الحاجة إلى التكييف والبيانات اللازمة له، وتدريب المُكيِّفات (Adapters) والتقطير (Distillation)، والتقييم وخدمة النماذج الصغيرة، ليمكّنك من تكييف نموذج صغير لمهمة محددة واتخاذ قرار باعتماده من عدمه.",
+    "en": "A training program in model adaptation. It suits engineers who can train neural networks, and build and deploy language model applications. It focuses on deciding whether to adapt and with what data, training adapters and distillation, and evaluating and serving small models. It enables you to adapt a small model to a specific task and decide whether to ship it."
+  },
+  "objectives": [
+    {
+      "ar": "تحليل إخفاقات نموذج واختيار الأوامر أو الاسترجاع أو الضبط أو التقطير لكل فئة",
+      "en": "Analyze a model's failures and choose prompting, retrieval, tuning or distillation for each class"
+    },
+    {
+      "ar": "إعداد مجموعة بيانات للضبط الدقيق (Fine-Tuning) خالية من التكرار والبيانات الشخصية",
+      "en": "Prepare a fine-tuning dataset free of duplicates and personal data"
+    },
+    {
+      "ar": "تدريب مُكيِّفات منخفضة الرتبة (Low-Rank) ضمن ذاكرة وحدة معالجة رسوميات (GPU) واحدة",
+      "en": "Train low-rank adapters within the memory of one GPU"
+    },
+    {
+      "ar": "ضبط مُرمِّز (Encoder) للتصنيف ومقارنته ببدائل أبسط",
+      "en": "Fine-tune an encoder for classification and compare it with simpler alternatives"
+    },
+    {
+      "ar": "تقييم النموذج المكيَّف مقارنةً بالأساسي وبنموذج أكبر في الجودة والسلامة",
+      "en": "Evaluate the adapted model against its base and a larger model on quality and safety"
+    },
+    {
+      "ar": "نشر نموذج صغير مجزَّأ كميًا (Quantized) بعدة مُكيِّفات وقياس تكلفته",
+      "en": "Deploy a quantized small model with several adapters and measure its cost"
+    },
+    {
+      "ar": "اتخاذ قرار باعتماد النموذج من عدمه بالموازنة بين الجودة والتكلفة والترخيص وموقع البيانات",
+      "en": "Decide whether to ship the model, weighing quality, cost, license and data placement"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تحديد الحاجة إلى التكييف",
+        "en": "Deciding Whether to Adapt"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المفاضلة بين الأوامر والاسترجاع والضبط والتقطير",
+          "en": "Prompting, retrieval, tuning and distillation compared"
+        },
+        {
+          "ar": "خط الأساس (Baseline) الذي يجب تجاوزه",
+          "en": "The baseline to beat"
+        },
+        {
+          "ar": "الضبط الدقيق لمُرمِّز من أجل التصنيف",
+          "en": "Fine-tuning an encoder for classification"
+        },
+        {
+          "ar": "تكلفة الخيارات وموقع تشغيلها",
+          "en": "Cost and placement of the options"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بيانات الضبط",
+        "en": "Data for Tuning"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البيانات من آثار التنفيذ (Traces) والتصحيحات",
+          "en": "Data from traces and corrections"
+        },
+        {
+          "ar": "التوليد بنموذج معلّم (Teacher Model) والتصفية",
+          "en": "Generation with a teacher model and filtering"
+        },
+        {
+          "ar": "قوالب المحادثة وصيغ استدعاء الأدوات",
+          "en": "Chat templates and tool-call formats"
+        },
+        {
+          "ar": "إزالة التكرار والتلوث والبيانات الشخصية",
+          "en": "Removal of duplicates, contamination and personal data"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تدريب المُكيِّفات والتقطير",
+        "en": "Training Adapters and Distillation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المُكيِّفات منخفضة الرتبة",
+          "en": "Low-rank adapters"
+        },
+        {
+          "ar": "المُكيِّفات المجزَّأة كميًا والذاكرة",
+          "en": "Quantized adapters and memory"
+        },
+        {
+          "ar": "الإعدادات المؤثرة",
+          "en": "Settings that matter"
+        },
+        {
+          "ar": "تقطير سلوك",
+          "en": "Distillation of a behavior"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التقييم والخدمة",
+        "en": "Evaluation and Serving"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التقييم المزدوج (Paired Evaluation) مقارنةً بالنموذج الأساسي",
+          "en": "Paired evaluation against the base model"
+        },
+        {
+          "ar": "التراجع في الأداء والسلامة بعد الضبط",
+          "en": "Regressions and safety after tuning"
+        },
+        {
+          "ar": "نموذج أساسي واحد بعدة مُكيِّفات",
+          "en": "One base model with several adapters"
+        },
+        {
+          "ar": "بطاقات النماذج ومذكرة القرار",
+          "en": "Model cards and the decision memo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتكييف نموذج صغير لمهمة مختارة وكتابة مذكرة قرار، مع مناقشته.",
+        "en": "A project to adapt a small model to a chosen task and write a decision memo, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 27,
+      "AE2": 52,
+      "AE3": 0,
+      "AE4": 2,
+      "AE5": 9,
+      "AE6": 8,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب شبكة عصبية صغيرة وأساسيات المحوِّلات والتضمينات",
+      "en": "Training a small neural network, and the basics of transformers and embeddings"
+    },
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "نشر نموذج في خدمة مراقَبة",
+      "en": "Deploying a model as a monitored service"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة والآمنة في هندسة الذكاء الاصطناعي",
+      "en": "The basics of responsible and secure AI engineering"
+    },
+    {
+      "ar": "مقارنة نظامين على مجموعة تقييم باختبار مزدوج",
+      "en": "Comparing two systems on an evaluation set with a paired test"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

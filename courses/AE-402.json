@@ -1,0 +1,206 @@
+{
+  "id": "AE-402",
+  "title": {
+    "ar": "معمارية حلول الذكاء الاصطناعي وتصميم المنصات",
+    "en": "AI Solution Architecture and Platform Design"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في معمارية حلول الذكاء الاصطناعي وتصميم المنصات، يناسب المهندسين ممن يجيدون بناء خدمات الذكاء الاصطناعي وتشغيلها وتأمينها، يركز على تحويل المتطلبات إلى معمارية، ومقارنة الخيارات وتوثيق القرارات، وتصميم المنصة المشتركة ومراجعة المعمارية، ليمكّنك من تصميم معمارية خدمة ومنصتها والدفاع عنها أمام لجنة.",
+    "en": "A training program in AI solution architecture and platform design. It suits engineers who can build, operate and secure AI services. It focuses on turning requirements into an architecture, comparing options and recording decisions, and shared platform design and architecture review. It enables you to design the architecture of a service and its platform, and defend it before a panel."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد سيناريوهات لسمات الجودة (Quality Attributes) بمستهدفات قابلة للقياس",
+      "en": "Prepare quality attribute scenarios with measurable targets"
+    },
+    {
+      "ar": "تصميم معمارية متكاملة بميزانية للتأخير (Latency) والتكلفة لكل طلب",
+      "en": "Design an end-to-end architecture with a latency and cost budget per request"
+    },
+    {
+      "ar": "تقييم ثلاثة خيارات للحل على الأقل، منها خيار غير توليدي، وتوثيق القرارات",
+      "en": "Evaluate at least three solution options, including a non-generative one, and record the decisions"
+    },
+    {
+      "ar": "تصميم منصة ذكاء اصطناعي مشتركة تشمل قبول النماذج وتعدد المستأجرين (Multi-Tenancy) والصمود",
+      "en": "Design a shared AI platform that covers model admission, multi-tenancy and resilience"
+    },
+    {
+      "ar": "تصميم معمارية مرجعية تتحقق من المطابقة تلقائيًا بدوال اللياقة (Fitness Functions)",
+      "en": "Design a reference architecture that checks conformance automatically with fitness functions"
+    },
+    {
+      "ar": "مراجعة معمارية فريق آخر بمنهجية منظمة لتحليل المفاضلات (Trade-Offs)",
+      "en": "Review another team's architecture with a structured trade-off method"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "من المتطلبات إلى المعمارية",
+        "en": "From Requirements to Architecture"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "دورة عمل المعماري في أنظمة الذكاء الاصطناعي",
+          "en": "The architect's loop for AI systems"
+        },
+        {
+          "ar": "سمات الجودة بالأرقام",
+          "en": "Quality attributes with numbers"
+        },
+        {
+          "ar": "الأنظمة واللوائح بوصفها قيدًا على التصميم",
+          "en": "Regulation as a design constraint"
+        },
+        {
+          "ar": "مخططات المعمارية بوصفها رموزًا برمجية",
+          "en": "Architecture views as code"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الخيارات والقرارات",
+        "en": "Options and Decisions"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الأنماط المعمارية وحالات استخدامها",
+          "en": "Architecture patterns and when each fits"
+        },
+        {
+          "ar": "التكلفة الإجمالية للملكية (Total Cost of Ownership) على 3 سنوات",
+          "en": "Total cost of ownership over 3 years"
+        },
+        {
+          "ar": "الارتهان للمورد (Lock-In) وخطط الخروج",
+          "en": "Lock-in and exit plans"
+        },
+        {
+          "ar": "سجلات القرار",
+          "en": "Decision records"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المنصة المشتركة",
+        "en": "The Shared Platform"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المنصة بوصفها منتجًا",
+          "en": "The platform as a product"
+        },
+        {
+          "ar": "فهرس النماذج والقبول والبوابة",
+          "en": "Model catalog, admission and the gateway"
+        },
+        {
+          "ar": "تعدد المستأجرين والسعة المشتركة",
+          "en": "Multi-tenancy and shared capacity"
+        },
+        {
+          "ar": "الصمود عبر المواقع",
+          "en": "Resilience across sites"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التصاميم المرجعية والمراجعات",
+        "en": "Reference Designs and Reviews"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المسارات الذهبية (Golden Paths)",
+          "en": "Golden paths"
+        },
+        {
+          "ar": "دوال اللياقة",
+          "en": "Fitness functions"
+        },
+        {
+          "ar": "مراجعة المعمارية المنظمة",
+          "en": "Structured architecture review"
+        },
+        {
+          "ar": "طلبات الاستثناء والجهات الراعية",
+          "en": "Deviation requests and sponsors"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتصميم معمارية خدمة حكومية والمنصة التي تعمل عليها، مع مناقشته أمام لجنة.",
+        "en": "A project to design the architecture of a government service and the platform it runs on, with a defense before a panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 11,
+      "AE5": 56,
+      "AE6": 10,
+      "AE7": 23
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تشغيل أنظمة تعلم الآلة والنماذج اللغوية ومراقبتها",
+      "en": "Operating and monitoring machine learning and language model systems"
+    },
+    {
+      "ar": "نمذجة التهديدات للوكلاء وتأمينهم",
+      "en": "Threat modeling and securing agents"
+    },
+    {
+      "ar": "كتابة مواصفات حالة استخدام وتقدير قيمتها",
+      "en": "Writing the specification and value case of a use case"
+    },
+    {
+      "ar": "حساب تكلفة تطبيقات النماذج اللغوية وخفضها",
+      "en": "Computing and reducing the cost of language model applications"
+    },
+    {
+      "ar": "تحديد أهداف مستوى الخدمة ومراجعة الجاهزية للإنتاج",
+      "en": "Setting service level objectives and reviewing production readiness"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

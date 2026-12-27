@@ -1,0 +1,194 @@
+{
+  "id": "AE-206",
+  "title": {
+    "ar": "أنظمة تعلم الآلة على جهاز واحد",
+    "en": "Machine Learning Systems on One Machine"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في أنظمة تعلم الآلة على جهاز واحد، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون تدريب شبكة عصبية (Neural Network) صغيرة، يركز على قياس الأداء وتحليله، وكفاءة الذاكرة والتدريب، وضغط النماذج وتصديرها، ليمكّنك من تحسين نموذج ليعمل ضمن ميزانية محددة للتأخير (Latency) والذاكرة مع حفظ جودته.",
+    "en": "A training program in machine learning systems on one machine. It suits graduates, early-career developers and software engineers who can train a small neural network. It focuses on measuring and profiling performance, memory and training efficiency, and compressing and exporting models. It enables you to optimize a model to run within a set latency and memory budget while keeping its quality."
+  },
+  "objectives": [
+    {
+      "ar": "شرح أثر الحوسبة وسعة الذاكرة وعرض نطاقها (Bandwidth) في التدريب والاستنتاج (Inference)",
+      "en": "Explain how compute, memory capacity and bandwidth limit training and inference"
+    },
+    {
+      "ar": "قياس زمن سير عمل البيانات وخطوة التدريب وإزالة أكبر اختناق",
+      "en": "Measure where time goes in a data pipeline and a training step, and remove the largest bottleneck"
+    },
+    {
+      "ar": "حساب الذاكرة اللازمة للنموذج ومطابقتها بالذروة المقيسة",
+      "en": "Compute the memory a model needs and check it against the measured peak"
+    },
+    {
+      "ar": "تطبيق الدقة المختلطة (Mixed Precision) والتجميع في حُزم (Batching) والترجمة البرمجية (Compilation) وعرض أثرها",
+      "en": "Apply mixed precision, batching and compilation, and report their effect"
+    },
+    {
+      "ar": "تطبيق التجزيء الكمي (Quantization) والتشذيب (Pruning) وتصدير النموذج إلى بيئة تشغيل قابلة للنقل",
+      "en": "Apply quantization and pruning, and export the model to a portable runtime"
+    },
+    {
+      "ar": "إعداد اختبار مرجعي (Benchmark) يضبط ظروف القياس ويعرض المئينات",
+      "en": "Prepare a benchmark that controls measuring conditions and reports percentiles"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "القياس أولًا",
+        "en": "Measurement First"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الحوسبة والذاكرة وعرض النطاق",
+          "en": "Compute, memory and bandwidth"
+        },
+        {
+          "ar": "المؤقتات وأدوات تحليل الأداء (Profilers)",
+          "en": "Timers and profilers"
+        },
+        {
+          "ar": "تحليل أداء خطوة تدريب",
+          "en": "Profiling a training step"
+        },
+        {
+          "ar": "إصلاح سير عمل مقيد بالمدخلات",
+          "en": "Repair of an input-bound pipeline"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الذاكرة وكفاءة التدريب",
+        "en": "Memory and Training Efficiency"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مواضع استهلاك الذاكرة",
+          "en": "Where memory goes"
+        },
+        {
+          "ar": "الدقة المختلطة",
+          "en": "Mixed precision"
+        },
+        {
+          "ar": "تجميع التدرجات ونقاط الحفظ (Checkpointing)",
+          "en": "Gradient accumulation and checkpointing"
+        },
+        {
+          "ar": "الترجمة البرمجية والدمج",
+          "en": "Compilation and fusion"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاستنتاج والضغط",
+        "en": "Inference and Compression"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التأخير ومعدل الإنتاجية (Throughput) والتجميع الديناميكي",
+          "en": "Latency, throughput and dynamic batching"
+        },
+        {
+          "ar": "نموذج لغوي صغير على الجهاز",
+          "en": "A small language model on the device"
+        },
+        {
+          "ar": "التجزيء الكمي",
+          "en": "Quantization"
+        },
+        {
+          "ar": "المفاضلة بين التشذيب ونموذج أصغر",
+          "en": "Pruning versus a smaller model"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التصدير والاختبار المرجعي",
+        "en": "Export and Benchmarking"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التصدير إلى بيئة تشغيل قابلة للنقل",
+          "en": "Export to a portable runtime"
+        },
+        {
+          "ar": "اختبار مرجعي جدير بالثقة",
+          "en": "A trustworthy benchmark"
+        },
+        {
+          "ar": "حفظ الجودة بعد التحسين",
+          "en": "Quality after optimization"
+        },
+        {
+          "ar": "مسار الطلب من الصورة إلى الإجابة",
+          "en": "The request path from photo to answer"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتحسين نموذج وفق ميزانية محددة وقياس أثر كل تغيير، مع مناقشته مباشرة.",
+        "en": "A project to optimize a model to a set budget and measure the effect of each change, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 9,
+      "AE2": 2,
+      "AE3": 0,
+      "AE4": 2,
+      "AE5": 83,
+      "AE6": 0,
+      "AE7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب شبكة عصبية صغيرة وأساسيات المحوِّلات والتضمينات",
+      "en": "Training a small neural network, and the basics of transformers and embeddings"
+    },
+    {
+      "ar": "قراءة مدرج تكراري (Histogram) وحساب المئين",
+      "en": "Reading a histogram and computing a percentile"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

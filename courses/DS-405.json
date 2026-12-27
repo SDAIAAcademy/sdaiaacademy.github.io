@@ -1,0 +1,198 @@
+{
+  "id": "DS-405",
+  "title": {
+    "ar": "إعداد البيانات على نطاق واسع: عقود البيانات والبيانات المصطنعة والخصوصية",
+    "en": "Data Preparation at Scale: Contracts, Synthetic Data and Privacy"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في إعداد البيانات على نطاق واسع، يناسب علماء البيانات ممن يجيدون بناء سير عمل البيانات (Pipelines) وقياس مخاطر الخصوصية، يركز على عقود البيانات (Data Contracts) بين الجهات المنتجة، والإعداد التزايدي للجداول الكبيرة، والبيانات المصطنعة (Synthetic Data) وميزانيات الخصوصية، ليمكّنك من إعداد حزمة إتاحة لمجموعة بيانات والدفاع عن شروطها.",
+    "en": "A training program in data preparation at scale. It suits data scientists who can build data pipelines and measure privacy risk. It focuses on data contracts between producers, incremental preparation of large tables, and synthetic data and privacy budgets. It enables you to prepare a release package for a dataset and defend its conditions."
+  },
+  "objectives": [
+    {
+      "ar": "تصميم عقود بيانات مشتركة وسياسة للتغييرات غير المتوافقة (Breaking Changes)",
+      "en": "Design shared data contracts and a policy for breaking changes"
+    },
+    {
+      "ar": "تنفيذ سير عمل تزايدي لإعداد البيانات يتعامل مع البيانات المتأخرة والتعبئة الرجعية (Backfill)",
+      "en": "Implement an incremental preparation pipeline that handles late data and backfills"
+    },
+    {
+      "ar": "تقييم مجموعة بيانات مصطنعة من حيث درجة المطابقة (Fidelity) والفائدة وخطر الإفصاح",
+      "en": "Evaluate a synthetic dataset for fidelity, utility and disclosure risk"
+    },
+    {
+      "ar": "حساب إحصاءات بالخصوصية التباينية (Differential Privacy) ضمن ميزانية مشتركة بين الإصدارات",
+      "en": "Compute differentially private statistics under one budget shared across releases"
+    },
+    {
+      "ar": "اختيار تقنية لتعزيز الخصوصية بالمقارنة بين الحماية والفائدة والتكلفة",
+      "en": "Select a privacy-enhancing method by comparing protection, utility and cost"
+    },
+    {
+      "ar": "اتخاذ قرار بشأن إتاحة مجموعة بيانات وشروط إتاحتها والدفاع عنه",
+      "en": "Decide whether and on what conditions to release a dataset, and defend the decision"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "عقود البيانات مع الجهات المنتجة",
+        "en": "Contracts with Producers"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أسباب تعطل الإعداد بين الجهات المنتجة",
+          "en": "Why preparation breaks between producers"
+        },
+        {
+          "ar": "عقد واحد لعدة جهات منتجة",
+          "en": "One contract for several producers"
+        },
+        {
+          "ar": "ربط السجلات مع حفظ الخصوصية",
+          "en": "Privacy-preserving record linkage"
+        },
+        {
+          "ar": "الإصدارات والتغييرات غير المتوافقة",
+          "en": "Versions and breaking changes"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإعداد على نطاق واسع",
+        "en": "Preparation at Scale"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الملفات العمودية والتنفيذ المؤجل (Lazy Execution)",
+          "en": "Columnar files and lazy execution"
+        },
+        {
+          "ar": "الأقسام والبيانات المتأخرة والتعبئة الرجعية",
+          "en": "Partitions, late data and backfills"
+        },
+        {
+          "ar": "التقاط تغيرات البيانات (Change Data Capture)",
+          "en": "Change data capture"
+        },
+        {
+          "ar": "البوابات والسلالة (Lineage)",
+          "en": "Gates and lineage"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البيانات المصطنعة واختبارها",
+        "en": "Synthetic Data and Its Testing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "حالات صلاحية البيانات المصطنعة",
+          "en": "When synthetic data fits"
+        },
+        {
+          "ar": "توليد جداول مترابطة",
+          "en": "Generation of related tables"
+        },
+        {
+          "ar": "قياس الفائدة بمعيار التحليل",
+          "en": "Utility measured against the analysis"
+        },
+        {
+          "ar": "قياس الخصوصية بالهجوم",
+          "en": "Privacy measured by attack"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحماية والقرار",
+        "en": "Protection and Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "خطر الإفصاح في السجلات الطولية (Longitudinal Records)",
+          "en": "Disclosure risk in longitudinal records"
+        },
+        {
+          "ar": "ميزانيات الخصوصية عبر الإصدارات",
+          "en": "Privacy budgets over many releases"
+        },
+        {
+          "ar": "التحليل دون جمع السجلات في مكان واحد",
+          "en": "Analysis without pooling records"
+        },
+        {
+          "ar": "قرار الإتاحة",
+          "en": "The release decision"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد حزمة إتاحة لطلب بيانات واحد، مع مناقشة القرار.",
+        "en": "A project to prepare a release package for one data request, with a defense of the decision."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 2,
+      "DS2": 50,
+      "DS3": 0,
+      "DS4": 6,
+      "DS5": 0,
+      "DS6": 38,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تسمية البيانات وبناء سير عمل لإعدادها",
+      "en": "Labeling data and building preparation pipelines"
+    },
+    {
+      "ar": "قياس مخاطر الخصوصية وتدقيق الإنصاف",
+      "en": "Measuring privacy risk and auditing fairness"
+    },
+    {
+      "ar": "كتابة استعلامات SQL بدوال النافذة (Window Functions)",
+      "en": "Writing SQL queries with window functions"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

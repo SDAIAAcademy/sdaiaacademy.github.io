@@ -1,0 +1,198 @@
+{
+  "id": "DS-406",
+  "title": {
+    "ar": "قياس أثر برامج البيانات والذكاء الاصطناعي",
+    "en": "Measuring the Impact of Data and AI Programs"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في قياس أثر برامج البيانات والذكاء الاصطناعي، يناسب علماء البيانات ممن يجيدون تحليل التجارب والاستنتاج السببي (Causal Inference)، يركز على تحديد النتائج وقياسها، وتصميم التقييم قبل طرح البرنامج، وتقدير الأثر بعده وتحويله إلى قيمة، ليمكّنك من تقييم أثر برنامج وتقديم توصية بإيقافه أو استمراره أو توسيعه.",
+    "en": "A training program in measuring the impact of data and AI programs. It suits data scientists who can analyze experiments and carry out causal inference. It focuses on defining and measuring outcomes, designing the evaluation before rollout, and estimating the effect afterwards and turning it into value. It enables you to evaluate a program's impact and recommend whether to stop, continue or scale it."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد إطار للنتائج يفصل بين النشاط والسرعة والجودة والقيمة",
+      "en": "Prepare an outcome framework that separates activity, speed, quality and value"
+    },
+    {
+      "ar": "تصميم تقييم قبل طرح البرنامج بتصميم عشوائي أو طرح متدرج (Stepped-Wedge) أو تشجيع (Encouragement Design)",
+      "en": "Design an evaluation before rollout with a randomized, stepped-wedge or encouragement design"
+    },
+    {
+      "ar": "تقدير أثر طرح مكتمل مع تصحيح الاختيار الذاتي للتبني (Selection into Adoption)",
+      "en": "Estimate the effect of a completed rollout, correcting for selection into adoption"
+    },
+    {
+      "ar": "إعداد تقدير للقيمة (Value Case) ينقل عدم اليقين إلى التكاليف والمنافع",
+      "en": "Build a value case that carries uncertainty into costs and benefits"
+    },
+    {
+      "ar": "تقييم تقرير أثر صادر عن مورِّد أو فريق داخلي والحكم على دعمه للتوسع",
+      "en": "Evaluate an impact report from a vendor or internal team, and decide whether it supports scaling"
+    },
+    {
+      "ar": "عرض أثر البرنامج على القيادة بتوصية واحدة واضحة",
+      "en": "Present a program's impact to leadership with one clear recommendation"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "أدلة نجاح البرنامج",
+        "en": "Evidence That a Program Worked"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الادعاءات والنماذج المنطقية (Logic Models)",
+          "en": "Claims and logic models"
+        },
+        {
+          "ar": "النتائج المهمة",
+          "en": "Outcomes that matter"
+        },
+        {
+          "ar": "قياس الجودة بالتقييم المعمّى (Blind Review)",
+          "en": "Quality measured by blind review"
+        },
+        {
+          "ar": "المكاسب المتصوَّرة مقابل المقيسة",
+          "en": "Perceived versus measured gains"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التصميم قبل الطرح",
+        "en": "Design Before the Rollout"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "اختيار تصميم قابل للتنفيذ",
+          "en": "Choice of a design the rollout can run"
+        },
+        {
+          "ar": "الطرح المتدرج",
+          "en": "Stepped-wedge rollouts"
+        },
+        {
+          "ar": "حالات تعذر فرض الاستخدام",
+          "en": "When use cannot be forced"
+        },
+        {
+          "ar": "خطة القياس",
+          "en": "The measurement plan"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بعد الطرح",
+        "en": "After the Rollout"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاختيار الذاتي للتبني",
+          "en": "Selection into adoption"
+        },
+        {
+          "ar": "قراءة الطرح المرحلي",
+          "en": "Reading a phased rollout"
+        },
+        {
+          "ar": "الفئات الكاسبة والخاسرة",
+          "en": "Who gains and who loses"
+        },
+        {
+          "ar": "الآثار الممتدة والمتلاشية",
+          "en": "Effects that spill or fade"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "من التقدير إلى القرار",
+        "en": "From Estimate to Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "القيمة مع عدم اليقين",
+          "en": "Value with uncertainty"
+        },
+        {
+          "ar": "عرض البرنامج على القيادة",
+          "en": "A program view for leadership"
+        },
+        {
+          "ar": "مراجعة تقرير أثر",
+          "en": "Review of an impact report"
+        },
+        {
+          "ar": "الإيقاف أو الاستمرار أو التوسع",
+          "en": "Stopping, continuing or scaling"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتقييم أثر برنامج وتقدير قيمته، مع إحاطة للقيادة.",
+        "en": "A project to evaluate a program's impact and build its value case, with a leadership briefing."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 2,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 64,
+      "DS5": 15,
+      "DS6": 2,
+      "DS7": 17
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تحليل التجارب عبر الإنترنت",
+      "en": "Analyzing online experiments"
+    },
+    {
+      "ar": "تقدير الآثار السببية من البيانات الرصدية",
+      "en": "Estimating causal effects from observational data"
+    },
+    {
+      "ar": "حساب القوة الإحصائية (Statistical Power) بالمحاكاة (Simulation)",
+      "en": "Calculating statistical power by simulation"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

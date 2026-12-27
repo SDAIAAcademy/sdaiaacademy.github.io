@@ -1,0 +1,206 @@
+{
+  "id": "DS-202",
+  "title": {
+    "ar": "جمع البيانات وإعدادها وضمان جودتها",
+    "en": "Data Acquisition, Preparation and Quality"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في جمع البيانات وإعدادها وضمان جودتها، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يجيدون الاستعلام بلغة SQL ويعرفون أساسيات الاستنتاج الإحصائي (Statistical Inference)، يركز على توثيق المصادر والمطابقة بينها، والبيانات المفقودة (Missing Data) وخطأ القياس (Measurement Error)، والتحقق من صحة البيانات (Data Validation)، ليمكّنك من بناء مجموعة بيانات للتحليل يُعاد بناؤها من المصادر الخام بأمر واحد.",
+    "en": "A training program in data acquisition, preparation and quality. It suits graduates, early-career analysts and analysts moving into data science who query data with SQL and know the basics of statistical inference. It focuses on documenting and reconciling sources, missing data and measurement error, and data validation. It enables you to build an analysis dataset that can be rebuilt from raw sources with one command."
+  },
+  "objectives": [
+    {
+      "ar": "وصف آليات فقدان البيانات وأنواع خطأ القياس والتحيز الذي قد ينشأ عن كل منها",
+      "en": "Describe missing-data mechanisms and kinds of measurement error, and the bias each can introduce"
+    },
+    {
+      "ar": "إعداد سجل تتبع المنشأ (Provenance Record) لكل مصدر",
+      "en": "Prepare a provenance record for each source"
+    },
+    {
+      "ar": "المطابقة بين المصادر بحيث لا يُفقد أي صف أو يتكرر دون علم",
+      "en": "Reconcile sources so that no row is lost or duplicated unnoticed"
+    },
+    {
+      "ar": "إعداد قواعد لتحليل صيغ الملفات والتحقق من صحة البيانات تعمل في كل إعادة بناء",
+      "en": "Configure parsing and validation rules that run on every rebuild"
+    },
+    {
+      "ar": "تحليل أثر القيم المفقودة والاستبدال التقديري (Imputation) في تقدير رئيسي",
+      "en": "Analyze how missing values and imputation change a headline estimate"
+    },
+    {
+      "ar": "بناء مجموعة بيانات قابلة لإعادة البناء مع تقليل البيانات الشخصية (Data Minimization) وتبديل بيانات الهوية (Pseudonymization)",
+      "en": "Build a rebuildable dataset with personal data minimized and pseudonymized"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تحديد المصادر وتوثيقها",
+        "en": "Finding and Documenting Sources"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "البدء من السؤال لا من الملفات",
+          "en": "Starting from the question, not the files"
+        },
+        {
+          "ar": "الملفات وواجهات برمجة التطبيقات (APIs) وقواعد البيانات",
+          "en": "Files, APIs and databases"
+        },
+        {
+          "ar": "تتبع المنشأ والتراخيص والأساس النظامي",
+          "en": "Provenance, licenses and lawful basis"
+        },
+        {
+          "ar": "التغطية وأطر أخذ العينات (Sampling Frames)",
+          "en": "Coverage and sampling frames"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاستخراج وتحليل الصيغ والمطابقة",
+        "en": "Extraction, Parsing and Reconciliation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاسترجاع على صفحات وإعادة المحاولة وفحوص الاكتمال",
+          "en": "Paged retrieval, retries and completeness checks"
+        },
+        {
+          "ar": "فخاخ تحليل الصيغ في النماذج وملفات CSV",
+          "en": "Parsing traps in forms and CSV files"
+        },
+        {
+          "ar": "مطابقة السجلات دون مفتاح سليم",
+          "en": "Record matching without a clean key"
+        },
+        {
+          "ar": "السجلات الرئيسة (Golden Records) وقواعد اختيار القيمة الباقية",
+          "en": "Golden records and survivorship rules"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "البيانات المفقودة وخطأ القياس",
+        "en": "Missing Data and Measurement Error"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أسباب فقدان البيانات",
+          "en": "Reasons data go missing"
+        },
+        {
+          "ar": "الاستبدال التقديري وتكلفته",
+          "en": "Imputation and its cost"
+        },
+        {
+          "ar": "نطاقات الحساسية للتقدير الرئيسي",
+          "en": "Sensitivity ranges for the headline estimate"
+        },
+        {
+          "ar": "خطأ القياس والمؤشرات البديلة",
+          "en": "Measurement error and proxies"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التحقق والتحميل والتقرير",
+        "en": "Validation, Loading and Reporting"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أبعاد الجودة بوصفها قواعد",
+          "en": "Quality dimensions as rules"
+        },
+        {
+          "ar": "الفحوص بين الحقول وبين المصادر",
+          "en": "Cross-field and cross-source checks"
+        },
+        {
+          "ar": "التحميل التدريجي (Incremental Load) والتقاط تغيرات البيانات (Change Data Capture)",
+          "en": "Incremental loads and change data capture"
+        },
+        {
+          "ar": "تقليل البيانات الشخصية وتبديل بيانات الهوية",
+          "en": "Personal data minimization and pseudonymization"
+        },
+        {
+          "ar": "تقرير جودة البيانات",
+          "en": "A data-quality report"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء مجموعة بيانات للتحليل من الملفات الخام، مع إعادة بنائها ومناقشتها مباشرة.",
+        "en": "A project to build an analysis dataset from raw files, with a live rebuild and defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 11,
+      "DS2": 77,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 2,
+      "DS6": 6,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and group-by queries"
+    },
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة للبيانات وحماية البيانات الشخصية",
+      "en": "The basics of responsible data practice and personal data protection"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

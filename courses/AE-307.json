@@ -1,0 +1,198 @@
+{
+  "id": "AE-307",
+  "title": {
+    "ar": "تنسيق الحاويات والبنية السحابية لأحمال الذكاء الاصطناعي",
+    "en": "Container Orchestration and Cloud Infrastructure for AI Workloads"
+  },
+  "field": "infrastructure",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تنسيق الحاويات (Container Orchestration) والبنية السحابية لأحمال الذكاء الاصطناعي، يناسب المهندسين ممن يجيدون نشر الخدمات في حاويات ويعرفون متطلبات النماذج من الذاكرة، يركز على مشاركة المسرِّعات (Accelerators) والحصص، والتوسع التلقائي (Autoscaling) وتوجيه الطلبات، والسعة والتكلفة واختيار موقع التشغيل، ليمكّنك من إعداد عنقود (Cluster) مشترك لأحمال التدريب والاستنتاج (Inference) وخطة لسعته وتكلفته.",
+    "en": "A training program in container orchestration and cloud infrastructure for AI workloads. It suits engineers who can deploy services in containers and know what memory models need. It focuses on sharing accelerators and quotas, autoscaling and request routing, and capacity, cost and placement. It enables you to set up a shared cluster for training and inference workloads, with a capacity and cost plan."
+  },
+  "objectives": [
+    {
+      "ar": "تهيئة تخصيص المسرِّعات ومشاركتها بين مستأجرين (Tenants) على عنقود واحد",
+      "en": "Configure accelerator allocation and sharing between tenants on one cluster"
+    },
+    {
+      "ar": "تهيئة الطوابير والحصص وفئات الأولوية مع الإزاحة الاستباقية (Preemption)",
+      "en": "Configure queues, quotas and priority classes with preemption"
+    },
+    {
+      "ar": "تحسين التوسع التلقائي لخدمة استنتاج، ومنه التقليص إلى الصفر",
+      "en": "Optimize the autoscaling of an inference service, including scale to zero"
+    },
+    {
+      "ar": "تقييم بوابة مراعية للاستنتاج مقارنةً بالتوجيه الدوري (Round-Robin)",
+      "en": "Evaluate an inference-aware gateway against round-robin routing"
+    },
+    {
+      "ar": "حساب الذاكرة وعدد النسخ والطاقة والتكلفة لخيارات السحابة ومقر الجهة ومقدم الخدمة السيادي",
+      "en": "Compute memory, replicas, power and cost for cloud, on-premises and sovereign options"
+    },
+    {
+      "ar": "تصميم سياسة لاختيار موقع تشغيل الأحمال بحسب تصنيف البيانات",
+      "en": "Design a workload placement policy based on data classification"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "المسرِّعات على عنقود مشترك",
+        "en": "Accelerators on a Shared Cluster"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أثر أحمال الذكاء الاصطناعي في العنقود",
+          "en": "How AI workloads strain a cluster"
+        },
+        {
+          "ar": "تخصيص الأجهزة عبر طلبات حجز الموارد (Resource Claims)",
+          "en": "Device requests through resource claims"
+        },
+        {
+          "ar": "مشاركة الأجهزة وعزلها",
+          "en": "Sharing and isolating devices"
+        },
+        {
+          "ar": "مقاييس المسرِّعات",
+          "en": "Accelerator metrics"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الطوابير والحصص وموقع التشغيل",
+        "en": "Queues, Quotas and Placement"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "القبول قبل الجدولة",
+          "en": "Admission before scheduling"
+        },
+        {
+          "ar": "استعارة الحصص والإزاحة الاستباقية",
+          "en": "Quota borrowing and preemption"
+        },
+        {
+          "ar": "الجدولة الجماعية (Gang Scheduling) المراعية للعتاد",
+          "en": "Hardware-aware gang scheduling"
+        },
+        {
+          "ar": "موقع التشغيل وفق قواعد البيانات",
+          "en": "Placement under data rules"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الخدمة والتوسع",
+        "en": "Serving and Scaling"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مشغلات خدمة النماذج وإدارة الأوزان",
+          "en": "Serving operators and weight management"
+        },
+        {
+          "ar": "اختيار مؤشر التوسع المناسب",
+          "en": "Choice of the right scaling signal"
+        },
+        {
+          "ar": "التقليص إلى الصفر والتشغيل البارد (Cold Start)",
+          "en": "Scale to zero and cold start"
+        },
+        {
+          "ar": "توسيع العقد بحسب نوع المسرِّع",
+          "en": "Node scaling by accelerator type"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوجيه والسعة والتكلفة",
+        "en": "Routing, Capacity and Cost"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "بوابات الاستنتاج المراعية للحمل",
+          "en": "Load-aware inference gateways"
+        },
+        {
+          "ar": "الأولوية بين المستأجرين",
+          "en": "Priority between tenants"
+        },
+        {
+          "ar": "سعة المسرِّع لكل جهاز",
+          "en": "Accelerator capacity per device"
+        },
+        {
+          "ar": "المفاضلة بين السحابة ومقر الجهة ومقدم الخدمة السيادي",
+          "en": "Cloud, on-premises and sovereign options compared"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتقوية عنقود مشترك بين مستأجرين وإعداد خطة لسعته وتكلفته، مع مراجعة للتصميم.",
+        "en": "A project to harden a cluster shared by two tenants and prepare its capacity and cost plan, with a design review."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 8,
+      "AE5": 88,
+      "AE6": 2,
+      "AE7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "نشر نموذج في خدمة مراقَبة",
+      "en": "Deploying a model as a monitored service"
+    },
+    {
+      "ar": "تقدير ذاكرة النموذج من عدد معاملاته ودقته العددية",
+      "en": "Estimating a model's memory from its parameter count and numeric precision"
+    },
+    {
+      "ar": "تشغيل خدمة على عنقود محلي بحدود للموارد وفحوص للسلامة التشغيلية",
+      "en": "Running a service on a local cluster with resource limits and health probes"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

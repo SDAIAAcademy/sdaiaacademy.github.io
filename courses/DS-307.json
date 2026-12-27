@@ -1,0 +1,198 @@
+{
+  "id": "DS-307",
+  "title": {
+    "ar": "المقاييس والنماذج الدلالية ولوحات المعلومات",
+    "en": "Metrics, Semantic Models and Dashboards"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في المقاييس والنماذج الدلالية (Semantic Models) ولوحات المعلومات، يناسب المحللين وعلماء البيانات ممن يجيدون الاستعلام بلغة SQL وتصوير البيانات، يركز على تعريف المقاييس والاتفاق عليها، وبناء النموذج الدلالي، وتصميم لوحات المعلومات ووكلاء التحليلات (Analytics Agents)، ليمكّنك من بناء لوحة معلومات على مقاييس معرَّفة مرة واحدة يعتمد عليها صانع القرار.",
+    "en": "A training program in metrics, semantic models and dashboards. It suits analysts and data scientists who query data with SQL and visualize it. It focuses on defining and agreeing on metrics, building the semantic model, and designing dashboards and analytics agents. It enables you to build a dashboard on metrics defined once that a decision maker can rely on."
+  },
+  "objectives": [
+    {
+      "ar": "شرح أسباب اختلاف التقارير في قيمة المقياس نفسه",
+      "en": "Explain why reports disagree on the same metric"
+    },
+    {
+      "ar": "صياغة تعريفات للمقاييس بالصيغة ومستوى التفصيل (Grain) والمالك والحدود",
+      "en": "Draft metric definitions with formula, grain, owner and limits"
+    },
+    {
+      "ar": "تنفيذ نموذج دلالي بمخطط نجمي (Star Schema) يُعرَّف فيه كل مقياس مرة واحدة",
+      "en": "Implement a star-schema semantic model that defines each metric once"
+    },
+    {
+      "ar": "تحليل حالة شاذة (Anomaly) في مقياس للوصول إلى مصدرها",
+      "en": "Analyze an anomaly in a metric to find its source"
+    },
+    {
+      "ar": "تصميم لوحة معلومات لجمهور وقرار محددين ضمن ميزانية لزمن التحميل",
+      "en": "Design a dashboard for a named audience and decision within a load-time budget"
+    },
+    {
+      "ar": "تقييم وكيل للتحليلات الحوارية وتحديد الأسئلة التي يجوز له الإجابة عنها",
+      "en": "Evaluate a conversational analytics agent and decide which questions it may answer"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تعريف الأرقام",
+        "en": "Defining the Numbers"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "أسباب اختلاف التقارير",
+          "en": "Why reports disagree"
+        },
+        {
+          "ar": "بنية تعريف المقياس",
+          "en": "Anatomy of a metric definition"
+        },
+        {
+          "ar": "النسب والعد المميز والمنطق الزمني",
+          "en": "Ratios, distinct counts and time logic"
+        },
+        {
+          "ar": "أشجار المقاييس (Metric Trees)",
+          "en": "Metric trees"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النمذجة مرة واحدة",
+        "en": "Modeling Once"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المخططات النجمية للتحليل",
+          "en": "Star schemas for analysis"
+        },
+        {
+          "ar": "الأبعاد المتغيرة والتقاويم",
+          "en": "Changing dimensions and calendars"
+        },
+        {
+          "ar": "تضاعف الصفوف (Fan-Out) ومسارات الربط",
+          "en": "Fan-out and join paths"
+        },
+        {
+          "ar": "المقاييس في مواصفة مفتوحة",
+          "en": "Metrics in an open specification"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العرض والتقصي",
+        "en": "Display and Investigation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "لوحات معلومات تبدأ من القرار",
+          "en": "Dashboards that start from a decision"
+        },
+        {
+          "ar": "المقارنات والتخطيط ثنائي اللغة",
+          "en": "Comparisons and bilingual layout"
+        },
+        {
+          "ar": "زمن التحميل بوصفه قيدًا تصميميًا",
+          "en": "Load time as a design constraint"
+        },
+        {
+          "ar": "تقصي حالة شاذة",
+          "en": "Investigation of an anomaly"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "إجابات الوكيل",
+        "en": "Answers from an Agent"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "من السؤال إلى الاستعلام",
+          "en": "From question to query"
+        },
+        {
+          "ar": "الأسئلة المصادَق عليها",
+          "en": "Certified questions"
+        },
+        {
+          "ar": "أثر الطبقة الدلالية (Semantic Layer) في الإجابات",
+          "en": "The effect of the semantic layer on answers"
+        },
+        {
+          "ar": "حدود ما يجيب عنه الوكيل",
+          "en": "Limits on what the agent may answer"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء نموذج دلالي ولوحة معلومات لموضوع جديد، مع مراجعته.",
+        "en": "A project to build a semantic model and a dashboard for a new subject area, with a review."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 31,
+      "DS3": 0,
+      "DS4": 17,
+      "DS5": 40,
+      "DS6": 2,
+      "DS7": 10
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and group-by queries"
+    },
+    {
+      "ar": "التحليل الاستكشافي وتصوير البيانات",
+      "en": "Exploratory analysis and data visualization"
+    },
+    {
+      "ar": "كتابة استعلامات بدوال النافذة (Window Functions)",
+      "en": "Writing queries with window functions"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

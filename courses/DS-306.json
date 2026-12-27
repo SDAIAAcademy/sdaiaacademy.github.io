@@ -1,0 +1,210 @@
+{
+  "id": "DS-306",
+  "title": {
+    "ar": "النصوص والبيانات غير المهيكلة في علم البيانات",
+    "en": "Text and Unstructured Data for Data Science"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في النصوص والبيانات غير المهيكلة (Unstructured Data) في علم البيانات، يناسب المحللين وعلماء البيانات ممن يجيدون إعداد البيانات وتسميتها وتقييم نماذج تعلم الآلة، يركز على إعداد النصوص العربية والإنجليزية، والمصنِّفات من قوائم الكلمات إلى النماذج اللغوية (Language Models)، واستخراج الحقول من الوثائق، ليمكّنك من قياس ظاهرة من النصوص والإجابة بها عن سؤال لأصحاب المصلحة.",
+    "en": "A training program in text and unstructured data for data science. It suits analysts and data scientists who can prepare and label data, and evaluate machine learning models. It focuses on preparing Arabic and English text, classifiers from word lists to language models, and extracting fields from documents. It enables you to measure something from text and use it to answer a stakeholder's question."
+  },
+  "objectives": [
+    {
+      "ar": "إعداد مدونة نصوص (Corpus) ثنائية اللغة خالية من التكرار والبيانات الشخصية",
+      "en": "Prepare a bilingual corpus free of duplicates and personal data"
+    },
+    {
+      "ar": "بناء مصنِّفات نصية بأساليب مختلفة ومقارنتها على مجموعة مرجعية (Gold Set) واحدة",
+      "en": "Build text classifiers with different methods and compare them on one gold set"
+    },
+    {
+      "ar": "استخراج حقول مقيدة بمخطط بيانات وقياس الإحكام (Precision) والاستدعاء (Recall) لكل حقل",
+      "en": "Extract schema-constrained fields and measure precision and recall for each field"
+    },
+    {
+      "ar": "تصحيح معدل محسوب من تسميات (Labels) النموذج بعينة سمّاها بشر",
+      "en": "Correct a rate computed from model labels with a human-labeled sample"
+    },
+    {
+      "ar": "تقييم نموذج لغوي بوصفه مُوصِّفًا (Annotator) من اتفاقه مع البشر وفجوات اللهجات",
+      "en": "Evaluate a language model as an annotator from its agreement with people and dialect gaps"
+    },
+    {
+      "ar": "تصميم سير عمل (Pipeline) لقياس النصوص والدفاع عن خياراته",
+      "en": "Design a text-measurement pipeline and defend its choices"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "من النصوص إلى بيانات نظيفة",
+        "en": "From Text to Clean Data"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "النص بوصفه مصدرًا للبيانات",
+          "en": "Text as a data source"
+        },
+        {
+          "ar": "إعداد النص العربي",
+          "en": "Preparation of Arabic text"
+        },
+        {
+          "ar": "النصوص شبه المكررة",
+          "en": "Near-duplicates"
+        },
+        {
+          "ar": "تنقيح البيانات الشخصية (Redaction)",
+          "en": "Redaction of personal data"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "من قوائم الكلمات إلى المصنِّفات",
+        "en": "From Word Lists to Classifiers"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العدّ بقوائم الكلمات",
+          "en": "Counting with word lists"
+        },
+        {
+          "ar": "خطوط الأساس (Baselines) المتناثرة",
+          "en": "Sparse baselines"
+        },
+        {
+          "ar": "التضمينات (Embeddings) بوصفها خصائص",
+          "en": "Embeddings as features"
+        },
+        {
+          "ar": "المقارنة المنصفة بين المصنِّفات",
+          "en": "Fair comparison of classifiers"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "النماذج اللغوية أدواتٍ للقياس",
+        "en": "Language Models as Instruments"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التصنيف بالأوامر",
+          "en": "Prompted classification"
+        },
+        {
+          "ar": "الاختبار بالأزواج الدنيا (Minimal Pairs)",
+          "en": "Testing with minimal pairs"
+        },
+        {
+          "ar": "فجوات اللهجات",
+          "en": "Dialect gaps"
+        },
+        {
+          "ar": "صلاحية النموذج مُوصِّفًا",
+          "en": "The model's fitness as an annotator"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "من الوثائق إلى الجداول",
+        "en": "From Documents to Tables"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاستخراج المقيد بمخطط بيانات",
+          "en": "Schema-constrained extraction"
+        },
+        {
+          "ar": "التحقق على مستوى الحقل",
+          "en": "Field-level validation"
+        },
+        {
+          "ar": "البنية في النص",
+          "en": "Structure in text"
+        },
+        {
+          "ar": "الأخطاء في المراحل اللاحقة",
+          "en": "Errors downstream"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لقياس ظاهرة من مدونة نصوص وكتابة مذكرة عن موثوقية القياس، مع مناقشته.",
+        "en": "A project to measure something from a text corpus and write a memo on the measure's reliability, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 2,
+      "DS2": 27,
+      "DS3": 36,
+      "DS4": 25,
+      "DS5": 2,
+      "DS6": 6,
+      "DS7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "جمع البيانات وتنظيفها والتحقق من جودتها",
+      "en": "Collecting and cleaning data, and checking its quality"
+    },
+    {
+      "ar": "التحليل الاستكشافي وتصوير البيانات",
+      "en": "Exploratory analysis and data visualization"
+    },
+    {
+      "ar": "تسمية البيانات وبناء سير عمل لإعدادها",
+      "en": "Labeling data and building preparation pipelines"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "التحقق من التحليلات المنجزة بمساعدة الذكاء الاصطناعي",
+      "en": "Verifying AI-assisted analyses"
+    },
+    {
+      "ar": "استدعاء واجهة برمجة تطبيقات (API) من بايثون وتحليل مخرجاتها بصيغة JSON",
+      "en": "Calling an API from Python and parsing its JSON"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

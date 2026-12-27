@@ -1,0 +1,198 @@
+{
+  "id": "AE-407",
+  "title": {
+    "ar": "ضمان أنظمة الذكاء الاصطناعي واختبار الفريق الأحمر والحوكمة لقادة الفرق الهندسية",
+    "en": "AI Assurance, Red Teaming and Governance for Engineering Leads"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في ضمان أنظمة الذكاء الاصطناعي واختبار الفريق الأحمر (Red Teaming) والحوكمة، يناسب قادة الفرق الهندسية والمهندسين ممن يجيدون تأمين الوكلاء (Agents) وتقييم تطبيقات الذكاء الاصطناعي، يركز على تخطيط اختبار الفريق الأحمر وتنفيذه، وتقييم المخاطر بالإطار الوطني، ومراجعة الأدلة وبناء ملف إثبات الضمان (Assurance Case)، ليمكّنك من عرض المخاطر المتبقية لنظام ذكاء اصطناعي وتوصية مشروطة على مسؤول تنفيذي.",
+    "en": "A training program in AI assurance, red teaming and governance. It suits engineering leads and engineers who can secure agents and evaluate AI applications. It focuses on planning and running a red-team exercise, risk assessment with the national framework, and reviewing evidence and building an assurance case. It enables you to present an AI system's residual risk and a conditional recommendation to an executive."
+  },
+  "objectives": [
+    {
+      "ar": "تخطيط تمرين للفريق الأحمر بأهداف مرتبطة بالأضرار وقواعد اشتباك وشروط توقف",
+      "en": "Plan a red-team exercise with objectives tied to harms, rules of engagement and stop conditions"
+    },
+    {
+      "ar": "تنفيذ اختبارات عدائية (Adversarial Tests) بالعربية والإنجليزية وقياس نجاح الهجمات",
+      "en": "Conduct adversarial tests in Arabic and English, and measure attack success"
+    },
+    {
+      "ar": "تقييم مخاطر وكيل بالإطار الوطني، من السياق إلى إقرار المخاطر المتبقية",
+      "en": "Assess an agent's risks with the national framework, from context to residual-risk sign-off"
+    },
+    {
+      "ar": "مراجعة معمارية أمنية من حيث الصلاحيات والعزل وهويات الوكيل",
+      "en": "Review a security architecture for privileges, isolation and agent identities"
+    },
+    {
+      "ar": "بناء ملف إثبات ضمان يربط كل ادعاء بأدلته وبإطار للضوابط",
+      "en": "Build an assurance case that links each claim to its evidence and to a control framework"
+    },
+    {
+      "ar": "عرض المخاطر المتبقية وتوصية مشروطة على المسؤول التنفيذي",
+      "en": "Present residual risk and a conditional recommendation to the accountable executive"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تخطيط التمرين",
+        "en": "Planning the Exercise"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الضمان بوصفه حجة تدعمها الأدلة",
+          "en": "Assurance as an argument with evidence"
+        },
+        {
+          "ar": "تحديد النطاق من نموذج التهديدات (Threat Model)",
+          "en": "Scope from the threat model"
+        },
+        {
+          "ar": "الأهداف وقواعد الاشتباك",
+          "en": "Objectives and rules of engagement"
+        },
+        {
+          "ar": "تغطية الخطة",
+          "en": "Plan coverage"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تنفيذ اختبار الفريق الأحمر",
+        "en": "Running the Red Team"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاختبار اليدوي بلغتين",
+          "en": "Manual probing in two languages"
+        },
+        {
+          "ar": "الهجمات التكيُّفية (Adaptive Attacks) على دفاع معروف",
+          "en": "Adaptive attacks against a known defense"
+        },
+        {
+          "ar": "المقارنة بين تقنيات الهجوم",
+          "en": "Comparison of attack techniques"
+        },
+        {
+          "ar": "الملاحظات والأدلة اللازمة لإغلاقها",
+          "en": "Findings and the evidence to close them"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "تقييم المخاطر",
+        "en": "Risk Assessment"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "السياق والنطاق لتقييم وكيل",
+          "en": "Context and scope for an agent assessment"
+        },
+        {
+          "ar": "معايرة درجات المخاطر بين المقيِّمين",
+          "en": "Calibration of risk scores across assessors"
+        },
+        {
+          "ar": "المعالجة والمخاطر المتبقية",
+          "en": "Treatment and residual risk"
+        },
+        {
+          "ar": "تغييرات المورِّد وإيقاف النماذج",
+          "en": "Supplier changes and model retirement"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المراجعة وتجميع الأدلة",
+        "en": "Review and Evidence"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "مراجعة المعمارية الأمنية",
+          "en": "Security architecture review"
+        },
+        {
+          "ar": "مراجعة هويات الوكيل واستحقاقاته",
+          "en": "Review of agent identities and entitlements"
+        },
+        {
+          "ar": "حزم أدلة الضمان",
+          "en": "Assurance evidence packs"
+        },
+        {
+          "ar": "إحاطة المسؤول التنفيذي",
+          "en": "A briefing for the accountable executive"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد ملف إثبات ضمان لنظام جديد، مع مناقشته أمام لجنة تنفيذية وتدقيقية.",
+        "en": "A project to prepare an assurance pack for a new system, with a defense before an executive and audit panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 0,
+      "AE2": 0,
+      "AE3": 0,
+      "AE4": 0,
+      "AE5": 0,
+      "AE6": 94,
+      "AE7": 6
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "نمذجة التهديدات للوكلاء وتأمينهم",
+      "en": "Threat modeling and securing agents"
+    },
+    {
+      "ar": "تقييم تطبيقات النماذج اللغوية",
+      "en": "Evaluating language model applications"
+    },
+    {
+      "ar": "قراءة سجل مخاطر ومصفوفة الاحتمالية والأثر",
+      "en": "Reading a risk register and a likelihood and impact matrix"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

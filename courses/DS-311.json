@@ -1,0 +1,206 @@
+{
+  "id": "DS-311",
+  "title": {
+    "ar": "جودة البيانات وتسميتها وسير عمل إعدادها للتحليل",
+    "en": "Data Quality, Labeling and Pipelines for Analysis"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في جودة البيانات وتسميتها (Labeling) وسير عمل (Pipelines) إعدادها للتحليل، يناسب المحللين وعلماء البيانات ممن يجيدون إعداد البيانات بلغتي بايثون وSQL والعمل بأداة Git، يركز على أدلة التسمية وقياس الاتفاق، والمجموعات المرجعية (Golden Sets) وعمليات التسمية، وقواعد الجودة وعقود البيانات (Data Contracts)، ليمكّنك من بناء جدول تحليل مسمّى تحرسه بوابات للجودة.",
+    "en": "A training program in data quality, labeling and pipelines for analysis. It suits analysts and data scientists who can prepare data with Python and SQL and work with Git. It focuses on labeling guidelines and agreement, golden sets and labeling operations, and quality rules and data contracts. It enables you to build a labeled analysis table protected by quality gates."
+  },
+  "objectives": [
+    {
+      "ar": "صياغة دليل للتسمية بتعريفات وقواعد قرار وتنقيحه بعد تجربة أولية",
+      "en": "Draft a labeling guideline with definitions and decision rules, and revise it after a pilot"
+    },
+    {
+      "ar": "حساب الاتفاق المصحح لأثر الصدفة (Chance-Corrected Agreement) والحكم في الخلافات",
+      "en": "Compute chance-corrected agreement and adjudicate disagreements"
+    },
+    {
+      "ar": "تهيئة مسار للتسمية بأسئلة مرجعية ومراقبة انحراف المُقيِّمين (Rater Drift)",
+      "en": "Configure a labeling workflow with golden questions and rater drift monitoring"
+    },
+    {
+      "ar": "تنفيذ قواعد جودة لها مالكون ودرجات خطورة وعقد بيانات",
+      "en": "Implement quality rules with owners and severities, and a data contract"
+    },
+    {
+      "ar": "بناء سير عمل لإعداد البيانات يتوقف عند قاعدة مانعة",
+      "en": "Build a data preparation pipeline that stops on a blocking rule"
+    },
+    {
+      "ar": "تشخيص سبب تغير رقم تحليلي بعد تحديث البيانات",
+      "en": "Diagnose why an analytical figure changed after a data refresh"
+    },
+    {
+      "ar": "تهيئة مراقبة تكشف عيوبًا لا تسميها أي قاعدة",
+      "en": "Configure monitoring that flags defects no rule names"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التسميات بوصفها قياسات",
+        "en": "Labels as Measurements"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "ما تقيسه التسمية",
+          "en": "What a label measures"
+        },
+        {
+          "ar": "كتابة دليل التسمية",
+          "en": "Writing a labeling guideline"
+        },
+        {
+          "ar": "إحصاءات الاتفاق",
+          "en": "Agreement statistics"
+        },
+        {
+          "ar": "التحكيم والتنقيح",
+          "en": "Adjudication and revision"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المجموعات المرجعية وعمليات التسمية",
+        "en": "Golden Sets and Labeling Operations"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "سحب عينة المجموعة المرجعية",
+          "en": "Sampling a golden set"
+        },
+        {
+          "ar": "الأسئلة المرجعية وقوائم المراجعة",
+          "en": "Golden questions and review queues"
+        },
+        {
+          "ar": "انحراف المُقيِّمين وعبء العمل",
+          "en": "Rater drift and workload"
+        },
+        {
+          "ar": "التكلفة والتسميات الأولية من النماذج",
+          "en": "Cost and model pre-labels"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "القواعد والمراقبة والعقود",
+        "en": "Rules, Monitors and Contracts"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "من استخلاص البيانات (Profiling) إلى قواعد لها مالكون",
+          "en": "From profiling to owned rules"
+        },
+        {
+          "ar": "قواعد بدرجات خطورة ومخطط بيانات عند القراءة",
+          "en": "Rules with severity, and a schema at read"
+        },
+        {
+          "ar": "مراقبة العيوب غير المعروفة",
+          "en": "Monitoring for unknown defects"
+        },
+        {
+          "ar": "عقد البيانات",
+          "en": "A data contract"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "سير عمل البيانات للتحليل",
+        "en": "Pipelines for Analysis"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "من الدفتر إلى سير العمل",
+          "en": "From notebook to pipeline"
+        },
+        {
+          "ar": "البوابات والمصادر المتأخرة",
+          "en": "Gates and late sources"
+        },
+        {
+          "ar": "سلالة البيانات (Data Lineage) وتغير الأرقام",
+          "en": "Data lineage and changed figures"
+        },
+        {
+          "ar": "تسليم البيانات المُعَدّة",
+          "en": "Handing over prepared data"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لبناء جدول تحليل مسمّى ببوابات للجودة، مع مراجعة يُزرع فيها عيب.",
+        "en": "A project to build a labeled analysis table with quality gates, with a review in which a defect is planted."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 2,
+      "DS2": 94,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 0,
+      "DS6": 0,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "جمع البيانات وتنظيفها والتحقق من جودتها",
+      "en": "Collecting and cleaning data, and checking its quality"
+    },
+    {
+      "ar": "التحليل الاستكشافي وتصوير البيانات",
+      "en": "Exploratory analysis and data visualization"
+    },
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "استخدام سطر الأوامر وGit",
+      "en": "Using the command line and Git"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

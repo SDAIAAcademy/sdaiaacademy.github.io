@@ -1,0 +1,194 @@
+{
+  "id": "DS-304",
+  "title": {
+    "ar": "التنبؤ والسلاسل الزمنية",
+    "en": "Forecasting and Time Series"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في التنبؤ (Forecasting) والسلاسل الزمنية (Time Series)، يناسب المحللين وعلماء البيانات ممن يجيدون تقييم نماذج تعلم الآلة ويعرفون الاستنتاج الإحصائي (Statistical Inference)، يركز على تحليل بنية السلاسل والحد الأدنى المرجعي، والنماذج الإحصائية، ونماذج السلاسل الكثيرة والنماذج المُدرَّبة سابقًا (Pretrained Models)، ليمكّنك من إعداد تنبؤ موثوق وإيصال عدم اليقين فيه إلى المخطِّطين.",
+    "en": "A training program in forecasting and time series. It suits analysts and data scientists who can evaluate machine learning models and know statistical inference. It focuses on the structure of series and a benchmark floor, statistical models, and models for many series and pretrained models. It enables you to prepare a reliable forecast and communicate its uncertainty to planners."
+  },
+  "objectives": [
+    {
+      "ar": "تطبيق التحليل إلى المكونات (Decomposition) وتنبؤ موسمي ساذج (Seasonal Naive) بوصفه حدًا أدنى مرجعيًا",
+      "en": "Apply decomposition and a seasonal naive forecast as a benchmark floor"
+    },
+    {
+      "ar": "تنفيذ نماذج التنعيم الأسي (Exponential Smoothing) وARIMA والانحدار الديناميكي (Dynamic Regression)",
+      "en": "Implement exponential smoothing, ARIMA and dynamic regression models"
+    },
+    {
+      "ar": "قياس دقة نموذج معزز شامل ونموذج مُدرَّب سابقًا مقارنةً بالنماذج الإحصائية",
+      "en": "Measure the accuracy of a global boosted model and a pretrained model against statistical models"
+    },
+    {
+      "ar": "مراجعة تقييم تنبؤ لكشف التسرُّب (Leakage) عبر الزمن وتصحيحه",
+      "en": "Review a forecast evaluation for leakage across time, and correct it"
+    },
+    {
+      "ar": "بناء تحليل تنبؤ لسلاسل جديدة والدفاع عن أفقه وعدم اليقين فيه",
+      "en": "Build a forecasting analysis for new series, and defend its horizon and uncertainty"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الاستكشاف والحد الأدنى المرجعي",
+        "en": "Exploration and the Benchmark Floor"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "موضوع التنبؤ والغرض منه",
+          "en": "What is forecast, and why"
+        },
+        {
+          "ar": "رؤية بنية السلسلة",
+          "en": "Seeing the structure of a series"
+        },
+        {
+          "ar": "التحليل إلى المكونات",
+          "en": "Decomposition"
+        },
+        {
+          "ar": "الحد الأدنى المرجعي",
+          "en": "The benchmark floor"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "نماذج التنبؤ الإحصائية",
+        "en": "Statistical Forecasters"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التنعيم الأسي",
+          "en": "Exponential smoothing"
+        },
+        {
+          "ar": "نماذج عائلة ARIMA",
+          "en": "ARIMA-family models"
+        },
+        {
+          "ar": "الطقس والعطلات المتنقلة",
+          "en": "Weather and moving holidays"
+        },
+        {
+          "ar": "نطاقات تنبؤ موثوقة",
+          "en": "Reliable forecast intervals"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "السلاسل الكثيرة والنماذج المُدرَّبة سابقًا",
+        "en": "Many Series and Pretrained Models"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "السلاسل الكثيرة والتسلسل الهرمي",
+          "en": "Many series and hierarchies"
+        },
+        {
+          "ar": "نماذج التنبؤ المعززة الشاملة (Global Boosted Models)",
+          "en": "Global boosted models"
+        },
+        {
+          "ar": "النماذج المُدرَّبة سابقًا بدون أمثلة (Zero-Shot)",
+          "en": "Zero-shot pretrained forecasters"
+        },
+        {
+          "ar": "الاختيار بين عائلات النماذج",
+          "en": "Choice among model families"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المراجعة وإيصال النتائج",
+        "en": "Review and Communication"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التسرُّب عبر الزمن",
+          "en": "Leakage across time"
+        },
+        {
+          "ar": "السلاسل الجديدة والقصيرة",
+          "en": "New and short series"
+        },
+        {
+          "ar": "دمج التنبؤات",
+          "en": "Combined forecasts"
+        },
+        {
+          "ar": "الرسوم البيانية المروحية (Fan Charts) ومذكرات التنبؤ",
+          "en": "Fan charts and forecast notes"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد تنبؤ بثلاث عائلات من النماذج ومذكرة للمخطِّط، مع مناقشته.",
+        "en": "A project to prepare a forecast with three model families and a planner's note, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 0,
+      "DS3": 67,
+      "DS4": 15,
+      "DS5": 12,
+      "DS6": 0,
+      "DS7": 6
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "إعادة تشكيل البيانات المفهرسة زمنيًا في إطار بيانات (Dataframe)",
+      "en": "Reshaping time-indexed data in a dataframe"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

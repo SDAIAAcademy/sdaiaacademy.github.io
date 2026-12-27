@@ -1,0 +1,170 @@
+{
+  "id": "AE-311",
+  "title": {
+    "ar": "تحديد ما يُبنى: حسّ المنتج وممارسات التسليم",
+    "en": "Shaping the Build: Product Sense and Delivery Practice"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تحديد ما يُبنى وممارسات تسليمه، يناسب المهندسين ممن يجيدون بناء تطبيقات عاملة على النماذج اللغوية (Language Models)، يركز على استكشاف المشكلة مع المستخدمين، وكتابة المواصفات ومعايير القبول (Acceptance Criteria)، وتقدير القيمة (Value Case) والتواصل مع القيادة، ليمكّنك من تقديم توصية مدعومة بالأدلة بشأن حالة استخدام للذكاء الاصطناعي.",
+    "en": "A training program in deciding what to build and how to deliver it. It suits engineers who can build working applications on language models. It focuses on discovering the problem with users, writing specifications and acceptance criteria, and the value case and talking to leaders. It enables you to present an evidence-based recommendation on an AI use case."
+  },
+  "objectives": [
+    {
+      "ar": "تحليل حالة استخدام بالمقابلات وخريطة مسار العمل وإعادة صياغة المشكلة عند الحاجة",
+      "en": "Analyze a use case with interviews and a workflow map, and restate the problem when needed"
+    },
+    {
+      "ar": "صياغة مواصفات بمعايير قبول قابلة للقياس مكتوبة حالاتِ تقييم",
+      "en": "Draft a specification with measurable acceptance criteria written as evaluation cases"
+    },
+    {
+      "ar": "اختبار أخطر الافتراضات بنموذج أولي (Prototype) مبسط وجلسات مستخدمين",
+      "en": "Test the riskiest assumption with a thin prototype and user sessions"
+    },
+    {
+      "ar": "إعداد تقدير للقيمة بالتكلفة لكل مهمة ناجحة ونقطة التعادل (Break-Even Point)",
+      "en": "Build a value case with the cost per successful task and a break-even point"
+    },
+    {
+      "ar": "تسليم توصية وحزمة تسليم إلى القيادة والفريق المستلم",
+      "en": "Deliver a recommendation and a hand-over package to leadership and the receiving team"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الاستكشاف",
+        "en": "Discovery"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "دور المهندس قبل كتابة الرموز البرمجية",
+          "en": "The engineer's role before code"
+        },
+        {
+          "ar": "المقابلات عن السلوك السابق",
+          "en": "Interviews about past behavior"
+        },
+        {
+          "ar": "مسارات العمل واستثناءاتها",
+          "en": "Workflows and their exceptions"
+        },
+        {
+          "ar": "اختيار المشكلة",
+          "en": "Choice of the problem"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "كتابة المواصفات والاختبار",
+        "en": "Specification and Testing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المواصفات بوصفها المخرج الرئيس",
+          "en": "The specification as the main deliverable"
+        },
+        {
+          "ar": "معايير القبول بوصفها حالات تقييم",
+          "en": "Acceptance criteria as evaluation cases"
+        },
+        {
+          "ar": "معايير قابلة للقياس ونتائج صادقة",
+          "en": "Measurable criteria and honest results"
+        },
+        {
+          "ar": "نموذج أولي لأخطر الافتراضات",
+          "en": "A prototype for the riskiest assumption"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "القرار والتواصل والتسليم",
+        "en": "Decision, Communication and Hand-Over"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الحد الأدنى من القرارات القابلة للتنفيذ",
+          "en": "Minimum viable decisions"
+        },
+        {
+          "ar": "تقدير القيمة",
+          "en": "The value case"
+        },
+        {
+          "ar": "التواصل مع القادة",
+          "en": "Communication with leaders"
+        },
+        {
+          "ar": "التسليم",
+          "en": "Hand-over"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد مواصفات ونموذج أولي وتقدير لقيمة حالة استخدام، مع عرض التوصية على لجنة.",
+        "en": "A project to prepare a specification, a prototype and a value case for a use case, with the recommendation presented to a panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 9,
+      "AE2": 0,
+      "AE3": 5,
+      "AE4": 7,
+      "AE5": 5,
+      "AE6": 0,
+      "AE7": 74
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "بناء تطبيقات على النماذج اللغوية",
+      "en": "Building applications on language models"
+    },
+    {
+      "ar": "بناء خدمة برمجية تعتمد على نموذج واختبارها",
+      "en": "Building and testing a model-backed software service"
+    },
+    {
+      "ar": "أساسيات الممارسة المسؤولة والآمنة في هندسة الذكاء الاصطناعي",
+      "en": "The basics of responsible and secure AI engineering"
+    },
+    {
+      "ar": "كتابة وثيقة قصيرة لقارئ غير مختص تقنيًا",
+      "en": "Writing a short document for a non-technical reader"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

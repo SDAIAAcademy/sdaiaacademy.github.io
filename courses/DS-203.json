@@ -1,0 +1,206 @@
+{
+  "id": "DS-203",
+  "title": {
+    "ar": "التحليل الاستكشافي وتصوير البيانات",
+    "en": "Exploratory Analysis and Visualization"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في التحليل الاستكشافي (Exploratory Analysis) وتصوير البيانات، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يجيدون الاستعلام بلغة SQL ويعرفون أساسيات الاستنتاج الإحصائي (Statistical Inference)، يركز على تحليل التوزيعات والعلاقات، وبناء رسوم بيانية أمينة، وفحص الأنماط وتقسيم الشرائح (Segmentation)، ليمكّنك من إعداد تقرير استكشافي يبيّن النتائج وحدودها لقارئ غير مختص، ويؤهلك لبرنامج المقاييس والنماذج الدلالية ولوحات المعلومات.",
+    "en": "A training program in exploratory analysis and data visualization. It suits graduates, early-career analysts and analysts moving into data science who query data with SQL and know the basics of statistical inference. It focuses on analyzing distributions and relationships, building honest charts, and checking patterns and segmentation. It enables you to prepare an exploratory report that states findings and their limits for a non-specialist reader, and qualifies you for the Metrics, Semantic Models and Dashboards program."
+  },
+  "objectives": [
+    {
+      "ar": "التمييز بين التحليل الاستكشافي والتحليل التأكيدي (Confirmatory Analysis)",
+      "en": "Distinguish exploratory from confirmatory analysis"
+    },
+    {
+      "ar": "إعداد خطة تحليل تحدد الأسئلة ووحدات المشاهدة والمقارنات",
+      "en": "Prepare an analysis plan that lists questions, units of observation and comparisons"
+    },
+    {
+      "ar": "تحليل التوزيعات والعلاقات والتغير عبر الزمن بملخصات ورسوم مناسبة",
+      "en": "Analyze distributions, relationships and change over time with suitable summaries and charts"
+    },
+    {
+      "ar": "بناء رسوم بيانية بمقاييس رسم وخطوط أساس وتسميات أمينة",
+      "en": "Build charts with honest scales, baselines and labels"
+    },
+    {
+      "ar": "اختبار احتمال أن يكون نمط ظاهر وليد الصدفة بإعادة أخذ العينات (Resampling)",
+      "en": "Test whether an apparent pattern could arise by chance, using resampling"
+    },
+    {
+      "ar": "تقسيم الوحدات إلى شرائح بالتجميع بالمتوسط (K-Means) ووصف كل شريحة",
+      "en": "Segment units with k-means and profile each segment"
+    },
+    {
+      "ar": "كتابة تقرير استكشافي قابل لإعادة الإنتاج",
+      "en": "Write a reproducible exploratory report"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "الأسئلة والنظرات الأولى",
+        "en": "Questions and First Looks"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "كتابة الأسئلة أولًا",
+          "en": "Writing the questions first"
+        },
+        {
+          "ar": "استخلاص بيانات الجدول (Profiling)",
+          "en": "Table profiling"
+        },
+        {
+          "ar": "التوزيعات",
+          "en": "Distributions"
+        },
+        {
+          "ar": "ملخصات تناسب شكل التوزيع",
+          "en": "Summaries that fit the shape"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "العلاقات والزمن",
+        "en": "Relationships and Time"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العلاقة بين متغيرين",
+          "en": "The relationship between two variables"
+        },
+        {
+          "ar": "الأعداد والمعدلات والمقامات",
+          "en": "Counts, rates and denominators"
+        },
+        {
+          "ar": "التغير عبر الزمن",
+          "en": "Change over time"
+        },
+        {
+          "ar": "انعكاس الاتجاه عند التجميع",
+          "en": "Trends that reverse in the total"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "بناء رسوم بيانية أمينة",
+        "en": "Building Honest Charts"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العلامات والترميزات ومقاييس الرسم",
+          "en": "Marks, encodings and scales"
+        },
+        {
+          "ar": "رسوم صغيرة متكررة (Small Multiples)",
+          "en": "Small multiples"
+        },
+        {
+          "ar": "الرسوم البيانية المضللة",
+          "en": "Charts that mislead"
+        },
+        {
+          "ar": "الألوان والتسميات والنص العربي",
+          "en": "Color, labels and Arabic text"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الفحص وتقسيم الشرائح",
+        "en": "Checking and Segmenting"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "فحص أثر الصدفة",
+          "en": "A check for chance"
+        },
+        {
+          "ar": "إظهار عدم اليقين",
+          "en": "Showing uncertainty"
+        },
+        {
+          "ar": "مزالق الاستكشاف",
+          "en": "The traps of exploring"
+        },
+        {
+          "ar": "شرائح دون بيانات مسمّاة",
+          "en": "Segments without labels"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد تقرير استكشافي على مجموعة بيانات جديدة، مع مناقشته مباشرة.",
+        "en": "A project to prepare an exploratory report on a new dataset, with a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 25,
+      "DS2": 6,
+      "DS3": 6,
+      "DS4": 2,
+      "DS5": 55,
+      "DS6": 0,
+      "DS7": 6
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "كتابة استعلامات الربط والتجميع بلغة SQL",
+      "en": "Writing SQL joins and group-by queries"
+    },
+    {
+      "ar": "إعداد رسم بياني بسيط بأي مكتبة للرسوم البيانية",
+      "en": "Making a basic chart in any plotting library"
+    },
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

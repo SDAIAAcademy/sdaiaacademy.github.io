@@ -1,0 +1,198 @@
+{
+  "id": "DS-201",
+  "title": {
+    "ar": "الاستنتاج الإحصائي بالمحاكاة",
+    "en": "Statistical Inference by Simulation"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في الاستنتاج الإحصائي (Statistical Inference) بالمحاكاة (Simulation)، يناسب الخريجين والمحللين في بداية مسيرتهم المهنية والمحللين المنتقلين إلى علم البيانات ممن يعرفون أساسيات البرمجة بلغة بايثون والاحتمال، يركز على تفاوت العينات، ونطاقات الثقة (Confidence Intervals) بطريقة بوتستراب (Bootstrap)، والاختبارات والمقارنات المنصفة، ليمكّنك من الإجابة عن سؤال مدير بتقدير ونطاق ثقة واختبار وحدود معلنة، ويؤهلك لبرنامج تصميم التجارب وقراءة نتائجها.",
+    "en": "A training program in statistical inference by simulation. It suits graduates, early-career analysts and analysts moving into data science who know the basics of Python programming and probability. It focuses on sampling variation, confidence intervals with the bootstrap, and tests and fair comparisons. It enables you to answer a manager's question with an estimate, a confidence interval, a test and stated limits, and qualifies you for the Designing and Reading Experiments program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح توزيع أخذ العينات والخطأ المعياري (Standard Error) والقيمة الاحتمالية (P-Value) وقراءاتها الخاطئة",
+      "en": "Explain a sampling distribution, a standard error and a p-value, and their common misreadings"
+    },
+    {
+      "ar": "حساب نطاقات الثقة بطريقة بوتستراب مع إعادة أخذ عينات الوحدة الصحيحة",
+      "en": "Compute bootstrap confidence intervals, resampling the correct unit"
+    },
+    {
+      "ar": "تنفيذ اختبار التبديل (Permutation Test) وعرض حجم الأثر (Effect Size) مع نطاق ثقة",
+      "en": "Implement a permutation test and report an effect size with a confidence interval"
+    },
+    {
+      "ar": "تصحيح نتائج الاختبارات المتعددة وقياس النتائج الزائفة من دون تصحيح",
+      "en": "Correct the results of many tests, and measure the false findings without correction"
+    },
+    {
+      "ar": "تحليل مقارنات يسهل الخطأ فيها، مثل القراءات المزدوجة والمجموعات غير المتساوية",
+      "en": "Analyze comparisons that are easy to get wrong, such as paired readings and unequal groups"
+    },
+    {
+      "ar": "كتابة إحاطة إحصائية بالتقدير وعدم اليقين والحدود",
+      "en": "Write a statistical brief that states the estimate, its uncertainty and its limits"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التفاوت",
+        "en": "Variation"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العينة بوصفها سحبة من سحبات كثيرة",
+          "en": "A sample as one draw of many"
+        },
+        {
+          "ar": "الخطأ المعياري بالمحاكاة وبالصيغة",
+          "en": "Standard error by simulation and by formula"
+        },
+        {
+          "ar": "الالتواء والقيم الشاذة والوسيط",
+          "en": "Skew, outliers and the median"
+        },
+        {
+          "ar": "وصف العينة بأمانة",
+          "en": "Honest description of a sample"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "نطاقات الثقة",
+        "en": "Confidence Intervals"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "فكرة طريقة بوتستراب",
+          "en": "The bootstrap idea"
+        },
+        {
+          "ar": "اختبار التغطية (Coverage)",
+          "en": "Testing of coverage"
+        },
+        {
+          "ar": "اختيار وحدة إعادة أخذ العينات",
+          "en": "Choice of the resampling unit"
+        },
+        {
+          "ar": "نطاقات الثقة للفروق والنسب",
+          "en": "Intervals for differences and ratios"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الاختبارات",
+        "en": "Tests"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الاختبار بوصفه قاعدة خلط",
+          "en": "A test as a shuffling rule"
+        },
+        {
+          "ar": "القيم الاحتمالية وقراءاتها الخاطئة",
+          "en": "P-values and their misreadings"
+        },
+        {
+          "ar": "حجم الأثر والدلالة العملية",
+          "en": "Effect size and practical significance"
+        },
+        {
+          "ar": "الإنذارات الزائفة في الاختبارات المتعددة",
+          "en": "False alarms in many tests"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "مقارنات منصفة",
+        "en": "Fair Comparisons"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التصاميم المزدوجة واختبار t",
+          "en": "Paired designs and the t-test"
+        },
+        {
+          "ar": "التغير النسبي والمجموعات الصغيرة",
+          "en": "Relative change and small groups"
+        },
+        {
+          "ar": "البواقي (Residuals) والعوامل المربكة (Confounders)",
+          "en": "Residuals and confounders"
+        },
+        {
+          "ar": "عدم الاستجابة والاختيار الذاتي",
+          "en": "Non-response and self-selection"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لإعداد إحاطة إحصائية تجيب عن سؤال واحد من بيانات حقيقية أو مصطنعة، مع مناقشته.",
+        "en": "A project to prepare a statistical brief that answers one question from real or synthetic data, with a defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 86,
+      "DS2": 2,
+      "DS3": 0,
+      "DS4": 2,
+      "DS5": 6,
+      "DS6": 0,
+      "DS7": 4
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "أساسيات البرمجة بلغة بايثون",
+      "en": "Basic Python programming"
+    },
+    {
+      "ar": "أساسيات الجبر الخطي والتفاضل والاحتمال",
+      "en": "The basics of linear algebra, calculus and probability"
+    },
+    {
+      "ar": "تصفية جدول وتجميعه بمكتبة لأطر البيانات (Dataframes)",
+      "en": "Filtering and grouping a table with a dataframe library"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

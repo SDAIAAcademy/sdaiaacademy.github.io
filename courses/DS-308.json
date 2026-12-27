@@ -1,0 +1,170 @@
+{
+  "id": "DS-308",
+  "title": {
+    "ar": "السرد القصصي للبيانات وإحاطات القرار",
+    "en": "Data Storytelling and Decision Briefings"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في السرد القصصي للبيانات (Data Storytelling) وإحاطات القرار، يناسب المحللين وعلماء البيانات ممن يجيدون تحليل البيانات وتصويرها وقراءة نطاقات الثقة (Confidence Intervals)، يركز على تحديد القرار وجمهوره، والرسوم التفسيرية ولغة عدم اليقين، والمذكرات والإحاطات المباشرة، ليمكّنك من تحويل تحليل مكتمل إلى توصية يستطيع صانع القرار العمل بها.",
+    "en": "A training program in data storytelling and decision briefings. It suits analysts and data scientists who can analyze and visualize data and read confidence intervals. It focuses on finding the decision and its audience, explanatory charts and the language of uncertainty, and memos and live briefings. It enables you to turn a completed analysis into a recommendation a decision maker can act on."
+  },
+  "objectives": [
+    {
+      "ar": "تحليل سياق القرار وتحديد صانعه وخياراته والأدلة التي تغيّره",
+      "en": "Analyze a decision context and identify the decision maker, the options and the evidence that would change it"
+    },
+    {
+      "ar": "صياغة تسلسل يبدأ بالإجابة ويستبعد النتائج الضعيفة",
+      "en": "Draft an answer-first storyline that leaves out weak findings"
+    },
+    {
+      "ar": "إعداد رسوم بيانية تفسيرية تعلن عناوينها النتيجة بالعربية والإنجليزية",
+      "en": "Prepare explanatory charts whose titles state the finding in Arabic and English"
+    },
+    {
+      "ar": "صياغة عبارات واضحة عن عدم اليقين والقيمة والمخاطر",
+      "en": "Draft plain statements of uncertainty, value and risk"
+    },
+    {
+      "ar": "كتابة مذكرة قرار بالتوصية والأدلة والبدائل وما ينبغي مراقبته",
+      "en": "Write a decision memo with the recommendation, evidence, alternatives and what to monitor"
+    },
+    {
+      "ar": "الدفاع عن توصية في إحاطة مباشرة",
+      "en": "Defend a recommendation in a live briefing"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "تحديد القرار",
+        "en": "Finding the Decision"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التحليلات في خدمة القرارات",
+          "en": "Analyses in the service of decisions"
+        },
+        {
+          "ar": "معرفة الجمهور",
+          "en": "Knowledge of the audience"
+        },
+        {
+          "ar": "من النتائج إلى الادعاءات",
+          "en": "From findings to claims"
+        },
+        {
+          "ar": "البدء بالإجابة",
+          "en": "Answer first"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "التوضيح",
+        "en": "Making It Clear"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "العناوين والخطوط المرجعية والفواصل",
+          "en": "Titles, reference lines and breaks"
+        },
+        {
+          "ar": "التعليقات التوضيحية والتركيز",
+          "en": "Annotation and emphasis"
+        },
+        {
+          "ar": "عبارات عدم اليقين القابلة للاستخدام",
+          "en": "Uncertainty people can use"
+        },
+        {
+          "ar": "الأدلة التي تغيّر الرأي",
+          "en": "Evidence that would change our mind"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإحاطة والدفاع عنها",
+        "en": "Briefing and Defense"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المذكرة ذات الصفحتين",
+          "en": "The two-page memo"
+        },
+        {
+          "ar": "الدلالة الإحصائية والقيمة والهدف المعلن",
+          "en": "Significance, value and the stated objective"
+        },
+        {
+          "ar": "الإحاطات الشفهية",
+          "en": "Spoken briefings"
+        },
+        {
+          "ar": "التعامل مع الأسئلة الصعبة",
+          "en": "Handling hard questions"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لكتابة مذكرة قرار وتقديم إحاطة مباشرة عن حالة جديدة أمام لجنة.",
+        "en": "A project to write a decision memo and give a live briefing on a new case to a panel."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 0,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 0,
+      "DS5": 79,
+      "DS6": 0,
+      "DS7": 21
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "التحليل الاستكشافي وتصوير البيانات",
+      "en": "Exploratory analysis and data visualization"
+    },
+    {
+      "ar": "أساسيات الاستنتاج الإحصائي",
+      "en": "The basics of statistical inference"
+    },
+    {
+      "ar": "قراءة نطاقات الثقة وأحجام الأثر (Effect Sizes)",
+      "en": "Reading confidence intervals and effect sizes"
+    }
+  ],
+  "duration": {
+    "value": 4,
+    "unit": "day"
+  }
+}

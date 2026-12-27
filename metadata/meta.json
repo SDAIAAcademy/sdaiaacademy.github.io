@@ -1,0 +1,250 @@
+{
+  "keys": {
+    "title": {
+      "ar": "العنوان",
+      "en": "Title"
+    },
+    "field": {
+      "ar": "المجال",
+      "en": "Field"
+    },
+    "audience": {
+      "ar": "الجمهور",
+      "en": "Audience"
+    },
+    "level": {
+      "ar": "المستوى",
+      "en": "Level"
+    },
+    "group": {
+      "ar": "الفئة",
+      "en": "Group"
+    },
+    "language": {
+      "ar": "اللغة",
+      "en": "Language"
+    },
+    "deliveryMode": {
+      "ar": "نمط التدريب",
+      "en": "Delivery Mode"
+    },
+    "description": {
+      "ar": "الوصف",
+      "en": "Description"
+    },
+    "objectives": {
+      "ar": "الأهداف",
+      "en": "Objectives"
+    },
+    "topics": {
+      "ar": "المواضيع",
+      "en": "Topics"
+    },
+    "badge": {
+      "ar": "الشارة",
+      "en": "Badge"
+    },
+    "prerequisites": {
+      "ar": "المتطلبات",
+      "en": "Prerequisites"
+    },
+    "duration": {
+      "ar": "المدة",
+      "en": "Duration"
+    }
+  },
+  "intros": {
+    "objectives": {
+      "ar": "يمكّنك البرنامج من:",
+      "en": "The program enables you to:"
+    },
+    "badge": {
+      "ar": "توزيع ساعات البرنامج على المجالات السبعة ل{badge}:",
+      "en": "Program hours across the seven domains of the {badge}:"
+    }
+  },
+  "enums": {
+    "field": {
+      "ai": {
+        "ar": "الذكاء الاصطناعي",
+        "en": "Artificial Intelligence"
+      },
+      "data_science": {
+        "ar": "علم البيانات",
+        "en": "Data Science"
+      },
+      "data_management_governance": {
+        "ar": "إدارة البيانات وحوكمتها",
+        "en": "Data Management and Governance"
+      },
+      "infrastructure": {
+        "ar": "البنية التحتية",
+        "en": "Infrastructure"
+      },
+      "emerging_technologies": {
+        "ar": "التقنيات الناشئة",
+        "en": "Emerging Technologies"
+      }
+    },
+    "audience": {
+      "users": {
+        "ar": "المستخدمون",
+        "en": "Users"
+      },
+      "practitioners": {
+        "ar": "الممارسون",
+        "en": "Practitioners"
+      },
+      "researchers": {
+        "ar": "الباحثون",
+        "en": "Researchers"
+      },
+      "leaders": {
+        "ar": "القادة",
+        "en": "Leaders"
+      }
+    },
+    "level": {
+      "introductory": {
+        "ar": "تمهيدي",
+        "en": "Introductory"
+      },
+      "intermediate": {
+        "ar": "متوسط",
+        "en": "Intermediate"
+      },
+      "advanced": {
+        "ar": "متقدم",
+        "en": "Advanced"
+      }
+    },
+    "group": {
+      "beginner": {
+        "ar": "مبتدئ",
+        "en": "Beginner"
+      },
+      "specialist": {
+        "ar": "مختص",
+        "en": "Specialist"
+      },
+      "expert": {
+        "ar": "خبير",
+        "en": "Expert"
+      }
+    },
+    "language": {
+      "ar": {
+        "ar": "العربية",
+        "en": "Arabic"
+      },
+      "en": {
+        "ar": "الإنجليزية",
+        "en": "English"
+      }
+    },
+    "deliveryMode": {
+      "self_paced": {
+        "ar": "تعلم ذاتي",
+        "en": "Self-paced"
+      },
+      "online": {
+        "ar": "عن بُعد",
+        "en": "Online"
+      },
+      "in_person": {
+        "ar": "حضوري",
+        "en": "In-person"
+      },
+      "hybrid": {
+        "ar": "مدمج",
+        "en": "Hybrid"
+      }
+    },
+    "badge": {
+      "AE": {
+        "ar": "شارة سدايا «مهندس ذكاء اصطناعي»",
+        "en": "SDAIA AI Engineering badge"
+      },
+      "DS": {
+        "ar": "شارة سدايا «عالم بيانات»",
+        "en": "SDAIA Data Science badge"
+      },
+      "none": {
+        "ar": "لا توجد",
+        "en": "None"
+      }
+    },
+    "badgeDomain": {
+      "AE1": {
+        "ar": "البيانات وأسس تعلم الآلة وتقييم النماذج",
+        "en": "Data, ML Foundations & Model Evaluation"
+      },
+      "AE2": {
+        "ar": "أسس الذكاء الاصطناعي والتعلم العميق والذكاء الاصطناعي التوليدي",
+        "en": "Core AI, Deep Learning & Generative AI"
+      },
+      "AE3": {
+        "ar": "هندسة برمجيات الذكاء الاصطناعي والتكامل",
+        "en": "AI Software Engineering & Integration"
+      },
+      "AE4": {
+        "ar": "عمليات تعلم الآلة وعمليات النماذج اللغوية الكبيرة والنشر والاعتمادية",
+        "en": "MLOps, LLMOps, Deployment & Reliability"
+      },
+      "AE5": {
+        "ar": "المعمارية والبنية التحتية والأداء وقابلية التوسع",
+        "en": "Architecture, Infrastructure, Performance & Scalability"
+      },
+      "AE6": {
+        "ar": "الذكاء الاصطناعي المسؤول والأمن والحوكمة",
+        "en": "Responsible AI, Security & Governance"
+      },
+      "AE7": {
+        "ar": "الأعمال والممارسة المهنية والتعاون",
+        "en": "Business, Professional Practice & Collaboration"
+      },
+      "DS1": {
+        "ar": "الأسس الإحصائية والرياضية",
+        "en": "Statistics & Mathematical Foundations"
+      },
+      "DS2": {
+        "ar": "جمع البيانات وإعدادها وجودتها",
+        "en": "Data Acquisition, Preparation & Quality"
+      },
+      "DS3": {
+        "ar": "تعلم الآلة والنمذجة",
+        "en": "Machine Learning & Modelling"
+      },
+      "DS4": {
+        "ar": "التجارب والاستنتاج السببي والتحقق",
+        "en": "Experimentation, Causal Inference & Validation"
+      },
+      "DS5": {
+        "ar": "الرؤى وتصوير البيانات والتواصل",
+        "en": "Insight, Visualization & Communication"
+      },
+      "DS6": {
+        "ar": "الاستخدام المسؤول والأخلاقيات وحوكمة البيانات",
+        "en": "Responsible, Ethical & Data Governance"
+      },
+      "DS7": {
+        "ar": "الممارسة المهنية والتعاون ومعرفة المجال",
+        "en": "Professional Practice, Collaboration & Domain Knowledge"
+      }
+    },
+    "durationUnit": {
+      "hour": {
+        "ar": "ساعة",
+        "en": "hours"
+      },
+      "day": {
+        "ar": "يوم",
+        "en": "days"
+      },
+      "week": {
+        "ar": "أسبوع",
+        "en": "weeks"
+      }
+    }
+  }
+}

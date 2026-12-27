@@ -1,0 +1,202 @@
+{
+  "id": "DS-403",
+  "title": {
+    "ar": "تقييم أنظمة الذكاء الاصطناعي: الإحصاء ومعايير الإطلاق وبرامج التقييم",
+    "en": "Evaluating AI Systems: Statistics, Release Criteria and Evaluation Programs"
+  },
+  "field": "data_science",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في تقييم أنظمة الذكاء الاصطناعي، يناسب مهندسي الذكاء الاصطناعي وعلماء البيانات ممن يجيدون تقييم تطبيقات النماذج اللغوية (Language Models) أو تحليل التجارب والتحقق من صحة النماذج، يركز على إحصاء درجات التقييم والمقارنة بين الأنظمة، والسلامة والتلوث (Contamination) ومعايير الإطلاق، وبرامج التقييم ومجلس الإطلاق، ليمكّنك من تقييم نظام ذكاء اصطناعي وتقديم توصية بإطلاقه مدعومة بنطاقات ثقة.",
+    "en": "A training program in evaluating AI systems. It suits AI engineers and data scientists who can evaluate language model applications, or analyze experiments and validate models. It focuses on the statistics of evaluation scores and comparing systems, safety, contamination and release criteria, and evaluation programs and the release board. It enables you to evaluate an AI system and give a release recommendation supported by confidence intervals."
+  },
+  "objectives": [
+    {
+      "ar": "حساب الأخطاء المعيارية (Standard Errors) ونطاقات الثقة لدرجات التقييم",
+      "en": "Compute standard errors and confidence intervals for evaluation scores"
+    },
+    {
+      "ar": "مقارنة الأنظمة بتحليلات مزدوجة (Paired Analyses) وتحديد مدى أهمية الفرق",
+      "en": "Compare systems with paired analyses, and decide whether the difference matters"
+    },
+    {
+      "ar": "تحديد حجم التقييم وتكلفته لاكتشاف فرق محدد",
+      "en": "Size an evaluation to detect a stated difference, and price it"
+    },
+    {
+      "ar": "تصحيح أثر أخطاء المصحِّح (Grader) في معدل النجاح",
+      "en": "Correct the effect of grader errors on a pass rate"
+    },
+    {
+      "ar": "تدقيق تقييم لكشف التلوث والميزانيات غير المتكافئة وادعاءات السلامة غير المدعومة",
+      "en": "Audit an evaluation for contamination, unequal budgets and unsupported safety claims"
+    },
+    {
+      "ar": "تصميم معايير إطلاق وبرنامج تقييم متدرج بحسب المخاطر",
+      "en": "Design release criteria and a risk-tiered evaluation program"
+    },
+    {
+      "ar": "الدفاع عن توصية بالإطلاق أمام مجلس الإطلاق ببطاقة أداء (Scorecard)",
+      "en": "Defend a release recommendation before a release board with a scorecard"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "إحصاء الدرجات",
+        "en": "The Statistics of Scores"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التقييم بوصفه عينة",
+          "en": "An evaluation as a sample"
+        },
+        {
+          "ar": "البنود العنقودية (Clustered Items)",
+          "en": "Clustered items"
+        },
+        {
+          "ar": "العينات المتكررة",
+          "en": "Repeated samples"
+        },
+        {
+          "ar": "المجموعات الصغيرة والنطاقات الدقيقة (Exact Intervals)",
+          "en": "Small sets and exact intervals"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المقارنة بين الأنظمة",
+        "en": "Comparing Systems"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "التصاميم المزدوجة",
+          "en": "Paired designs"
+        },
+        {
+          "ar": "مقارنة إعدادات متعددة",
+          "en": "Comparison of many configurations"
+        },
+        {
+          "ar": "تحديد حجم التقييم ضمن الميزانية",
+          "en": "Sizing an evaluation within a budget"
+        },
+        {
+          "ar": "تصحيح أخطاء المصحِّح",
+          "en": "Correcting for grader error"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "السلامة والتلوث ومعايير الإطلاق",
+        "en": "Safety, Contamination and Release Criteria"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "تقييم السلامة على مجموعة ثابتة من الأوامر",
+          "en": "Safety scoring on a fixed prompt set"
+        },
+        {
+          "ar": "التلوث وعدم تكافؤ الميزانيات",
+          "en": "Contamination and unequal budgets"
+        },
+        {
+          "ar": "معايير الإطلاق",
+          "en": "Release criteria"
+        },
+        {
+          "ar": "الاختبار الرجعي (Back-Testing) لمعايير الإطلاق",
+          "en": "Back-testing of release criteria"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "برامج التقييم ومجلس الإطلاق",
+        "en": "Evaluation Programs and the Release Board"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "سجل الأنظمة ومستويات المخاطر",
+          "en": "System inventory and risk tiers"
+        },
+        {
+          "ar": "الأدلة بحسب المستوى وفئات التغيير",
+          "en": "Evidence by tier and change classes"
+        },
+        {
+          "ar": "بطاقات الأداء مع عدم اليقين",
+          "en": "Scorecards with uncertainty"
+        },
+        {
+          "ar": "إحاطة مجلس الإطلاق",
+          "en": "A briefing for the release board"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لتقييم إعدادين أو أكثر لنماذج مفتوحة وكتابة توصية بالإطلاق، مع مراجعته.",
+        "en": "A project to evaluate two or more configurations of open models and write a release recommendation, with a review."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "DS",
+    "domains": {
+      "DS1": 35,
+      "DS2": 0,
+      "DS3": 0,
+      "DS4": 38,
+      "DS5": 13,
+      "DS6": 12,
+      "DS7": 2
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تقييم تطبيقات النماذج اللغوية، أو تحليل التجارب والتحقق من صحة النماذج",
+      "en": "Evaluating language model applications, or analyzing experiments and validating models"
+    },
+    {
+      "ar": "حساب نطاقات الثقة بطريقة بوتستراب (Bootstrap) والاختبارات المزدوجة برمجيًا",
+      "en": "Computing bootstrap confidence intervals and paired tests in code"
+    },
+    {
+      "ar": "قراءة سجلات إجابات نموذج لغوي على مستوى السؤال الواحد",
+      "en": "Reading a language model's answer logs question by question"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}

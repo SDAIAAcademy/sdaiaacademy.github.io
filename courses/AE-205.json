@@ -1,0 +1,202 @@
+{
+  "id": "AE-205",
+  "title": {
+    "ar": "نشر خدمات الذكاء الاصطناعي: الحاويات وخدمة النماذج والمراقبة",
+    "en": "Deploying AI Services: Containers, Serving and Monitoring"
+  },
+  "field": "ai",
+  "audience": "practitioners",
+  "level": "intermediate",
+  "group": "beginner",
+  "language": "en",
+  "deliveryMode": "in_person",
+  "description": {
+    "ar": "برنامج تدريبي في نشر خدمات الذكاء الاصطناعي ومراقبتها، يناسب الخريجين والمطورين في بداية مسيرتهم المهنية ومهندسي البرمجيات ممن يجيدون تدريب النماذج وبناء الخدمات البرمجية واختبارها، يركز على تحزيم النماذج في حاويات (Containers) وخدمتها، والمراقبة واختبار الحمل (Load Testing)، والإطلاق المتدرج والتراجع، ليمكّنك من نقل نموذج من الدفتر إلى خدمة مراقَبة، ويؤهلك لبرنامج هندسة تكلفة الذكاء الاصطناعي وتوجيه النماذج.",
+    "en": "A training program in deploying and monitoring AI services. It suits graduates, early-career developers and software engineers who can train models and build and test software services. It focuses on packaging models in containers and serving them, monitoring and load testing, and gradual release and rollback. It enables you to take a model from a notebook to a monitored service, and qualifies you for the AI Cost Engineering and Model Routing program."
+  },
+  "objectives": [
+    {
+      "ar": "شرح المسار من النموذج المدرَّب إلى التنبؤ المقدَّم وتسمية مكوناته",
+      "en": "Explain the path from a trained model to a served prediction and name its parts"
+    },
+    {
+      "ar": "إعداد مخرج نموذج ذي إصدار وتبعيات مثبتة وبناء قابل لإعادة الإنتاج",
+      "en": "Prepare a versioned model artifact with pinned dependencies and a reproducible build"
+    },
+    {
+      "ar": "بناء واجهة برمجة تطبيقات (API) للتنبؤ مع التحقق من المدخلات وفحوص الجاهزية",
+      "en": "Build a prediction API with input validation and readiness checks"
+    },
+    {
+      "ar": "تهيئة صورة حاوية وفحص ثغراتها وتشغيلها على عنقود (Cluster)",
+      "en": "Configure a container image, scan it for vulnerabilities and run it on a cluster"
+    },
+    {
+      "ar": "تنفيذ المقاييس والسجلات وآثار التنفيذ (Traces) وأهداف مستوى الخدمة (Service Level Objectives)",
+      "en": "Implement metrics, logs, traces and service level objectives"
+    },
+    {
+      "ar": "قياس التأخير (Latency) ومعدل الإنتاجية (Throughput) تحت الحمل وتحديد حجم الخدمة",
+      "en": "Measure latency and throughput under load and size the service"
+    },
+    {
+      "ar": "إطلاق إصدار جديد إطلاقًا محدودًا تجريبيًا (Canary Release) واتخاذ قرار بترقيته أو التراجع عنه",
+      "en": "Release a new version as a canary release and decide on promotion or rollback"
+    }
+  ],
+  "topics": [
+    {
+      "title": {
+        "ar": "التحزيم والخدمة",
+        "en": "Packaging and Serving"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الانتقال من الدفتر إلى مخرج العمل",
+          "en": "From notebook to artifact"
+        },
+        {
+          "ar": "سجل إصدارات النماذج",
+          "en": "A registry for model versions"
+        },
+        {
+          "ar": "واجهة برمجة تطبيقات للتنبؤ بعقد",
+          "en": "A prediction API with a contract"
+        },
+        {
+          "ar": "السلامة التشغيلية والجاهزية والتهيئة",
+          "en": "Health, readiness and warm-up"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الحاويات والعنقود",
+        "en": "Containers and a Cluster"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "صور صغيرة مثبتة قابلة لإعادة الإنتاج",
+          "en": "Small, pinned, reproducible images"
+        },
+        {
+          "ar": "الفحص وإعدادات البيئات",
+          "en": "Scanning and environment configuration"
+        },
+        {
+          "ar": "عنقود محلي من ملفات وصف",
+          "en": "A local cluster from manifests"
+        },
+        {
+          "ar": "نموذج ثانٍ بصورته الخاصة",
+          "en": "A second model with its own image"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المراقبة وتحديد الحجم",
+        "en": "Monitoring and Sizing"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "المقاييس ومؤشرات مستوى الخدمة",
+          "en": "Metrics and service level indicators"
+        },
+        {
+          "ar": "السجلات وآثار التنفيذ",
+          "en": "Logs and traces"
+        },
+        {
+          "ar": "اختبار الحمل",
+          "en": "Load testing"
+        },
+        {
+          "ar": "تحديد الحجم والتكلفة",
+          "en": "Sizing and cost"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "الإطلاق والمتابعة",
+        "en": "Release and Follow-Up"
+      },
+      "description": {
+        "ar": "وحدة تدريبية تغطي ما يلي:",
+        "en": "This module covers:"
+      },
+      "items": [
+        {
+          "ar": "الإطلاق المتدرج والمحدود التجريبي",
+          "en": "Rolling and canary releases"
+        },
+        {
+          "ar": "التراجع بناءً على الأدلة",
+          "en": "Rollback on evidence"
+        },
+        {
+          "ar": "انحراف البيانات (Data Drift) وانجراف المفهوم (Concept Drift)",
+          "en": "Data drift and concept drift"
+        },
+        {
+          "ar": "التنبيهات ودليل التشغيل",
+          "en": "Alerts and a runbook"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "المشروع الختامي",
+        "en": "Final Project"
+      },
+      "description": {
+        "ar": "مشروع لنقل نموذج إلى خدمة مراقَبة مع اختبار حمل وإطلاق وتراجع مسجَّلين، مع مناقشته مباشرة.",
+        "en": "A project to take a model to a monitored service, with a load test and a recorded release and rollback, and a live defense."
+      },
+      "items": []
+    }
+  ],
+  "badge": {
+    "code": "AE",
+    "domains": {
+      "AE1": 2,
+      "AE2": 0,
+      "AE3": 6,
+      "AE4": 75,
+      "AE5": 15,
+      "AE6": 2,
+      "AE7": 0
+    }
+  },
+  "prerequisites": [
+    {
+      "ar": "تدريب نماذج تعلم الآلة وتقييمها",
+      "en": "Training and evaluating machine learning models"
+    },
+    {
+      "ar": "بناء خدمة برمجية تعتمد على نموذج واختبارها",
+      "en": "Building and testing a model-backed software service"
+    },
+    {
+      "ar": "استخدام سطر الأوامر وGit",
+      "en": "Using the command line and Git"
+    }
+  ],
+  "duration": {
+    "value": 5,
+    "unit": "day"
+  }
+}
