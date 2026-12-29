@@ -46,10 +46,7 @@
         "ar": "التخزين والاستعلام",
         "en": "Storage and Querying"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أشكال منصات البيانات",
@@ -74,10 +71,7 @@
         "ar": "الاستيعاب والحماية",
         "en": "Ingestion and Protection"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاستيعاب من واجهات برمجة التطبيقات",
@@ -102,10 +96,7 @@
         "ar": "النمذجة والاختبار",
         "en": "Modeling and Testing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النمذجة البُعدية",
@@ -130,10 +121,7 @@
         "ar": "التوسع وبيئة الإنتاج",
         "en": "Scale and Production"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "صيغ الجداول المفتوحة",

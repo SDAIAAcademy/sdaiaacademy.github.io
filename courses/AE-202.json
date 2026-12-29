@@ -50,10 +50,7 @@
         "ar": "التينسرات (Tensors) والتدريب",
         "en": "Tensors and Training"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التينسرات والأشكال والتدرجات",
@@ -78,10 +75,7 @@
         "ar": "الرؤية والتعلُّم المنقول",
         "en": "Vision and Transfer"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الترشيح (Convolution) وما يكتشفه",
@@ -106,10 +100,7 @@
         "ar": "المحوِّلات والتضمينات",
         "en": "Transformers and Embeddings"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الوحدات في النص العربي",
@@ -134,10 +125,7 @@
         "ar": "التوليد واختيار النموذج",
         "en": "Generation and Model Choice"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "آليات أخذ العينات",

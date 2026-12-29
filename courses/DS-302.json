@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في التجارب عبر الإنترنت واختبارات أ/ب (A/B Testing)، يناسب المحللين وعلماء البيانات ممن يجيدون تصميم التجارب وتحليلها، يركز على موثوقية التجارب ومقاييسها، وزيادة دقة التقدير، والمراقبة التتابعية (Sequential Monitoring) والتداخل (Interference)، ليمكّنك من تحليل تجربة على ميزة ذكاء اصطناعي وكتابة توصية بشأن إطلاقها.",
-    "en": "A training program in online experiments and A/B testing. It suits analysts and data scientists who can design and analyze experiments. It focuses on the reliability of experiments and their metrics, raising precision, and sequential monitoring and interference. It enables you to analyze an experiment on an AI feature and write a launch recommendation."
+    "ar": "برنامج تدريبي في التجارب عبر الإنترنت واختبارات أ/ب (A/B Testing)، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تصميم التجارب وتحليلها، يركز على موثوقية التجارب ومقاييسها، وزيادة دقة التقدير، والمراقبة التتابعية (Sequential Monitoring) والتداخل (Interference)، ليمكّنك من تحليل تجربة على ميزة ذكاء اصطناعي وكتابة توصية بشأن إطلاقها.",
+    "en": "A training program in online experiments and A/B testing. It suits analysts moving into data science who can design and analyze experiments. It focuses on the reliability of experiments and their metrics, raising precision, and sequential monitoring and interference. It enables you to analyze an experiment on an AI feature and write a launch recommendation."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "التجارب الموثوقة",
         "en": "Trustworthy Experiments"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التخصيص والتعرض والتفعيل",
@@ -74,10 +71,7 @@
         "ar": "دقة التقدير",
         "en": "Precision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التباين والتوزيعات ثقيلة الذيل",
@@ -102,10 +96,7 @@
         "ar": "المراقبة والتداخل",
         "en": "Monitoring and Interference"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التصاميم التتابعية الجماعية (Group Sequential Designs)",
@@ -130,10 +121,7 @@
         "ar": "القرار والمراجعة",
         "en": "Decision and Review"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اختبار ميزات الذكاء الاصطناعي",

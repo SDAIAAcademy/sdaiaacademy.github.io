@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في علم البيانات المسؤول، يناسب المحللين وعلماء البيانات ممن يجيدون تدريب المصنِّفات وتقييمها ويعرفون الممارسة المسؤولة للبيانات، يركز على كشف البيانات الشخصية وخطر الإفصاح، والنشر الآمن بالخصوصية التباينية (Differential Privacy)، وتدقيق الإنصاف (Fairness) والتوثيق، ليمكّنك من إعداد ملف إصدار لنموذج أو بيانات بأدلة على الخصوصية والإنصاف.",
-    "en": "A training program in responsible data science. It suits analysts and data scientists who can train and evaluate classifiers and know responsible data practice. It focuses on finding personal data and disclosure risk, safe release with differential privacy, and fairness audits and documentation. It enables you to prepare a release pack for a model or dataset with evidence on privacy and fairness."
+    "ar": "برنامج تدريبي في علم البيانات المسؤول، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تدريب المصنِّفات وتقييمها ويعرفون الممارسة المسؤولة للبيانات، يركز على كشف البيانات الشخصية وخطر الإفصاح، والنشر الآمن بالخصوصية التباينية (Differential Privacy)، وتدقيق الإنصاف (Fairness) والتوثيق، ليمكّنك من إعداد ملف إصدار لنموذج أو بيانات بأدلة على الخصوصية والإنصاف.",
+    "en": "A training program in responsible data science. It suits analysts moving into data science who can train and evaluate classifiers and know responsible data practice. It focuses on finding personal data and disclosure risk, safe release with differential privacy, and fairness audits and documentation. It enables you to prepare a release pack for a model or dataset with evidence on privacy and fairness."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "تحديد البيانات الشخصية",
         "en": "Finding the Personal Data"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "كشف البيانات الشخصية وصيغ المعرِّفات",
@@ -74,10 +71,7 @@
         "ar": "الإصدار بمخاطر أقل",
         "en": "Release with Less Risk"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التعميم والحجب",
@@ -102,10 +96,7 @@
         "ar": "تدقيق الإنصاف",
         "en": "Fairness Audit"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مقاييس الإنصاف بحسب الفئات وتقاطعاتها",
@@ -130,10 +121,7 @@
         "ar": "التوثيق والتقييم",
         "en": "Documentation and Assessment"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "بطاقات مجموعات البيانات",

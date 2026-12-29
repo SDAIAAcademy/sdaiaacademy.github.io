@@ -103,7 +103,8 @@
     head("objectives"); o.append(pair("p", m.intros.objectives), list(p.objectives));
     head("topics");
     p.topics.forEach(function (x) {
-      o.append(pair("h4", x.title), pair("p", x.description));
+      o.append(pair("h4", x.title));
+      if (x.description) { o.append(pair("p", x.description)); }
       if (x.items.length) { o.append(list(x.items)); }
     });
     head("badge");
@@ -191,7 +192,7 @@
       row.push(p.description.en, p.description.ar);
       ["en", "ar"].forEach(function (l) { row.push(lines(p.objectives, l)); });
       ["en", "ar"].forEach(function (l) {
-        row.push(p.topics.map(function (t) { return [t.title[l], t.description[l]].concat(t.items.map(function (x) { return "\u2022 " + x[l]; })).join("\n"); }).join("\n\n"));
+        row.push(p.topics.map(function (t) { return [t.title[l]].concat(t.description ? [t.description[l]] : [], t.items.map(function (x) { return "\u2022 " + x[l]; })).join("\n"); }).join("\n\n"));
       });
       row.push(m.enums.badge[p.badge.code].en, m.enums.badge[p.badge.code].ar);
       ["en", "ar"].forEach(function (l) { row.push(lines(p.prerequisites, l)); });

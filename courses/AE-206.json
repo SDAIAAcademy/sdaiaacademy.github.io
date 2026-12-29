@@ -46,10 +46,7 @@
         "ar": "القياس أولًا",
         "en": "Measurement First"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الحوسبة والذاكرة وعرض النطاق",
@@ -74,10 +71,7 @@
         "ar": "الذاكرة وكفاءة التدريب",
         "en": "Memory and Training Efficiency"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مواضع استهلاك الذاكرة",
@@ -102,10 +96,7 @@
         "ar": "الاستنتاج والضغط",
         "en": "Inference and Compression"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التأخير ومعدل الإنتاجية (Throughput) والتجميع الديناميكي",
@@ -130,10 +121,7 @@
         "ar": "التصدير والاختبار المرجعي",
         "en": "Export and Benchmarking"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التصدير إلى بيئة تشغيل قابلة للنقل",

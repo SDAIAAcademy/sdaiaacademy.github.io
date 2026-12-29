@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في صياغة المشكلات التحليلية ومراجعة التحليلات، يناسب المحللين وعلماء البيانات ممن يجيدون تصميم التجارب والتحليل السببي (Causal Analysis) وتقييم النماذج، يركز على تحويل الطلب المبهم إلى سؤال، ومعرفة المجال وتخطيط التحليل، ومراجعة عمل الآخرين، ليمكّنك من صياغة مشكلة لأحد أصحاب المصلحة وخطة لتحليلها ومراجعة تحليل أعده غيرك.",
-    "en": "A training program in framing analytical problems and reviewing analyses. It suits analysts and data scientists who can design experiments, carry out causal analysis and evaluate models. It focuses on turning a vague request into a question, domain knowledge and analysis planning, and reviewing others' work. It enables you to frame a stakeholder's problem, plan its analysis and review an analysis by someone else."
+    "ar": "برنامج تدريبي في صياغة المشكلات التحليلية ومراجعة التحليلات، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تصميم التجارب والتحليل السببي (Causal Analysis) وتقييم النماذج، يركز على تحويل الطلب المبهم إلى سؤال، ومعرفة المجال وتخطيط التحليل، ومراجعة عمل الآخرين، ليمكّنك من صياغة مشكلة لأحد أصحاب المصلحة وخطة لتحليلها ومراجعة تحليل أعده غيرك.",
+    "en": "A training program in framing analytical problems and reviewing analyses. It suits analysts moving into data science who can design experiments, carry out causal analysis and evaluate models. It focuses on turning a vague request into a question, domain knowledge and analysis planning, and reviewing others' work. It enables you to frame a stakeholder's problem, plan its analysis and review an analysis by someone else."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "من الطلب إلى السؤال",
         "en": "From Request to Question"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفرق بين الطلب والسؤال",
@@ -74,10 +71,7 @@
         "ar": "معرفة المجال وتخطيط العمل",
         "en": "Domain Knowledge and Work Planning"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "كيفية إنتاج البيانات",
@@ -102,10 +96,7 @@
         "ar": "مراجعة عمل الآخرين",
         "en": "Reviewing Others' Work"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قائمة تحقق للمراجعة",

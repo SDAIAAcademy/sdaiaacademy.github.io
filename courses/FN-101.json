@@ -46,10 +46,7 @@
         "ar": "قراءة الرموز البرمجية والدوال",
         "en": "Reading Code and Functions"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "القيم والأسماء والمراجع",
@@ -74,10 +71,7 @@
         "ar": "المجموعات لأعمال البيانات",
         "en": "Collections for Data Work"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "القواميس للعدّ والتجميع",
@@ -102,10 +96,7 @@
         "ar": "الملفات والنصوص والأخطاء",
         "en": "Files, Text and Errors"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "ملفات CSV وأسطر جيسون (JSON Lines)",
@@ -130,10 +121,7 @@
         "ar": "من الدفتر إلى الأداة",
         "en": "From Notebook to Tool"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الحالة المخفية في الدفاتر",

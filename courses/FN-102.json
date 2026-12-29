@@ -46,10 +46,7 @@
         "ar": "الصدفة والسجل",
         "en": "Shell and History"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العمل في الصدفة",
@@ -74,10 +71,7 @@
         "ar": "التعاون وتثبيت البيئة",
         "en": "Collaboration and Locked Environments"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفروع وطلبات الدمج",
@@ -102,10 +96,7 @@
         "ar": "الاختبار والأتمتة وعرض النتائج",
         "en": "Testing, Automation and Reporting"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اختبارات العمليات الحسابية",

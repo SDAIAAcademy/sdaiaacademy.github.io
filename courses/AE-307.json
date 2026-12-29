@@ -46,10 +46,7 @@
         "ar": "المسرِّعات على عنقود مشترك",
         "en": "Accelerators on a Shared Cluster"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أثر أحمال الذكاء الاصطناعي في العنقود",
@@ -74,10 +71,7 @@
         "ar": "الطوابير والحصص وموقع التشغيل",
         "en": "Queues, Quotas and Placement"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "القبول قبل الجدولة",
@@ -102,10 +96,7 @@
         "ar": "الخدمة والتوسع",
         "en": "Serving and Scaling"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مشغلات خدمة النماذج وإدارة الأوزان",
@@ -130,10 +121,7 @@
         "ar": "التوجيه والسعة والتكلفة",
         "en": "Routing, Capacity and Cost"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "بوابات الاستنتاج المراعية للحمل",

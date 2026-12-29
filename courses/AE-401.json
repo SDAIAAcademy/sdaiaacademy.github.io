@@ -46,10 +46,7 @@
         "ar": "نمذجة التكلفة أولًا",
         "en": "Modeling the Cost First"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفرق بين مرحلة معالجة الأمر وفك الترميز",
@@ -74,10 +71,7 @@
         "ar": "الجدولة والمُكيِّفات داخل المحرك",
         "en": "Scheduling and Adapters in the Engine"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التجميع المستمر (Continuous Batching) والتحكم في القبول",
@@ -102,10 +96,7 @@
         "ar": "تكلفة أقل بالجودة نفسها",
         "en": "Lower Cost at the Same Quality"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الأوزان المجزأة كميًا داخل المحرك",
@@ -130,10 +121,7 @@
         "ar": "التوسع عبر النسخ والبطاقات",
         "en": "Scaling Across Replicas and Cards"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفصل بين مرحلة معالجة الأمر وفك الترميز",

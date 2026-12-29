@@ -46,10 +46,7 @@
         "ar": "من المتطلبات إلى المعمارية",
         "en": "From Requirements to Architecture"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "دورة عمل المعماري في أنظمة الذكاء الاصطناعي",
@@ -74,10 +71,7 @@
         "ar": "الخيارات والقرارات",
         "en": "Options and Decisions"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الأنماط المعمارية وحالات استخدامها",
@@ -102,10 +96,7 @@
         "ar": "المنصة المشتركة",
         "en": "The Shared Platform"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المنصة بوصفها منتجًا",
@@ -130,10 +121,7 @@
         "ar": "التصاميم المرجعية والمراجعات",
         "en": "Reference Designs and Reviews"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المسارات الذهبية (Golden Paths)",

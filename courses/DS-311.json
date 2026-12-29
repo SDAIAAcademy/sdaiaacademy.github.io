@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في جودة البيانات وتسميتها (Labeling) وسير عمل (Pipelines) إعدادها للتحليل، يناسب المحللين وعلماء البيانات ممن يجيدون إعداد البيانات بلغتي بايثون وSQL والعمل بأداة Git، يركز على أدلة التسمية وقياس الاتفاق، والمجموعات المرجعية (Golden Sets) وعمليات التسمية، وقواعد الجودة وعقود البيانات (Data Contracts)، ليمكّنك من بناء جدول تحليل مسمّى تحرسه بوابات للجودة.",
-    "en": "A training program in data quality, labeling and pipelines for analysis. It suits analysts and data scientists who can prepare data with Python and SQL and work with Git. It focuses on labeling guidelines and agreement, golden sets and labeling operations, and quality rules and data contracts. It enables you to build a labeled analysis table protected by quality gates."
+    "ar": "برنامج تدريبي في جودة البيانات وتسميتها (Labeling) وسير عمل (Pipelines) إعدادها للتحليل، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون إعداد البيانات بلغتي بايثون وSQL والعمل بأداة Git، يركز على أدلة التسمية وقياس الاتفاق، والمجموعات المرجعية (Golden Sets) وعمليات التسمية، وقواعد الجودة وعقود البيانات (Data Contracts)، ليمكّنك من بناء جدول تحليل مسمّى تحرسه بوابات للجودة.",
+    "en": "A training program in data quality, labeling and pipelines for analysis. It suits analysts moving into data science who can prepare data with Python and SQL and work with Git. It focuses on labeling guidelines and agreement, golden sets and labeling operations, and quality rules and data contracts. It enables you to build a labeled analysis table protected by quality gates."
   },
   "objectives": [
     {
@@ -50,10 +50,7 @@
         "ar": "التسميات بوصفها قياسات",
         "en": "Labels as Measurements"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "ما تقيسه التسمية",
@@ -78,10 +75,7 @@
         "ar": "المجموعات المرجعية وعمليات التسمية",
         "en": "Golden Sets and Labeling Operations"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "سحب عينة المجموعة المرجعية",
@@ -106,10 +100,7 @@
         "ar": "القواعد والمراقبة والعقود",
         "en": "Rules, Monitors and Contracts"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "من استخلاص البيانات (Profiling) إلى قواعد لها مالكون",
@@ -134,10 +125,7 @@
         "ar": "سير عمل البيانات للتحليل",
         "en": "Pipelines for Analysis"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "من الدفتر إلى سير العمل",

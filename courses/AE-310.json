@@ -50,10 +50,7 @@
         "ar": "تحديد الحاجة إلى التكييف",
         "en": "Deciding Whether to Adapt"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المفاضلة بين الأوامر والاسترجاع والضبط والتقطير",
@@ -78,10 +75,7 @@
         "ar": "بيانات الضبط",
         "en": "Data for Tuning"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البيانات من آثار التنفيذ (Traces) والتصحيحات",
@@ -106,10 +100,7 @@
         "ar": "تدريب المُكيِّفات والتقطير",
         "en": "Training Adapters and Distillation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المُكيِّفات منخفضة الرتبة",
@@ -134,10 +125,7 @@
         "ar": "التقييم والخدمة",
         "en": "Evaluation and Serving"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التقييم المزدوج (Paired Evaluation) مقارنةً بالنموذج الأساسي",

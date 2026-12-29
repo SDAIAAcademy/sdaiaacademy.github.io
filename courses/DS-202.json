@@ -46,10 +46,7 @@
         "ar": "تحديد المصادر وتوثيقها",
         "en": "Finding and Documenting Sources"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البدء من السؤال لا من الملفات",
@@ -74,10 +71,7 @@
         "ar": "الاستخراج وتحليل الصيغ والمطابقة",
         "en": "Extraction, Parsing and Reconciliation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاسترجاع على صفحات وإعادة المحاولة وفحوص الاكتمال",
@@ -102,10 +96,7 @@
         "ar": "البيانات المفقودة وخطأ القياس",
         "en": "Missing Data and Measurement Error"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أسباب فقدان البيانات",
@@ -130,10 +121,7 @@
         "ar": "التحقق والتحميل والتقرير",
         "en": "Validation, Loading and Reporting"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أبعاد الجودة بوصفها قواعد",

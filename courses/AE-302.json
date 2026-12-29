@@ -50,10 +50,7 @@
         "ar": "الأدوات وحلقة الوكيل",
         "en": "Tools and the Agent Loop"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تصميم مجموعة الأدوات",
@@ -78,10 +75,7 @@
         "ar": "هندسة السياق",
         "en": "Context Engineering"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "السياق بوصفه ميزانية",
@@ -106,10 +100,7 @@
         "ar": "بيئة التشغيل والحلقة",
         "en": "Harness and Loop"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مكونات بيئة التشغيل",
@@ -134,10 +125,7 @@
         "ar": "المخطط وبيئة الإنتاج",
         "en": "Graph and Production"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مخططات الحالات بنقاط الحفظ",

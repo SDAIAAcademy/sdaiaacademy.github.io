@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في عدم اليقين وقابلية الشرح (Interpretability) والتحقق من صحة النماذج، يناسب المحللين وعلماء البيانات ممن يجيدون تدريب نماذج تعلم الآلة وبناء نماذج الانحدار (Regression)، يركز على معايرة الاحتمالات (Calibration)، والتنبؤ المطابق (Conformal Prediction)، وتفسير التنبؤات وتشخيص تقادم النماذج، ليمكّنك من التحقق من صحة نموذج أعده غيرك وتحديد مدى صلاحيته للاستخدام.",
-    "en": "A training program in uncertainty, interpretability and model validation. It suits analysts and data scientists who can train machine learning models and build regression models. It focuses on calibrating probabilities, conformal prediction, and explaining predictions and diagnosing model decay. It enables you to validate a model that someone else built and decide whether it is fit for use."
+    "ar": "برنامج تدريبي في عدم اليقين وقابلية الشرح (Interpretability) والتحقق من صحة النماذج، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تدريب نماذج تعلم الآلة وبناء نماذج الانحدار (Regression)، يركز على معايرة الاحتمالات (Calibration)، والتنبؤ المطابق (Conformal Prediction)، وتفسير التنبؤات وتشخيص تقادم النماذج، ليمكّنك من التحقق من صحة نموذج أعده غيرك وتحديد مدى صلاحيته للاستخدام.",
+    "en": "A training program in uncertainty, interpretability and model validation. It suits analysts moving into data science who can train machine learning models and build regression models. It focuses on calibrating probabilities, conformal prediction, and explaining predictions and diagnosing model decay. It enables you to validate a model that someone else built and decide whether it is fit for use."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "الوثوق بالاحتمالات",
         "en": "Trust in the Probabilities"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "احتياجات القائم بالتحقق",
@@ -74,10 +71,7 @@
         "ar": "النطاقات وصلاحية الأدلة",
         "en": "Intervals and How Long Evidence Holds"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "نطاقات التنبؤ المطابق",
@@ -102,10 +96,7 @@
         "ar": "محركات التنبؤات",
         "en": "What Drives the Predictions"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أهمية الخصائص بالتبديل (Permutation Importance)",
@@ -130,10 +121,7 @@
         "ar": "التحقق من الصحة والقرار",
         "en": "Validation and Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التحقق بحسب الفئات الفرعية",

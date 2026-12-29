@@ -50,10 +50,7 @@
         "ar": "أساسيات العمل مع الذكاء الاصطناعي",
         "en": "Basics of Working with AI"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مواضع فائدة الذكاء الاصطناعي في العمل ومواضع ضرره",
@@ -78,10 +75,7 @@
         "ar": "الإنتاجية في المهام اليومية",
         "en": "Productivity in Everyday Tasks"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الكتابة والمراسلات بالعربية",
@@ -106,10 +100,7 @@
         "ar": "البحث والمعرفة وإعادة تصميم العمل",
         "en": "Research, Knowledge and Work Redesign"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البحث العميق (Deep Research) والتحقق من المصادر",
@@ -134,10 +125,7 @@
         "ar": "الوكلاء والبناء بالوصف والتبنّي",
         "en": "Agents, Building by Description and Adoption"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الوكلاء والمهام المجدولة",

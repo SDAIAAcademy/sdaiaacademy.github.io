@@ -46,10 +46,7 @@
         "ar": "نمذجة التهديدات",
         "en": "Modeling the Threats"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الحد من أثر النموذج المخدوع",
@@ -74,10 +71,7 @@
         "ar": "الهجوم",
         "en": "Attack"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الحقن المباشر وغير المباشر",
@@ -102,10 +96,7 @@
         "ar": "الاحتواء",
         "en": "Containment"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البيئات المعزولة للرموز البرمجية المولَّدة",
@@ -130,10 +121,7 @@
         "ar": "الحماية والموافقة والتحقق",
         "en": "Guarding, Approval and Verification"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "ضوابط الحماية ومعدلات خطئها",

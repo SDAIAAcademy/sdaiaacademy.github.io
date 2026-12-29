@@ -46,10 +46,7 @@
         "ar": "أهداف مستوى الخدمة",
         "en": "Service Level Objectives"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "طرق تعطل خدمات الذكاء الاصطناعي",
@@ -74,10 +71,7 @@
         "ar": "السعة والأعطال",
         "en": "Capacity and Failure"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "هامش السعة (Headroom) ونطاقات الفشل (Failure Domains)",
@@ -102,10 +96,7 @@
         "ar": "الحوادث وسياسة الإطلاق",
         "en": "Incidents and Release Policy"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اكتشاف التراجعات الصامتة",
@@ -130,10 +121,7 @@
         "ar": "سلامة الإطلاق والجاهزية",
         "en": "Release Integrity and Readiness"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "سلسلة إمداد النماذج",

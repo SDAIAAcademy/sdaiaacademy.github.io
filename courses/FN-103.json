@@ -46,10 +46,7 @@
         "ar": "البيانات بوصفها متجهات",
         "en": "Data as Vectors"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المتجهات والتشابه",
@@ -74,10 +71,7 @@
         "ar": "البنية والملاءمة",
         "en": "Structure and Fit"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الإسقاط والمربعات الصغرى",
@@ -102,10 +96,7 @@
         "ar": "التدرجات",
         "en": "Gradients"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المشتقات بوصفها ميولًا محلية",
@@ -130,10 +121,7 @@
         "ar": "الاحتمال والمحاكاة",
         "en": "Probability and Simulation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاحتمال الشرطي والمعدلات الأساسية",

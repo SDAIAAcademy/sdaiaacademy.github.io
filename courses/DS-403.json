@@ -50,10 +50,7 @@
         "ar": "إحصاء الدرجات",
         "en": "The Statistics of Scores"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التقييم بوصفه عينة",
@@ -78,10 +75,7 @@
         "ar": "المقارنة بين الأنظمة",
         "en": "Comparing Systems"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التصاميم المزدوجة",
@@ -106,10 +100,7 @@
         "ar": "السلامة والتلوث ومعايير الإطلاق",
         "en": "Safety, Contamination and Release Criteria"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تقييم السلامة على مجموعة ثابتة من الأوامر",
@@ -134,10 +125,7 @@
         "ar": "برامج التقييم ومجلس الإطلاق",
         "en": "Evaluation Programs and the Release Board"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "سجل الأنظمة ومستويات المخاطر",

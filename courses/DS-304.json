@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في التنبؤ (Forecasting) والسلاسل الزمنية (Time Series)، يناسب المحللين وعلماء البيانات ممن يجيدون تقييم نماذج تعلم الآلة ويعرفون الاستنتاج الإحصائي (Statistical Inference)، يركز على تحليل بنية السلاسل والحد الأدنى المرجعي، والنماذج الإحصائية، ونماذج السلاسل الكثيرة والنماذج المُدرَّبة سابقًا (Pretrained Models)، ليمكّنك من إعداد تنبؤ موثوق وإيصال عدم اليقين فيه إلى المخطِّطين.",
-    "en": "A training program in forecasting and time series. It suits analysts and data scientists who can evaluate machine learning models and know statistical inference. It focuses on the structure of series and a benchmark floor, statistical models, and models for many series and pretrained models. It enables you to prepare a reliable forecast and communicate its uncertainty to planners."
+    "ar": "برنامج تدريبي في التنبؤ (Forecasting) والسلاسل الزمنية (Time Series)، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تقييم نماذج تعلم الآلة ويعرفون الاستنتاج الإحصائي (Statistical Inference)، يركز على تحليل بنية السلاسل والحد الأدنى المرجعي، والنماذج الإحصائية، ونماذج السلاسل الكثيرة والنماذج المُدرَّبة سابقًا (Pretrained Models)، ليمكّنك من إعداد تنبؤ موثوق وإيصال عدم اليقين فيه إلى المخطِّطين.",
+    "en": "A training program in forecasting and time series. It suits analysts moving into data science who can evaluate machine learning models and know statistical inference. It focuses on the structure of series and a benchmark floor, statistical models, and models for many series and pretrained models. It enables you to prepare a reliable forecast and communicate its uncertainty to planners."
   },
   "objectives": [
     {
@@ -42,10 +42,7 @@
         "ar": "الاستكشاف والحد الأدنى المرجعي",
         "en": "Exploration and the Benchmark Floor"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "موضوع التنبؤ والغرض منه",
@@ -70,10 +67,7 @@
         "ar": "نماذج التنبؤ الإحصائية",
         "en": "Statistical Forecasters"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التنعيم الأسي",
@@ -98,10 +92,7 @@
         "ar": "السلاسل الكثيرة والنماذج المُدرَّبة سابقًا",
         "en": "Many Series and Pretrained Models"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "السلاسل الكثيرة والتسلسل الهرمي",
@@ -126,10 +117,7 @@
         "ar": "المراجعة وإيصال النتائج",
         "en": "Review and Communication"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التسرُّب عبر الزمن",

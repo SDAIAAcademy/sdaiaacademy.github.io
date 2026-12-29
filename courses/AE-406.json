@@ -46,10 +46,7 @@
         "ar": "البيانات تحدد النتيجة",
         "en": "Data Decides the Result"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المفاضلة بين التدريب اللاحق والأوامر والاسترجاع",
@@ -74,10 +71,7 @@
         "ar": "الضبط الموجَّه على نطاق واسع",
         "en": "Supervised Tuning at Scale"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مواصلة التدريب على نصوص المجال",
@@ -102,10 +96,7 @@
         "ar": "التفضيلات والمكافآت",
         "en": "Preferences and Rewards"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "بيانات التفضيل من تعديلات الخبراء",
@@ -130,10 +121,7 @@
         "ar": "التقطير وآثار التنفيذ (Traces) والقرار",
         "en": "Distillation, Traces and the Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التقطير على مستوى الوحدة (Token)",

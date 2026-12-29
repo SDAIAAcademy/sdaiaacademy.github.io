@@ -50,10 +50,7 @@
         "ar": "التحزيم والخدمة",
         "en": "Packaging and Serving"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الانتقال من الدفتر إلى مخرج العمل",
@@ -78,10 +75,7 @@
         "ar": "الحاويات والعنقود",
         "en": "Containers and a Cluster"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "صور صغيرة مثبتة قابلة لإعادة الإنتاج",
@@ -106,10 +100,7 @@
         "ar": "المراقبة وتحديد الحجم",
         "en": "Monitoring and Sizing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المقاييس ومؤشرات مستوى الخدمة",
@@ -134,10 +125,7 @@
         "ar": "الإطلاق والمتابعة",
         "en": "Release and Follow-Up"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الإطلاق المتدرج والمحدود التجريبي",

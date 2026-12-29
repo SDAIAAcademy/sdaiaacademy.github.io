@@ -46,10 +46,7 @@
         "ar": "إدارة الإصدارات والبناء",
         "en": "Versioning and Building"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العناصر التي تغيّر السلوك",
@@ -74,10 +71,7 @@
         "ar": "التسليم",
         "en": "Delivery"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التسليم المستمر (Continuous Delivery) للنماذج",
@@ -102,10 +96,7 @@
         "ar": "قابلية الرصد",
         "en": "Observability"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "آثار تنفيذ تحدد الإصدار",
@@ -130,10 +121,7 @@
         "ar": "تشغيل الوكلاء",
         "en": "Operating Agents"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الوكيل بوصفه حزمة متكاملة",

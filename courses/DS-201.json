@@ -46,10 +46,7 @@
         "ar": "التفاوت",
         "en": "Variation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العينة بوصفها سحبة من سحبات كثيرة",
@@ -74,10 +71,7 @@
         "ar": "نطاقات الثقة",
         "en": "Confidence Intervals"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "فكرة طريقة بوتستراب",
@@ -102,10 +96,7 @@
         "ar": "الاختبارات",
         "en": "Tests"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاختبار بوصفه قاعدة خلط",
@@ -130,10 +121,7 @@
         "ar": "مقارنات منصفة",
         "en": "Fair Comparisons"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التصاميم المزدوجة واختبار t",

@@ -46,10 +46,7 @@
         "ar": "مصادر التكلفة",
         "en": "Where the Money Goes"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "نموذج تكلفة الوحدات",
@@ -74,10 +71,7 @@
         "ar": "التوجيه والتخزين المؤقت",
         "en": "Routing and Caching"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تقييم الإعدادات على مهام الجهة",
@@ -102,10 +96,7 @@
         "ar": "الاستضافة وموقع التشغيل والشراء",
         "en": "Hosting, Placement and Purchasing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اقتصاديات الاستضافة الذاتية",

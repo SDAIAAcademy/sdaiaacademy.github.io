@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في المقاييس والنماذج الدلالية (Semantic Models) ولوحات المعلومات، يناسب المحللين وعلماء البيانات ممن يجيدون الاستعلام بلغة SQL وتصوير البيانات، يركز على تعريف المقاييس والاتفاق عليها، وبناء النموذج الدلالي، وتصميم لوحات المعلومات ووكلاء التحليلات (Analytics Agents)، ليمكّنك من بناء لوحة معلومات على مقاييس معرَّفة مرة واحدة يعتمد عليها صانع القرار.",
-    "en": "A training program in metrics, semantic models and dashboards. It suits analysts and data scientists who query data with SQL and visualize it. It focuses on defining and agreeing on metrics, building the semantic model, and designing dashboards and analytics agents. It enables you to build a dashboard on metrics defined once that a decision maker can rely on."
+    "ar": "برنامج تدريبي في المقاييس والنماذج الدلالية (Semantic Models) ولوحات المعلومات، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون الاستعلام بلغة SQL وتصوير البيانات، يركز على تعريف المقاييس والاتفاق عليها، وبناء النموذج الدلالي، وتصميم لوحات المعلومات ووكلاء التحليلات (Analytics Agents)، ليمكّنك من بناء لوحة معلومات على مقاييس معرَّفة مرة واحدة يعتمد عليها صانع القرار.",
+    "en": "A training program in metrics, semantic models and dashboards. It suits analysts moving into data science who query data with SQL and visualize it. It focuses on defining and agreeing on metrics, building the semantic model, and designing dashboards and analytics agents. It enables you to build a dashboard on metrics defined once that a decision maker can rely on."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "تعريف الأرقام",
         "en": "Defining the Numbers"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أسباب اختلاف التقارير",
@@ -74,10 +71,7 @@
         "ar": "النمذجة مرة واحدة",
         "en": "Modeling Once"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المخططات النجمية للتحليل",
@@ -102,10 +96,7 @@
         "ar": "العرض والتقصي",
         "en": "Display and Investigation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "لوحات معلومات تبدأ من القرار",
@@ -130,10 +121,7 @@
         "ar": "إجابات الوكيل",
         "en": "Answers from an Agent"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "من السؤال إلى الاستعلام",

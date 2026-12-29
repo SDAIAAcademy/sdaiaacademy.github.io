@@ -46,10 +46,7 @@
         "ar": "عقود البيانات مع الجهات المنتجة",
         "en": "Contracts with Producers"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أسباب تعطل الإعداد بين الجهات المنتجة",
@@ -74,10 +71,7 @@
         "ar": "الإعداد على نطاق واسع",
         "en": "Preparation at Scale"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الملفات العمودية والتنفيذ المؤجل (Lazy Execution)",
@@ -102,10 +96,7 @@
         "ar": "البيانات المصطنعة واختبارها",
         "en": "Synthetic Data and Its Testing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "حالات صلاحية البيانات المصطنعة",
@@ -130,10 +121,7 @@
         "ar": "الحماية والقرار",
         "en": "Protection and Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "خطر الإفصاح في السجلات الطولية (Longitudinal Records)",

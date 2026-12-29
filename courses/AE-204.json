@@ -46,10 +46,7 @@
         "ar": "القراءة والاختبار والمراجعة والتأمين",
         "en": "Reading, Testing, Review and Security"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قراءة الرموز البرمجية يدويًا",
@@ -74,10 +71,7 @@
         "ar": "العقود والمهل وإعادة المحاولة",
         "en": "Contracts, Deadlines and Retries"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "عقود HTTP ودلالات رموز الحالة",
@@ -102,10 +96,7 @@
         "ar": "الانقطاعات والحمل والإعدادات",
         "en": "Outages, Load and Configuration"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قوائم الانتظار والمهام غير المتزامنة",
@@ -130,10 +121,7 @@
         "ar": "تغيير خدمة عاملة بأمان",
         "en": "Changing a Live Service Safely"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "فحوص العقد على النموذج المستضاف",

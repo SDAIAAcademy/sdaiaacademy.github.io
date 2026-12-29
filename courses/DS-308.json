@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في السرد القصصي للبيانات (Data Storytelling) وإحاطات القرار، يناسب المحللين وعلماء البيانات ممن يجيدون تحليل البيانات وتصويرها وقراءة نطاقات الثقة (Confidence Intervals)، يركز على تحديد القرار وجمهوره، والرسوم التفسيرية ولغة عدم اليقين، والمذكرات والإحاطات المباشرة، ليمكّنك من تحويل تحليل مكتمل إلى توصية يستطيع صانع القرار العمل بها.",
-    "en": "A training program in data storytelling and decision briefings. It suits analysts and data scientists who can analyze and visualize data and read confidence intervals. It focuses on finding the decision and its audience, explanatory charts and the language of uncertainty, and memos and live briefings. It enables you to turn a completed analysis into a recommendation a decision maker can act on."
+    "ar": "برنامج تدريبي في السرد القصصي للبيانات (Data Storytelling) وإحاطات القرار، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون تحليل البيانات وتصويرها وقراءة نطاقات الثقة (Confidence Intervals)، يركز على تحديد القرار وجمهوره، والرسوم التفسيرية ولغة عدم اليقين، والمذكرات والإحاطات المباشرة، ليمكّنك من تحويل تحليل مكتمل إلى توصية يستطيع صانع القرار العمل بها.",
+    "en": "A training program in data storytelling and decision briefings. It suits analysts moving into data science who can analyze and visualize data and read confidence intervals. It focuses on finding the decision and its audience, explanatory charts and the language of uncertainty, and memos and live briefings. It enables you to turn a completed analysis into a recommendation a decision maker can act on."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "تحديد القرار",
         "en": "Finding the Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التحليلات في خدمة القرارات",
@@ -74,10 +71,7 @@
         "ar": "التوضيح",
         "en": "Making It Clear"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العناوين والخطوط المرجعية والفواصل",
@@ -102,10 +96,7 @@
         "ar": "الإحاطة والدفاع عنها",
         "en": "Briefing and Defense"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المذكرة ذات الصفحتين",

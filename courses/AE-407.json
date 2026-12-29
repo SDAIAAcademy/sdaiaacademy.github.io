@@ -46,10 +46,7 @@
         "ar": "تخطيط التمرين",
         "en": "Planning the Exercise"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الضمان بوصفه حجة تدعمها الأدلة",
@@ -74,10 +71,7 @@
         "ar": "تنفيذ اختبار الفريق الأحمر",
         "en": "Running the Red Team"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاختبار اليدوي بلغتين",
@@ -102,10 +96,7 @@
         "ar": "تقييم المخاطر",
         "en": "Risk Assessment"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "السياق والنطاق لتقييم وكيل",
@@ -130,10 +121,7 @@
         "ar": "المراجعة وتجميع الأدلة",
         "en": "Review and Evidence"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مراجعة المعمارية الأمنية",

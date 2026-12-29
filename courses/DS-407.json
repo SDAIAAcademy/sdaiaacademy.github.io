@@ -46,10 +46,7 @@
         "ar": "وضع المعيار",
         "en": "Setting the Standard"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "ضمان يتناسب مع المخاطر",
@@ -74,10 +71,7 @@
         "ar": "المراجعة والتطوير",
         "en": "Review and Development"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "معايرة المراجعين (Reviewer Calibration)",
@@ -102,10 +96,7 @@
         "ar": "العمل مع رعاة التحليل",
         "en": "Working with Sponsors"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النطاق والموعد النهائي",

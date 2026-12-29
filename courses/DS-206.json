@@ -46,10 +46,7 @@
         "ar": "التفويض",
         "en": "Delegation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أخطاء المساعدات في التحليل",
@@ -74,10 +71,7 @@
         "ar": "التحقق",
         "en": "Verification"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "إعادة الحساب بطريقة أخرى",
@@ -102,10 +96,7 @@
         "ar": "إعادة الإنتاج والإفصاح",
         "en": "Reproduction and Disclosure"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المساعدات المعتمدة للبيانات السرية",

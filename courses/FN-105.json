@@ -46,10 +46,7 @@
         "ar": "النماذج من الأمثلة",
         "en": "Models from Examples"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التعلم خطوة بخطوة يدويًا",
@@ -74,10 +71,7 @@
         "ar": "التقييم والتسرُّب",
         "en": "Evaluation and Leakage"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التحقق التقاطعي",
@@ -102,10 +96,7 @@
         "ar": "النماذج اللغوية وحدودها",
         "en": "Language Models and Their Limits"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "أخذ العينات (Sampling) وتباين المخرجات",

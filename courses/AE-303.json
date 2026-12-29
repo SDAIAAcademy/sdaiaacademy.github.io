@@ -50,10 +50,7 @@
         "ar": "رصد الإخفاقات",
         "en": "Seeing the Failures"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التقييم بوصفه المواصفات",
@@ -78,10 +75,7 @@
         "ar": "بناء أدوات القياس",
         "en": "Building the Instruments"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفحوصات البرمجية",
@@ -106,10 +100,7 @@
         "ar": "الوكلاء والمقارنات",
         "en": "Agents and Comparisons"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تقييم سجل التفاعل والنتيجة",
@@ -138,10 +129,7 @@
         "ar": "بوابة الإطلاق",
         "en": "The Release Gate"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المجموعات المرجعية (Golden Sets) وإصداراتها، وتوسيعها بحالات مولَّدة يراجعها إنسان",

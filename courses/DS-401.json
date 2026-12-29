@@ -46,10 +46,7 @@
         "ar": "من التوزيعات السابقة إلى اللاحقة",
         "en": "From Priors to Posteriors"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النماذج المولِّدة للبيانات",
@@ -74,10 +71,7 @@
         "ar": "التجميع عبر المناطق",
         "en": "Pooling Across Districts"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "انعدام التجميع والتجميع الجزئي والتجميع الكامل",
@@ -102,10 +96,7 @@
         "ar": "كفاية النموذج",
         "en": "Whether the Model Is Good Enough"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفحوص التنبؤية اللاحقة",
@@ -130,10 +121,7 @@
         "ar": "القرارات البايزية",
         "en": "Bayesian Decisions"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الخسارة المتوقعة وقرار بايز (Bayes Action)",

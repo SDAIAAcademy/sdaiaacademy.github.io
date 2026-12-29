@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في الاستنتاج السببي (Causal Inference) من البيانات الرصدية (Observational Data)، يناسب المحللين وعلماء البيانات ممن يجيدون نمذجة الانحدار (Regression) ويعرفون تصميم التجارب، يركز على المخططات السببية (Causal Graphs)، والمطابقة (Matching) والترجيح (Weighting)، والفرق في الفروق (Difference-in-Differences) وانقطاع الانحدار (Regression Discontinuity)، ليمكّنك من تقدير أثر سببي من بيانات رصدية وبيان حساسيته للعوامل الخفية.",
-    "en": "A training program in causal inference from observational data. It suits analysts and data scientists who can build regression models and know how experiments are designed. It focuses on causal graphs, matching and weighting, and difference-in-differences and regression discontinuity. It enables you to estimate a causal effect from observational data and state its sensitivity to hidden factors."
+    "ar": "برنامج تدريبي في الاستنتاج السببي (Causal Inference) من البيانات الرصدية (Observational Data)، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون نمذجة الانحدار (Regression) ويعرفون تصميم التجارب، يركز على المخططات السببية (Causal Graphs)، والمطابقة (Matching) والترجيح (Weighting)، والفرق في الفروق (Difference-in-Differences) وانقطاع الانحدار (Regression Discontinuity)، ليمكّنك من تقدير أثر سببي من بيانات رصدية وبيان حساسيته للعوامل الخفية.",
+    "en": "A training program in causal inference from observational data. It suits analysts moving into data science who can build regression models and know how experiments are designed. It focuses on causal graphs, matching and weighting, and difference-in-differences and regression discontinuity. It enables you to estimate a causal effect from observational data and state its sensitivity to hidden factors."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "الأسئلة والمخططات",
         "en": "Questions and Graphs"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "من السؤال إلى الكمية المستهدفة بالتقدير (Estimand)",
@@ -74,10 +71,7 @@
         "ar": "الاختيار على أساس المتغيرات المرصودة",
         "en": "Selection on Observables"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "درجات الميل",
@@ -102,10 +96,7 @@
         "ar": "البيانات الطولية والتوقيت",
         "en": "Panels and Timing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الفرق في الفروق",
@@ -130,10 +121,7 @@
         "ar": "العتبات والمصداقية",
         "en": "Thresholds and Credibility"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "انقطاع الانحدار",

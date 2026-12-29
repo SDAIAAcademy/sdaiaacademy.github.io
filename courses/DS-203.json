@@ -50,10 +50,7 @@
         "ar": "الأسئلة والنظرات الأولى",
         "en": "Questions and First Looks"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "كتابة الأسئلة أولًا",
@@ -78,10 +75,7 @@
         "ar": "العلاقات والزمن",
         "en": "Relationships and Time"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العلاقة بين متغيرين",
@@ -106,10 +100,7 @@
         "ar": "بناء رسوم بيانية أمينة",
         "en": "Building Honest Charts"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العلامات والترميزات ومقاييس الرسم",
@@ -134,10 +125,7 @@
         "ar": "الفحص وتقسيم الشرائح",
         "en": "Checking and Segmenting"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "فحص أثر الصدفة",

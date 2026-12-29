@@ -50,10 +50,7 @@
         "ar": "استدعاء النماذج",
         "en": "Calling Models"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الوحدات (Tokens) ونافذة السياق (Context Window) والتكلفة",
@@ -78,10 +75,7 @@
         "ar": "المخرجات المهيكلة واستدعاء الأدوات",
         "en": "Structured Outputs and Tool Calling"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مخططات البيانات لمخرجات النموذج باستخدام مخطط JSON (JSON Schema)",
@@ -106,10 +100,7 @@
         "ar": "المحادثات والإجابات المؤسَّسة على المصادر",
         "en": "Conversations and Grounded Answers"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "سجل المحادثة وتقليصه إلى ميزانية محددة",
@@ -134,10 +125,7 @@
         "ar": "التقييم وإطلاق الخدمة",
         "en": "Evaluation and Service Release"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مجموعة تقييم صغيرة بفحوصات برمجية",

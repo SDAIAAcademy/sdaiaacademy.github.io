@@ -46,10 +46,7 @@
         "ar": "البيانات الشخصية في مجموعة بيانات",
         "en": "Personal Data in a Dataset"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الغرض وتقليل البيانات والاستخدام الثانوي",
@@ -74,10 +71,7 @@
         "ar": "مخرجات آمنة وبيانات منصفة",
         "en": "Safe Outputs and Fair Data"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النشر المجمّع والخلايا الصغيرة",
@@ -102,10 +96,7 @@
         "ar": "التحيز في الاستخدام وتقويم الأثر",
         "en": "Bias in Use and Impact Assessment"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التسميات بالوكالة",

@@ -46,10 +46,7 @@
         "ar": "البيانات الشخصية والنظام",
         "en": "Personal Data and the Law"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مسارات تدفق البيانات الشخصية",
@@ -74,10 +71,7 @@
         "ar": "التصنيف والمشاركة والإرسال",
         "en": "Classification, Sharing and Sending"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مستويات تصنيف البيانات",
@@ -102,10 +96,7 @@
         "ar": "الأخلاقيات والمخاطر في التطبيق",
         "en": "Ethics and Risk in Practice"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تحويل المبادئ إلى اختبارات",

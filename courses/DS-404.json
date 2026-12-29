@@ -46,10 +46,7 @@
         "ar": "النماذج المُدرَّبة سابقًا للجداول",
         "en": "Pretrained Models for Tables"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "خط أساس (Baseline) منصف ضمن ميزانية معلنة",
@@ -74,10 +71,7 @@
         "ar": "نماذج جدولية أقوى",
         "en": "Stronger Tabular Models"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "إحصاءات الهدف دون تسرُّب (Leakage)",
@@ -102,10 +96,7 @@
         "ar": "من التنبؤ إلى القرار",
         "en": "From Forecast to Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التكاليف غير المتماثلة",
@@ -130,10 +121,7 @@
         "ar": "تغير التوزيع والتبني",
         "en": "Shift and Adoption"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "كشف تغير التوزيع",

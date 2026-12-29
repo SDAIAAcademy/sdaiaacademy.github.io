@@ -46,10 +46,7 @@
         "ar": "الاستعلام بعناية",
         "en": "Querying with Care"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مستوى التفصيل والمفاتيح وعلاقات التعدد (Cardinality)",
@@ -74,10 +71,7 @@
         "ar": "دوال النافذة والفحوص",
         "en": "Window Functions and Checks"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الترتيب واختيار القيم العليا",
@@ -102,10 +96,7 @@
         "ar": "تجهيز البيانات بأطر البيانات",
         "en": "Wrangling with Dataframes"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التحميل وتحديد الأنواع",
@@ -130,10 +121,7 @@
         "ar": "الصيغ والنصوص والتحقق من الصحة",
         "en": "Formats, Text and Validation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اختيار صيغة الملف",

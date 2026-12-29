@@ -50,10 +50,7 @@
         "ar": "الصياغة والإعداد",
         "en": "Framing and Preparation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "صياغة القرار ثم المهمة",
@@ -78,10 +75,7 @@
         "ar": "النماذج والتحقق",
         "en": "Models and Validation"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النماذج الخطية والضبط (Regularization)",
@@ -106,10 +100,7 @@
         "ar": "المقاييس والأخطاء والتسميات (Labels)",
         "en": "Metrics, Errors and Labels"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مقاييس تناسب القرار",
@@ -134,10 +125,7 @@
         "ar": "المقارنة والاعتماد والإبلاغ",
         "en": "Comparison, Adoption and Reporting"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مقارنة النموذج المنافس بالنموذج المعتمد",

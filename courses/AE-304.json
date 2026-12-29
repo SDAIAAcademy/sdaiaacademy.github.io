@@ -46,10 +46,7 @@
         "ar": "القياس والبحث",
         "en": "Measurement and Search"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قياس الاسترجاع مستقلًا",
@@ -74,10 +71,7 @@
         "ar": "إعداد المستندات",
         "en": "Preparing the Documents"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "تحليل المستندات وفهرسة الرسوم البيانية وصور الصفحات",
@@ -102,10 +96,7 @@
         "ar": "البحث التوكيلي والمعرفة",
         "en": "Agentic Search and Knowledge"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البحث بوصفه أدوات للوكيل",
@@ -134,10 +125,7 @@
         "ar": "البيانات المهيكلة والتشخيص",
         "en": "Structured Data and Diagnosis"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الأسئلة على مستودع بيانات",

@@ -42,10 +42,7 @@
         "ar": "الاستكشاف",
         "en": "Discovery"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "دور المهندس قبل كتابة الرموز البرمجية",
@@ -70,10 +67,7 @@
         "ar": "كتابة المواصفات والاختبار",
         "en": "Specification and Testing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "المواصفات بوصفها المخرج الرئيس",
@@ -98,10 +92,7 @@
         "ar": "القرار والتواصل والتسليم",
         "en": "Decision, Communication and Hand-Over"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الحد الأدنى من القرارات القابلة للتنفيذ",

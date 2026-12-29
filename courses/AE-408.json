@@ -46,10 +46,7 @@
         "ar": "الرؤية",
         "en": "Seeing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "آلية عمل نموذج الرؤية اللغوي (Vision-Language Model)",
@@ -74,10 +71,7 @@
         "ar": "الاستماع",
         "en": "Listening"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "من الموجة الصوتية إلى النص",
@@ -102,10 +96,7 @@
         "ar": "الكلام",
         "en": "Speaking"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "توليد الكلام (Speech Synthesis) والقراءة المؤكِّدة",
@@ -130,10 +121,7 @@
         "ar": "التقييم والاختيار",
         "en": "Evaluating and Choosing"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "مجموعات الاختبار متعددة الصيغ",

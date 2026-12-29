@@ -46,10 +46,7 @@
         "ar": "واجبات البيانات في الرموز البرمجية",
         "en": "Data Duties in Code"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الواجبات بوصفها اختبارات وحالات إعادة الاعتماد",
@@ -74,10 +71,7 @@
         "ar": "مخاطر تطبيقات النماذج اللغوية",
         "en": "Risks of Language Model Applications"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قائمة المخاطر القياسية",
@@ -102,10 +96,7 @@
         "ar": "الإنصاف والتوثيق وأصحاب المصلحة",
         "en": "Fairness, Documentation and Stakeholders"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "معايير الإنصاف والتسميات (Labels) المفقودة والإشراف",

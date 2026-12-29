@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في الانحدار (Regression) والنماذج الخطية المُعمَّمة (Generalized Linear Models)، يناسب المحللين وعلماء البيانات ممن يعرفون الاستنتاج الإحصائي (Statistical Inference) والانحدار الخطي البسيط، يركز على بناء نماذج تجيب عن سؤال محدد، وفحصها وإصلاحها، والبيانات العنقودية (Clustered Data) ونماذج البقاء (Survival Models)، ليمكّنك من بناء نموذج انحدار لسؤال تخطيطي والدفاع عن اختياراته، ويؤهلك لبرنامج النمذجة البايزية واتخاذ القرارات في ظل عدم اليقين.",
-    "en": "A training program in regression and generalized linear modeling. It suits analysts and data scientists who know statistical inference and simple linear regression. It focuses on building models that answer a specific question, checking and repairing them, and clustered data and survival models. It enables you to build a regression model for a planning question and defend its choices, and qualifies you for the Bayesian Modeling and Decisions under Uncertainty program."
+    "ar": "برنامج تدريبي في الانحدار (Regression) والنماذج الخطية المُعمَّمة (Generalized Linear Models)، يناسب المحللين المنتقلين إلى علم البيانات ممن يعرفون الاستنتاج الإحصائي (Statistical Inference) والانحدار الخطي البسيط، يركز على بناء نماذج تجيب عن سؤال محدد، وفحصها وإصلاحها، والبيانات العنقودية (Clustered Data) ونماذج البقاء (Survival Models)، ليمكّنك من بناء نموذج انحدار لسؤال تخطيطي والدفاع عن اختياراته، ويؤهلك لبرنامج النمذجة البايزية واتخاذ القرارات في ظل عدم اليقين.",
+    "en": "A training program in regression and generalized linear modeling. It suits analysts moving into data science who know statistical inference and simple linear regression. It focuses on building models that answer a specific question, checking and repairing them, and clustered data and survival models. It enables you to build a regression model for a planning question and defend its choices, and qualifies you for the Bayesian Modeling and Decisions under Uncertainty program."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "نماذج خطية تجيب عن سؤال",
         "en": "Linear Models That Answer a Question"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "السؤال الذي يجيب عنه الانحدار",
@@ -74,10 +71,7 @@
         "ar": "النماذج الخطية المُعمَّمة",
         "en": "Generalized Linear Models"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "دوال الربط (Link Functions) والعائلات الاحتمالية",
@@ -102,10 +96,7 @@
         "ar": "الفحص والإصلاح",
         "en": "Checking and Repair"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "قراءة البواقي",
@@ -130,10 +121,7 @@
         "ar": "العناقيد والأعمار وكثرة المتغيرات",
         "en": "Clusters, Lifetimes and Many Predictors"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "البيانات العنقودية",

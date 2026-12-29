@@ -11,8 +11,8 @@
   "language": "en",
   "deliveryMode": "in_person",
   "description": {
-    "ar": "برنامج تدريبي في النصوص والبيانات غير المهيكلة (Unstructured Data) في علم البيانات، يناسب المحللين وعلماء البيانات ممن يجيدون إعداد البيانات وتسميتها وتقييم نماذج تعلم الآلة، يركز على إعداد النصوص العربية والإنجليزية، والمصنِّفات من قوائم الكلمات إلى النماذج اللغوية (Language Models)، واستخراج الحقول من الوثائق، ليمكّنك من قياس ظاهرة من النصوص والإجابة بها عن سؤال لأصحاب المصلحة.",
-    "en": "A training program in text and unstructured data for data science. It suits analysts and data scientists who can prepare and label data, and evaluate machine learning models. It focuses on preparing Arabic and English text, classifiers from word lists to language models, and extracting fields from documents. It enables you to measure something from text and use it to answer a stakeholder's question."
+    "ar": "برنامج تدريبي في النصوص والبيانات غير المهيكلة (Unstructured Data) في علم البيانات، يناسب المحللين المنتقلين إلى علم البيانات ممن يجيدون إعداد البيانات وتسميتها وتقييم نماذج تعلم الآلة، يركز على إعداد النصوص العربية والإنجليزية، والمصنِّفات من قوائم الكلمات إلى النماذج اللغوية (Language Models)، واستخراج الحقول من الوثائق، ليمكّنك من قياس ظاهرة من النصوص والإجابة بها عن سؤال لأصحاب المصلحة.",
+    "en": "A training program in text and unstructured data for data science. It suits analysts moving into data science who can prepare and label data, and evaluate machine learning models. It focuses on preparing Arabic and English text, classifiers from word lists to language models, and extracting fields from documents. It enables you to measure something from text and use it to answer a stakeholder's question."
   },
   "objectives": [
     {
@@ -46,10 +46,7 @@
         "ar": "من النصوص إلى بيانات نظيفة",
         "en": "From Text to Clean Data"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "النص بوصفه مصدرًا للبيانات",
@@ -74,10 +71,7 @@
         "ar": "من قوائم الكلمات إلى المصنِّفات",
         "en": "From Word Lists to Classifiers"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "العدّ بقوائم الكلمات",
@@ -102,10 +96,7 @@
         "ar": "النماذج اللغوية أدواتٍ للقياس",
         "en": "Language Models as Instruments"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "التصنيف بالأوامر",
@@ -130,10 +121,7 @@
         "ar": "من الوثائق إلى الجداول",
         "en": "From Documents to Tables"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاستخراج المقيد بمخطط بيانات",

@@ -46,10 +46,7 @@
         "ar": "أدلة نجاح البرنامج",
         "en": "Evidence That a Program Worked"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الادعاءات والنماذج المنطقية (Logic Models)",
@@ -74,10 +71,7 @@
         "ar": "التصميم قبل الطرح",
         "en": "Design Before the Rollout"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "اختيار تصميم قابل للتنفيذ",
@@ -102,10 +96,7 @@
         "ar": "بعد الطرح",
         "en": "After the Rollout"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الاختيار الذاتي للتبني",
@@ -130,10 +121,7 @@
         "ar": "من التقدير إلى القرار",
         "en": "From Estimate to Decision"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "القيمة مع عدم اليقين",

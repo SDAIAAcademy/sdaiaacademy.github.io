@@ -46,10 +46,7 @@
         "ar": "التصميم",
         "en": "Design"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الادعاءات التي تحتاج إلى تجربة",
@@ -74,10 +71,7 @@
         "ar": "الحجم والتشغيل",
         "en": "Size and Run"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "القوة الإحصائية (Statistical Power) وهامش عدم الدونية (Non-Inferiority Margin)",
@@ -102,10 +96,7 @@
         "ar": "قراءة النتيجة",
         "en": "Reading the Result"
       },
-      "description": {
-        "ar": "وحدة تدريبية تغطي ما يلي:",
-        "en": "This module covers:"
-      },
+      "description": null,
       "items": [
         {
           "ar": "الوحدات المفقودة والتحليل كما وُزِّعت",
